@@ -1,0 +1,281 @@
+[gd_scene format=3 uid="uid://0a8knyc1ojap"]
+
+[ext_resource type="PackedScene" uid="uid://f8winuvflcn2" path="res://Scenes/Rooms/Classroom_base.tscn" id="1_fauoo"]
+[ext_resource type="PackedScene" uid="uid://2edpvdxhvoy4" path="res://Assets/3D/StylooClassroomAssetPack GLTF & FBX/computer/GLTF/COMPUTERtable.glb" id="2_86akk"]
+[ext_resource type="PackedScene" uid="uid://bw4uqf4wrm2dv" path="res://Assets/3D/StylooClassroomAssetPack GLTF & FBX/computer/GLTF/COMPUTERchair.glb" id="3_4kg8s"]
+[ext_resource type="PackedScene" uid="uid://dyl10mk8c6d4s" path="res://Assets/3D/StylooClassroomAssetPack GLTF & FBX/computer/GLTF/COMPUTERpcold.glb" id="4_6ibqu"]
+[ext_resource type="PackedScene" uid="uid://2ai867vqpkij" path="res://Assets/3D/StylooClassroomAssetPack GLTF & FBX/computer/GLTF/COMPUTERscreenold.glb" id="5_f51ue"]
+[ext_resource type="PackedScene" uid="uid://c4rq36dkw6318" path="res://Assets/3D/StylooClassroomAssetPack GLTF & FBX/computer/GLTF/COMPUTERmouse.glb" id="6_weynk"]
+[ext_resource type="PackedScene" uid="uid://myw72swx8k4r" path="res://Assets/3D/StylooClassroomAssetPack GLTF & FBX/computer/GLTF/COMPUTERkeyboard.glb" id="7_vulfy"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_jc5p6"]
+albedo_color = Color(0.13319641, 0.13319641, 0.13319635, 1)
+metallic = 0.5
+roughness = 0.5
+
+[node name="ComputerRoom" unique_id=749035590 instance=ExtResource("1_fauoo")]
+
+[node name="COMPUTERtable2" parent="Props" parent_id_path=PackedInt32Array(602823785) index="2" unique_id=1369046905 instance=ExtResource("2_86akk")]
+transform = Transform3D(0.66, 0, 0, 0, 0.66, 0, 0, 0, 0.66, 3, 0.66, 2)
+
+[node name="COMPUTERchair2" parent="Props/COMPUTERtable2" index="1" unique_id=2145701209 instance=ExtResource("3_4kg8s")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.3, 1)
+
+[node name="COMPUTERpcold2" parent="Props/COMPUTERtable2" index="2" unique_id=56634713 instance=ExtResource("4_6ibqu")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.75757575, 0.36363626, -0.15151525)
+
+[node name="COMPUTERscreenold2" parent="Props/COMPUTERtable2" index="3" unique_id=303536843 instance=ExtResource("5_f51ue")]
+transform = Transform3D(-1, 0, 1.509958e-07, 0, 1, 0, -1.509958e-07, 0, -1, 0, 0.45, -0.25)
+
+[node name="COMPUTERscreenold" parent="Props/COMPUTERtable2/COMPUTERscreenold2" index="0" unique_id=353467081]
+surface_material_override/0 = SubResource("StandardMaterial3D_jc5p6")
+
+[node name="COMPUTERmouse2" parent="Props/COMPUTERtable2" index="4" unique_id=1559903903 instance=ExtResource("6_weynk")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 0.6, 0.09, 0.3)
+
+[node name="COMPUTERkeyboard2" parent="Props/COMPUTERtable2" index="5" unique_id=307507780 instance=ExtResource("7_vulfy")]
+transform = Transform3D(-1, -8.742278e-08, 3.821371e-15, 0, -4.371139e-08, -1, 8.742278e-08, -1, 4.371139e-08, 0, 0.11, 0.3)
+
+[node name="COMPUTERtable3" parent="Props" parent_id_path=PackedInt32Array(602823785) index="3" unique_id=697754340 instance=ExtResource("2_86akk")]
+transform = Transform3D(-0.66, 0, -5.7699033e-08, 0, 0.66, 0, 5.7699033e-08, 0, -0.66, 3, 0.66, 1)
+
+[node name="COMPUTERchair2" parent="Props/COMPUTERtable3" index="1" unique_id=1011494905 instance=ExtResource("3_4kg8s")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.3, 1)
+
+[node name="COMPUTERpcold2" parent="Props/COMPUTERtable3" index="2" unique_id=204756595 instance=ExtResource("4_6ibqu")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.75757575, 0.36363626, -0.15151525)
+
+[node name="COMPUTERscreenold2" parent="Props/COMPUTERtable3" index="3" unique_id=692243908 instance=ExtResource("5_f51ue")]
+transform = Transform3D(-1, 0, 1.509958e-07, 0, 1, 0, -1.509958e-07, 0, -1, 0, 0.45, -0.25)
+
+[node name="COMPUTERscreenold" parent="Props/COMPUTERtable3/COMPUTERscreenold2" index="0" unique_id=353467081]
+surface_material_override/0 = SubResource("StandardMaterial3D_jc5p6")
+
+[node name="COMPUTERmouse2" parent="Props/COMPUTERtable3" index="4" unique_id=1334588064 instance=ExtResource("6_weynk")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 0.6, 0.09, 0.3)
+
+[node name="COMPUTERkeyboard2" parent="Props/COMPUTERtable3" index="5" unique_id=1050880887 instance=ExtResource("7_vulfy")]
+transform = Transform3D(-1, -8.742278e-08, 3.821371e-15, 0, -4.371139e-08, -1, 8.742278e-08, -1, 4.371139e-08, 0, 0.11, 0.3)
+
+[node name="COMPUTERtable4" parent="Props" parent_id_path=PackedInt32Array(602823785) index="4" unique_id=186289724 instance=ExtResource("2_86akk")]
+transform = Transform3D(0.66, 0, 0, 0, 0.66, 0, 0, 0, 0.66, 0, 0.66, 2)
+
+[node name="COMPUTERchair2" parent="Props/COMPUTERtable4" index="1" unique_id=112931377 instance=ExtResource("3_4kg8s")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.3, 1)
+
+[node name="COMPUTERpcold2" parent="Props/COMPUTERtable4" index="2" unique_id=320584380 instance=ExtResource("4_6ibqu")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.75757575, 0.36363626, -0.15151525)
+
+[node name="COMPUTERscreenold2" parent="Props/COMPUTERtable4" index="3" unique_id=42013114 instance=ExtResource("5_f51ue")]
+transform = Transform3D(-1, 0, 1.509958e-07, 0, 1, 0, -1.509958e-07, 0, -1, 0, 0.45, -0.25)
+
+[node name="COMPUTERscreenold" parent="Props/COMPUTERtable4/COMPUTERscreenold2" index="0" unique_id=353467081]
+surface_material_override/0 = SubResource("StandardMaterial3D_jc5p6")
+
+[node name="COMPUTERmouse2" parent="Props/COMPUTERtable4" index="4" unique_id=1329553833 instance=ExtResource("6_weynk")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 0.6, 0.09, 0.3)
+
+[node name="COMPUTERkeyboard2" parent="Props/COMPUTERtable4" index="5" unique_id=1029320653 instance=ExtResource("7_vulfy")]
+transform = Transform3D(-1, -8.742278e-08, 3.821371e-15, 0, -4.371139e-08, -1, 8.742278e-08, -1, 4.371139e-08, 0, 0.11, 0.3)
+
+[node name="COMPUTERtable5" parent="Props" parent_id_path=PackedInt32Array(602823785) index="5" unique_id=1037311132 instance=ExtResource("2_86akk")]
+transform = Transform3D(-0.66, 0, -5.7699033e-08, 0, 0.66, 0, 5.7699033e-08, 0, -0.66, 0, 0.66, 1)
+
+[node name="COMPUTERchair2" parent="Props/COMPUTERtable5" index="1" unique_id=872586324 instance=ExtResource("3_4kg8s")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.3, 1)
+
+[node name="COMPUTERpcold2" parent="Props/COMPUTERtable5" index="2" unique_id=223537281 instance=ExtResource("4_6ibqu")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.75757575, 0.36363626, -0.15151525)
+
+[node name="COMPUTERscreenold2" parent="Props/COMPUTERtable5" index="3" unique_id=1948222809 instance=ExtResource("5_f51ue")]
+transform = Transform3D(-1, 0, 1.509958e-07, 0, 1, 0, -1.509958e-07, 0, -1, 0, 0.45, -0.25)
+
+[node name="COMPUTERscreenold" parent="Props/COMPUTERtable5/COMPUTERscreenold2" index="0" unique_id=353467081]
+surface_material_override/0 = SubResource("StandardMaterial3D_jc5p6")
+
+[node name="COMPUTERmouse2" parent="Props/COMPUTERtable5" index="4" unique_id=688601681 instance=ExtResource("6_weynk")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 0.6, 0.09, 0.3)
+
+[node name="COMPUTERkeyboard2" parent="Props/COMPUTERtable5" index="5" unique_id=287759229 instance=ExtResource("7_vulfy")]
+transform = Transform3D(-1, -8.742278e-08, 3.821371e-15, 0, -4.371139e-08, -1, 8.742278e-08, -1, 4.371139e-08, 0, 0.11, 0.3)
+
+[node name="COMPUTERtable6" parent="Props" parent_id_path=PackedInt32Array(602823785) index="6" unique_id=106488213 instance=ExtResource("2_86akk")]
+transform = Transform3D(0.66, 0, 0, 0, 0.66, 0, 0, 0, 0.66, -3, 0.66, 2)
+
+[node name="COMPUTERchair2" parent="Props/COMPUTERtable6" index="1" unique_id=923745416 instance=ExtResource("3_4kg8s")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.3, 1)
+
+[node name="COMPUTERpcold2" parent="Props/COMPUTERtable6" index="2" unique_id=1416775843 instance=ExtResource("4_6ibqu")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.75757575, 0.36363626, -0.15151525)
+
+[node name="COMPUTERscreenold2" parent="Props/COMPUTERtable6" index="3" unique_id=1615179849 instance=ExtResource("5_f51ue")]
+transform = Transform3D(-1, 0, 1.509958e-07, 0, 1, 0, -1.509958e-07, 0, -1, 0, 0.45, -0.25)
+
+[node name="COMPUTERscreenold" parent="Props/COMPUTERtable6/COMPUTERscreenold2" index="0" unique_id=353467081]
+surface_material_override/0 = SubResource("StandardMaterial3D_jc5p6")
+
+[node name="COMPUTERmouse2" parent="Props/COMPUTERtable6" index="4" unique_id=1125121296 instance=ExtResource("6_weynk")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 0.6, 0.09, 0.3)
+
+[node name="COMPUTERkeyboard2" parent="Props/COMPUTERtable6" index="5" unique_id=539290471 instance=ExtResource("7_vulfy")]
+transform = Transform3D(-1, -8.742278e-08, 3.821371e-15, 0, -4.371139e-08, -1, 8.742278e-08, -1, 4.371139e-08, 0, 0.11, 0.3)
+
+[node name="COMPUTERtable7" parent="Props" parent_id_path=PackedInt32Array(602823785) index="7" unique_id=271753278 instance=ExtResource("2_86akk")]
+transform = Transform3D(-0.66, 0, -5.7699033e-08, 0, 0.66, 0, 5.7699033e-08, 0, -0.66, -3, 0.66, 1)
+
+[node name="COMPUTERchair2" parent="Props/COMPUTERtable7" index="1" unique_id=793793035 instance=ExtResource("3_4kg8s")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.3, 1)
+
+[node name="COMPUTERpcold2" parent="Props/COMPUTERtable7" index="2" unique_id=1342254800 instance=ExtResource("4_6ibqu")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.75757575, 0.36363626, -0.15151525)
+
+[node name="COMPUTERscreenold2" parent="Props/COMPUTERtable7" index="3" unique_id=806801114 instance=ExtResource("5_f51ue")]
+transform = Transform3D(-1, 0, 1.509958e-07, 0, 1, 0, -1.509958e-07, 0, -1, 0, 0.45, -0.25)
+
+[node name="COMPUTERscreenold" parent="Props/COMPUTERtable7/COMPUTERscreenold2" index="0" unique_id=353467081]
+surface_material_override/0 = SubResource("StandardMaterial3D_jc5p6")
+
+[node name="COMPUTERmouse2" parent="Props/COMPUTERtable7" index="4" unique_id=88295896 instance=ExtResource("6_weynk")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 0.6, 0.09, 0.3)
+
+[node name="COMPUTERkeyboard2" parent="Props/COMPUTERtable7" index="5" unique_id=1491601908 instance=ExtResource("7_vulfy")]
+transform = Transform3D(-1, -8.742278e-08, 3.821371e-15, 0, -4.371139e-08, -1, 8.742278e-08, -1, 4.371139e-08, 0, 0.11, 0.3)
+
+[node name="COMPUTERtable8" parent="Props" parent_id_path=PackedInt32Array(602823785) index="8" unique_id=1168914334 instance=ExtResource("2_86akk")]
+transform = Transform3D(0.66, 0, 0, 0, 0.66, 0, 0, 0, 0.66, 3, 0.66, -1)
+
+[node name="COMPUTERchair2" parent="Props/COMPUTERtable8" index="1" unique_id=899295429 instance=ExtResource("3_4kg8s")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.3, 1)
+
+[node name="COMPUTERpcold2" parent="Props/COMPUTERtable8" index="2" unique_id=2023405757 instance=ExtResource("4_6ibqu")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.75757575, 0.36363626, -0.15151525)
+
+[node name="COMPUTERscreenold2" parent="Props/COMPUTERtable8" index="3" unique_id=1264319712 instance=ExtResource("5_f51ue")]
+transform = Transform3D(-1, 0, 1.509958e-07, 0, 1, 0, -1.509958e-07, 0, -1, 0, 0.45, -0.25)
+
+[node name="COMPUTERscreenold" parent="Props/COMPUTERtable8/COMPUTERscreenold2" index="0" unique_id=353467081]
+surface_material_override/0 = SubResource("StandardMaterial3D_jc5p6")
+
+[node name="COMPUTERmouse2" parent="Props/COMPUTERtable8" index="4" unique_id=642250826 instance=ExtResource("6_weynk")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 0.6, 0.09, 0.3)
+
+[node name="COMPUTERkeyboard2" parent="Props/COMPUTERtable8" index="5" unique_id=1171345311 instance=ExtResource("7_vulfy")]
+transform = Transform3D(-1, -8.742278e-08, 3.821371e-15, 0, -4.371139e-08, -1, 8.742278e-08, -1, 4.371139e-08, 0, 0.11, 0.3)
+
+[node name="COMPUTERtable9" parent="Props" parent_id_path=PackedInt32Array(602823785) index="9" unique_id=1973881750 instance=ExtResource("2_86akk")]
+transform = Transform3D(-0.66, 0, -5.7699033e-08, 0, 0.66, 0, 5.7699033e-08, 0, -0.66, 3, 0.66, -2)
+
+[node name="COMPUTERchair2" parent="Props/COMPUTERtable9" index="1" unique_id=964083270 instance=ExtResource("3_4kg8s")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.3, 1)
+
+[node name="COMPUTERpcold2" parent="Props/COMPUTERtable9" index="2" unique_id=1262407229 instance=ExtResource("4_6ibqu")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.75757575, 0.36363626, -0.15151525)
+
+[node name="COMPUTERscreenold2" parent="Props/COMPUTERtable9" index="3" unique_id=1498281039 instance=ExtResource("5_f51ue")]
+transform = Transform3D(-1, 0, 1.509958e-07, 0, 1, 0, -1.509958e-07, 0, -1, 0, 0.45, -0.25)
+
+[node name="COMPUTERscreenold" parent="Props/COMPUTERtable9/COMPUTERscreenold2" index="0" unique_id=353467081]
+surface_material_override/0 = SubResource("StandardMaterial3D_jc5p6")
+
+[node name="COMPUTERmouse2" parent="Props/COMPUTERtable9" index="4" unique_id=1877563288 instance=ExtResource("6_weynk")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 0.6, 0.09, 0.3)
+
+[node name="COMPUTERkeyboard2" parent="Props/COMPUTERtable9" index="5" unique_id=1242308646 instance=ExtResource("7_vulfy")]
+transform = Transform3D(-1, -8.742278e-08, 3.821371e-15, 0, -4.371139e-08, -1, 8.742278e-08, -1, 4.371139e-08, 0, 0.11, 0.3)
+
+[node name="COMPUTERtable10" parent="Props" parent_id_path=PackedInt32Array(602823785) index="10" unique_id=437172019 instance=ExtResource("2_86akk")]
+transform = Transform3D(0.66, 0, 0, 0, 0.66, 0, 0, 0, 0.66, 0, 0.66, -1)
+
+[node name="COMPUTERchair2" parent="Props/COMPUTERtable10" index="1" unique_id=97903165 instance=ExtResource("3_4kg8s")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.3, 1)
+
+[node name="COMPUTERpcold2" parent="Props/COMPUTERtable10" index="2" unique_id=37858180 instance=ExtResource("4_6ibqu")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.75757575, 0.36363626, -0.15151525)
+
+[node name="COMPUTERscreenold2" parent="Props/COMPUTERtable10" index="3" unique_id=896179412 instance=ExtResource("5_f51ue")]
+transform = Transform3D(-1, 0, 1.509958e-07, 0, 1, 0, -1.509958e-07, 0, -1, 0, 0.45, -0.25)
+
+[node name="COMPUTERscreenold" parent="Props/COMPUTERtable10/COMPUTERscreenold2" index="0" unique_id=353467081]
+surface_material_override/0 = SubResource("StandardMaterial3D_jc5p6")
+
+[node name="COMPUTERmouse2" parent="Props/COMPUTERtable10" index="4" unique_id=188492527 instance=ExtResource("6_weynk")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 0.6, 0.09, 0.3)
+
+[node name="COMPUTERkeyboard2" parent="Props/COMPUTERtable10" index="5" unique_id=1185821283 instance=ExtResource("7_vulfy")]
+transform = Transform3D(-1, -8.742278e-08, 3.821371e-15, 0, -4.371139e-08, -1, 8.742278e-08, -1, 4.371139e-08, 0, 0.11, 0.3)
+
+[node name="COMPUTERtable11" parent="Props" parent_id_path=PackedInt32Array(602823785) index="11" unique_id=314681470 instance=ExtResource("2_86akk")]
+transform = Transform3D(-0.66, 0, -5.7699033e-08, 0, 0.66, 0, 5.7699033e-08, 0, -0.66, 0, 0.66, -2)
+
+[node name="COMPUTERchair2" parent="Props/COMPUTERtable11" index="1" unique_id=1585330578 instance=ExtResource("3_4kg8s")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.3, 1)
+
+[node name="COMPUTERpcold2" parent="Props/COMPUTERtable11" index="2" unique_id=538604178 instance=ExtResource("4_6ibqu")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.75757575, 0.36363626, -0.15151525)
+
+[node name="COMPUTERscreenold2" parent="Props/COMPUTERtable11" index="3" unique_id=1895257 instance=ExtResource("5_f51ue")]
+transform = Transform3D(-1, 0, 1.509958e-07, 0, 1, 0, -1.509958e-07, 0, -1, 0, 0.45, -0.25)
+
+[node name="COMPUTERscreenold" parent="Props/COMPUTERtable11/COMPUTERscreenold2" index="0" unique_id=353467081]
+surface_material_override/0 = SubResource("StandardMaterial3D_jc5p6")
+
+[node name="COMPUTERmouse2" parent="Props/COMPUTERtable11" index="4" unique_id=170051509 instance=ExtResource("6_weynk")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 0.6, 0.09, 0.3)
+
+[node name="COMPUTERkeyboard2" parent="Props/COMPUTERtable11" index="5" unique_id=1823824727 instance=ExtResource("7_vulfy")]
+transform = Transform3D(-1, -8.742278e-08, 3.821371e-15, 0, -4.371139e-08, -1, 8.742278e-08, -1, 4.371139e-08, 0, 0.11, 0.3)
+
+[node name="COMPUTERtable12" parent="Props" parent_id_path=PackedInt32Array(602823785) index="12" unique_id=1480186155 instance=ExtResource("2_86akk")]
+transform = Transform3D(0.66, 0, 0, 0, 0.66, 0, 0, 0, 0.66, -3, 0.66, -1)
+
+[node name="COMPUTERchair2" parent="Props/COMPUTERtable12" index="1" unique_id=346000814 instance=ExtResource("3_4kg8s")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.3, 1)
+
+[node name="COMPUTERpcold2" parent="Props/COMPUTERtable12" index="2" unique_id=760015470 instance=ExtResource("4_6ibqu")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.75757575, 0.36363626, -0.15151525)
+
+[node name="COMPUTERscreenold2" parent="Props/COMPUTERtable12" index="3" unique_id=1961452169 instance=ExtResource("5_f51ue")]
+transform = Transform3D(-1, 0, 1.509958e-07, 0, 1, 0, -1.509958e-07, 0, -1, 0, 0.45, -0.25)
+
+[node name="COMPUTERscreenold" parent="Props/COMPUTERtable12/COMPUTERscreenold2" index="0" unique_id=353467081]
+surface_material_override/0 = SubResource("StandardMaterial3D_jc5p6")
+
+[node name="COMPUTERmouse2" parent="Props/COMPUTERtable12" index="4" unique_id=1597384796 instance=ExtResource("6_weynk")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 0.6, 0.09, 0.3)
+
+[node name="COMPUTERkeyboard2" parent="Props/COMPUTERtable12" index="5" unique_id=1542421478 instance=ExtResource("7_vulfy")]
+transform = Transform3D(-1, -8.742278e-08, 3.821371e-15, 0, -4.371139e-08, -1, 8.742278e-08, -1, 4.371139e-08, 0, 0.11, 0.3)
+
+[node name="COMPUTERtable13" parent="Props" parent_id_path=PackedInt32Array(602823785) index="13" unique_id=585725941 instance=ExtResource("2_86akk")]
+transform = Transform3D(-0.66, 0, -5.7699033e-08, 0, 0.66, 0, 5.7699033e-08, 0, -0.66, -3, 0.66, -2)
+
+[node name="COMPUTERchair2" parent="Props/COMPUTERtable13" index="1" unique_id=1615097110 instance=ExtResource("3_4kg8s")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.3, 1)
+
+[node name="COMPUTERpcold2" parent="Props/COMPUTERtable13" index="2" unique_id=1378783246 instance=ExtResource("4_6ibqu")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.75757575, 0.36363626, -0.15151525)
+
+[node name="COMPUTERscreenold2" parent="Props/COMPUTERtable13" index="3" unique_id=2005178529 instance=ExtResource("5_f51ue")]
+transform = Transform3D(-1, 0, 1.509958e-07, 0, 1, 0, -1.509958e-07, 0, -1, 0, 0.45, -0.25)
+
+[node name="COMPUTERscreenold" parent="Props/COMPUTERtable13/COMPUTERscreenold2" index="0" unique_id=353467081]
+surface_material_override/0 = SubResource("StandardMaterial3D_jc5p6")
+
+[node name="COMPUTERmouse2" parent="Props/COMPUTERtable13" index="4" unique_id=1616954383 instance=ExtResource("6_weynk")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 0.6, 0.09, 0.3)
+
+[node name="COMPUTERkeyboard2" parent="Props/COMPUTERtable13" index="5" unique_id=1604388100 instance=ExtResource("7_vulfy")]
+transform = Transform3D(-1, -8.742278e-08, 3.821371e-15, 0, -4.371139e-08, -1, 8.742278e-08, -1, 4.371139e-08, 0, 0.11, 0.3)
+
+[editable path="Props/COMPUTERtable2/COMPUTERscreenold2"]
+[editable path="Props/COMPUTERtable3/COMPUTERscreenold2"]
+[editable path="Props/COMPUTERtable4/COMPUTERscreenold2"]
+[editable path="Props/COMPUTERtable5/COMPUTERscreenold2"]
+[editable path="Props/COMPUTERtable6/COMPUTERscreenold2"]
+[editable path="Props/COMPUTERtable7/COMPUTERscreenold2"]
+[editable path="Props/COMPUTERtable8/COMPUTERscreenold2"]
+[editable path="Props/COMPUTERtable9/COMPUTERscreenold2"]
+[editable path="Props/COMPUTERtable10/COMPUTERscreenold2"]
+[editable path="Props/COMPUTERtable11/COMPUTERscreenold2"]
+[editable path="Props/COMPUTERtable12/COMPUTERscreenold2"]
+[editable path="Props/COMPUTERtable13/COMPUTERscreenold2"]

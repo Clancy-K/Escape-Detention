@@ -1,0 +1,68 @@
+[gd_scene format=3 uid="uid://b7bmnx7pqufa8"]
+
+[ext_resource type="PackedScene" uid="uid://ba5jk6fpodvaw" path="res://Assets/3D/Models/Humanz - Male/Male Teen.glb" id="1_qhigd"]
+[ext_resource type="AnimationLibrary" uid="uid://c3s6rykuwvdgw" path="res://Assets/Animations/Universal Animations 1/UAL1_Standard.glb" id="2_j48ih"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_at6t3"]
+albedo_color = Color(0.60934955, 0.50606024, 0.20673183, 1)
+
+[node name="Male Teen White" unique_id=2057843144 instance=ExtResource("1_qhigd")]
+transform = Transform3D(0.76, 0, 0, 0, 0.76, 0, 0, 0, 0.76, 0, 0, 0)
+
+[node name="GeneralSkeleton" parent="R_ShapeKeys" parent_id_path=PackedInt32Array(1180414297) index="0" unique_id=171588238]
+bones/2/position = Vector3(0, 0.9168861, -0.050110217)
+bones/2/rotation = Quaternion(2.682209e-07, 0, 0, 1)
+bones/17/rotation = Quaternion(-1.4528631e-07, 0, 0, 1)
+bones/18/rotation = Quaternion(-4.4703484e-08, 0, 0, 1)
+bones/25/rotation = Quaternion(0.5, 0.49999988, 0.5, -0.5000001)
+bones/26/rotation = Quaternion(1.6391276e-07, 1, 4.4703476e-08, -2.9802319e-08)
+bones/28/rotation = Quaternion(-1.1590383e-07, -0.70710695, -1.0536709e-08, 0.7071066)
+bones/30/rotation = Quaternion(-1.8751639e-07, 0.70710707, 1.07511596e-07, 0.7071065)
+bones/31/rotation = Quaternion(3.5762793e-07, -3.725291e-07, 5.960465e-08, 1)
+bones/32/rotation = Quaternion(0, -1.1920929e-07, 5.9604645e-08, 1)
+bones/33/rotation = Quaternion(0, 0, 5.9604645e-08, 1)
+bones/34/rotation = Quaternion(3.1292439e-07, -2.3841858e-07, 5.9604645e-08, 1)
+bones/35/rotation = Quaternion(-2.9802322e-08, -1.1920929e-07, 2.9802322e-08, 1)
+bones/36/rotation = Quaternion(0, -5.960466e-08, -2.980233e-08, 1)
+bones/37/rotation = Quaternion(3.4272674e-07, -2.831221e-07, 2.9802326e-08, 1)
+bones/38/rotation = Quaternion(0, -1.0430813e-07, 5.9604645e-08, 1)
+bones/40/rotation = Quaternion(2.8312203e-07, -4.4703478e-07, 5.9604638e-08, 1)
+bones/41/rotation = Quaternion(2.9802322e-08, -8.940697e-08, 8.940697e-08, 1)
+bones/42/rotation = Quaternion(0, 0, -5.9604645e-08, 1)
+bones/43/rotation = Quaternion(-0.2141867, 0.67388695, 0.21418685, 0.67388755)
+bones/44/rotation = Quaternion(-1.3411045e-07, -5.9604645e-08, -5.9604645e-08, 1)
+bones/45/rotation = Quaternion(1.4901161e-08, 7.4505806e-08, 2.9802322e-08, 1)
+bones/50/rotation = Quaternion(0.5, -0.49999988, -0.5, -0.5000001)
+bones/51/rotation = Quaternion(-1.3411044e-07, 1, 7.45058e-08, 2.9802319e-08)
+bones/53/rotation = Quaternion(-1.3697726e-07, 0.707107, -1.0536716e-08, 0.70710665)
+bones/55/rotation = Quaternion(-1.8728218e-07, -0.7071071, -1.07745805e-07, 0.7071064)
+bones/56/rotation = Quaternion(3.8743025e-07, 3.8743025e-07, -8.940698e-08, 1)
+bones/57/rotation = Quaternion(-2.9802322e-08, 1.1920929e-07, -2.9802322e-08, 1)
+bones/58/rotation = Quaternion(0, -1.4901161e-08, -1.4901161e-08, 1)
+bones/59/rotation = Quaternion(4.0233135e-07, 2.2351742e-07, -5.9604645e-08, 1)
+bones/60/rotation = Quaternion(-2.9802322e-08, 1.1920929e-07, -2.9802322e-08, 1)
+bones/61/rotation = Quaternion(1.4901165e-08, 1.4901165e-08, 4.4703494e-08, 1)
+bones/62/rotation = Quaternion(3.8743025e-07, 3.2782557e-07, -8.940698e-08, 1)
+bones/63/rotation = Quaternion(-1.4901161e-08, 1.3411045e-07, -7.4505806e-08, 1)
+bones/64/rotation = Quaternion(1.4901161e-08, 1.4901161e-08, 0, 1)
+bones/65/rotation = Quaternion(3.874302e-07, 3.2782555e-07, -8.940697e-08, 1)
+bones/66/rotation = Quaternion(-1.4901161e-08, 1.0430813e-07, -2.9802322e-08, 1)
+bones/67/rotation = Quaternion(0, 5.9604645e-08, 0, 1)
+bones/68/rotation = Quaternion(-0.21418679, -0.6738869, -0.21418697, 0.6738875)
+bones/69/rotation = Quaternion(1.4901163e-08, 8.940698e-08, -5.960465e-08, 1)
+bones/70/rotation = Quaternion(5.9604638e-08, -2.9802319e-08, -2.9802319e-08, 1)
+bones/75/rotation = Quaternion(2.3841858e-07, 0, 0, 1)
+bones/178/rotation = Quaternion(0, 2.115965e-06, 1, 0)
+bones/184/rotation = Quaternion(4.9513798e-09, 1, -3.8300645e-06, 6.331045e-10)
+bones/190/rotation = Quaternion(3.019401e-09, 0.70710546, -0.7071081, -3.4309913e-09)
+bones/191/rotation = Quaternion(4.4117336e-08, 1, 5.9604645e-08, 1.9473367e-08)
+bones/192/rotation = Quaternion(-6.510936e-11, 2.115965e-06, 1, -9.305792e-09)
+bones/198/rotation = Quaternion(5.2846154e-09, 1, -3.8300645e-06, 2.7046976e-10)
+bones/204/rotation = Quaternion(-3.0232599e-09, 0.70710546, -0.7071081, 3.2290552e-09)
+bones/205/rotation = Quaternion(4.4117336e-08, 1, 5.9604645e-08, 1.9473367e-08)
+
+[node name="hair" parent="R_ShapeKeys/GeneralSkeleton" index="4" unique_id=1198026393]
+surface_material_override/0 = SubResource("StandardMaterial3D_at6t3")
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="R_ShapeKeys/GeneralSkeleton" index="8" unique_id=466704434]
+libraries/UAL1_Standard = ExtResource("2_j48ih")
