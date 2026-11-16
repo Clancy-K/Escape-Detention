@@ -1,6 +1,6 @@
 [gd_scene format=4 uid="uid://cckrxhlvv6nw1"]
 
-[ext_resource type="Texture2D" uid="uid://bhljowmy8w0fx" path="res://Assets/3D/StylooClassroomAssetPack GLTF & FBX/walls/GLB/floorpattern_Plane_1.png" id="1_jfepi"]
+[ext_resource type="Texture2D" uid="uid://3odm4lneh0xa" path="res://Assets/textures/checkerboard-marble-floor-2k.jpg" id="1_ef0av"]
 [ext_resource type="Texture2D" uid="uid://d21vkqoa1ow3s" path="res://Assets/3D/StylooClassroomAssetPack GLTF & FBX/walls/GLB/floorpattern_Plane.png" id="2_ia1vd"]
 [ext_resource type="PackedScene" uid="uid://c5mi1gb0pr3e4" path="res://Scenes/Props/walldoor.tscn" id="4_flhm7"]
 [ext_resource type="PackedScene" uid="uid://ci43trdkhteoq" path="res://Assets/3D/StylooClassroomAssetPack GLTF & FBX/walls/GLB/wall_003.glb" id="5_ef0av"]
@@ -17,7 +17,7 @@
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_lh4tc"]
 resource_name = "Plane.002"
 cull_mode = 2
-albedo_texture = ExtResource("1_jfepi")
+albedo_texture = ExtResource("1_ef0av")
 roughness = 0.5
 normal_enabled = true
 normal_texture = ExtResource("2_ia1vd")
@@ -55,6 +55,13 @@ _surfaces = [{
 blend_shape_mode = 0
 shadow_mesh = SubResource("ArrayMesh_vq70s")
 
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_5ku66"]
+albedo_texture = ExtResource("1_ef0av")
+metallic = 0.1
+roughness = 0.75
+uv1_scale = Vector3(4, 5, 1)
+uv1_offset = Vector3(0.5, 0, 0)
+
 [sub_resource type="BoxShape3D" id="BoxShape3D_fc22x"]
 size = Vector3(2, 0.01, 2)
 
@@ -63,6 +70,7 @@ size = Vector3(2, 0.01, 2)
 [node name="floorpattern" type="MeshInstance3D" parent="." unique_id=410220586]
 transform = Transform3D(8, 0, 0, 0, 1, 0, 0, 0, 10, 0, 0, 0)
 mesh = SubResource("ArrayMesh_q1nr5")
+surface_material_override/0 = SubResource("StandardMaterial3D_5ku66")
 
 [node name="StaticBody3D" type="StaticBody3D" parent="floorpattern" unique_id=2092047213]
 
