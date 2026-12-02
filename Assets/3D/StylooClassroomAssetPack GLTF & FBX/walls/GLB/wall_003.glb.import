@@ -40,9 +40,17 @@ materials/extract=0
 materials/extract_format=0
 materials/extract_path=""
 _subresources={
+"materials": {
+"wall3t": {
+"use_external/enabled": true,
+"use_external/fallback_path": "res://Shaders/wall_cutout.tres",
+"use_external/path": "uid://dcvuws377wq50"
+}
+},
 "nodes": {
 "PATH:wall_003": {
-"generate/physics": true
+"generate/physics": true,
+"physics/shape_type": 1
 }
 }
 }
