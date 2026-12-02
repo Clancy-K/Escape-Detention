@@ -1,0 +1,91 @@
+[gd_scene format=3 uid="uid://v8pbnf74ncii"]
+
+[ext_resource type="PackedScene" uid="uid://f8winuvflcn2" path="res://Scenes/Rooms/Classroom_base.tscn" id="1_51p7u"]
+[ext_resource type="PackedScene" uid="uid://blowiplhyxt6h" path="res://Assets/3D/StylooClassroomAssetPack GLTF & FBX/chemestry lab/GLTF/CHEMESTRYtable.glb" id="2_nb6xt"]
+[ext_resource type="PackedScene" uid="uid://c5fpare2takuf" path="res://Assets/3D/StylooClassroomAssetPack GLTF & FBX/classroom/GLTF/blackboardbig.glb" id="2_qukh3"]
+[ext_resource type="PackedScene" uid="uid://dxu7de4tgowrn" path="res://Scenes/player.tscn" id="3_at6dk"]
+[ext_resource type="PackedScene" uid="uid://cvrdhwv7a0707" path="res://Assets/3D/StylooClassroomAssetPack GLTF & FBX/ArtRoom/glb/stool_001.glb" id="4_2j23m"]
+[ext_resource type="PackedScene" uid="uid://ywgtl5xw43y5" path="res://Assets/3D/StylooClassroomAssetPack GLTF & FBX/chemestry lab/GLTF/CHEMISTRYcupboard_3.glb" id="4_at6dk"]
+
+[node name="ChemestryLab" unique_id=749035590 instance=ExtResource("1_51p7u")]
+
+[node name="blackboardbig2" parent="Border/Wall/wall_west" parent_id_path=PackedInt32Array(1471182118) index="4" unique_id=1490507029 instance=ExtResource("2_qukh3")]
+transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, 0.1, 1, 0)
+
+[node name="CHEMESTRYtable2" parent="." index="2" unique_id=974743922 instance=ExtResource("2_nb6xt")]
+transform = Transform3D(5.6623428e-08, 0, -1, 0, 1, 0, 0.75, 0, 7.54979e-08, 2, 0.5, 1.5)
+
+[node name="stool_silver" parent="CHEMESTRYtable2" index="1" unique_id=1606255484 instance=ExtResource("4_2j23m")]
+transform = Transform3D(1.3, 0, -7.1054274e-15, 0, 0.5, 0, 1.4210855e-14, 0, 1, 0.6, 0.05, -0.8)
+
+[node name="stool_silver2" parent="CHEMESTRYtable2" index="2" unique_id=551334828 instance=ExtResource("4_2j23m")]
+transform = Transform3D(1.3, 0, -7.1054274e-15, 0, 0.5, 0, 2.1316282e-14, 0, 1, -0.6, 0.05, -0.8)
+
+[node name="CHEMESTRYtable3" parent="." index="3" unique_id=1887569259 instance=ExtResource("2_nb6xt")]
+transform = Transform3D(5.6623428e-08, 0, -1, 0, 1, 0, 0.75, 0, 7.54979e-08, 2, 0.5, -1.5)
+
+[node name="stool_silver" parent="CHEMESTRYtable3" index="1" unique_id=1765742406 instance=ExtResource("4_2j23m")]
+transform = Transform3D(1.3, 0, -7.1054274e-15, 0, 0.5, 0, 1.4210855e-14, 0, 1, 0.6, 0.05, -0.8)
+
+[node name="stool_silver2" parent="CHEMESTRYtable3" index="2" unique_id=1939383547 instance=ExtResource("4_2j23m")]
+transform = Transform3D(1.3, 0, -7.1054274e-15, 0, 0.5, 0, 2.1316282e-14, 0, 1, -0.6, 0.05, -0.8)
+
+[node name="CHEMESTRYtable4" parent="." index="4" unique_id=1216261938 instance=ExtResource("2_nb6xt")]
+transform = Transform3D(5.6623428e-08, 0, -1, 0, 1, 0, 0.75, 0, 7.54979e-08, 0, 0.5, -1.5)
+
+[node name="stool_silver" parent="CHEMESTRYtable4" index="1" unique_id=1140971207 instance=ExtResource("4_2j23m")]
+transform = Transform3D(1.3, 0, -7.1054274e-15, 0, 0.5, 0, 1.4210855e-14, 0, 1, 0.6, 0.05, -0.8)
+
+[node name="stool_silver2" parent="CHEMESTRYtable4" index="2" unique_id=70106220 instance=ExtResource("4_2j23m")]
+transform = Transform3D(1.3, 0, -7.1054274e-15, 0, 0.5, 0, 2.1316282e-14, 0, 1, -0.6, 0.05, -0.8)
+
+[node name="CHEMESTRYtable5" parent="." index="5" unique_id=2136433344 instance=ExtResource("2_nb6xt")]
+transform = Transform3D(5.6623428e-08, 0, -1, 0, 1, 0, 0.75, 0, 7.54979e-08, 0, 0.5, 1.5)
+
+[node name="stool_silver" parent="CHEMESTRYtable5" index="1" unique_id=1641812229 instance=ExtResource("4_2j23m")]
+transform = Transform3D(1.3, 0, -7.1054274e-15, 0, 0.5, 0, 1.4210855e-14, 0, 1, 0.6, 0.05, -0.8)
+
+[node name="stool_silver2" parent="CHEMESTRYtable5" index="2" unique_id=1337762536 instance=ExtResource("4_2j23m")]
+transform = Transform3D(1.3, 0, -7.1054274e-15, 0, 0.5, 0, 2.1316282e-14, 0, 1, -0.6, 0.05, -0.8)
+
+[node name="CHEMESTRYtable6" parent="." index="6" unique_id=1054496188 instance=ExtResource("2_nb6xt")]
+transform = Transform3D(5.6623428e-08, 0, -1, 0, 1, 0, 0.75, 0, 7.54979e-08, -2, 0.5, 1.5)
+
+[node name="stool_silver" parent="CHEMESTRYtable6" index="1" unique_id=1231329374 instance=ExtResource("4_2j23m")]
+transform = Transform3D(1.3, 0, -7.1054274e-15, 0, 0.5, 0, 1.4210855e-14, 0, 1, 0.6, 0.05, -0.8)
+
+[node name="stool_silver2" parent="CHEMESTRYtable6" index="2" unique_id=295374073 instance=ExtResource("4_2j23m")]
+transform = Transform3D(1.3, 0, -7.1054274e-15, 0, 0.5, 0, 2.1316282e-14, 0, 1, -0.6, 0.05, -0.8)
+
+[node name="CHEMESTRYtable7" parent="." index="7" unique_id=1324205864 instance=ExtResource("2_nb6xt")]
+transform = Transform3D(5.6623428e-08, 0, -1, 0, 1, 0, 0.75, 0, 7.54979e-08, -2, 0.5, -1.5)
+
+[node name="stool_silver" parent="CHEMESTRYtable7" index="1" unique_id=1145975684 instance=ExtResource("4_2j23m")]
+transform = Transform3D(1.3, 0, -7.1054274e-15, 0, 0.5, 0, 1.4210855e-14, 0, 1, 0.6, 0.05, -0.8)
+
+[node name="stool_silver2" parent="CHEMESTRYtable7" index="2" unique_id=642756842 instance=ExtResource("4_2j23m")]
+transform = Transform3D(1.3, 0, -7.1054274e-15, 0, 0.5, 0, 2.1316282e-14, 0, 1, -0.6, 0.05, -0.8)
+
+[node name="Player" parent="." index="8" unique_id=1927745350 instance=ExtResource("3_at6dk")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -2)
+
+[node name="CHEMISTRYcupboard_32" parent="." index="9" unique_id=1180210723 instance=ExtResource("4_at6dk")]
+transform = Transform3D(1.3113416e-07, 0, 1, 0, 1, 0, -1, 0, 1.3113416e-07, 4.75, 1, 3)
+
+[node name="CHEMISTRYcupboard_33" parent="." index="10" unique_id=113823975 instance=ExtResource("4_at6dk")]
+transform = Transform3D(1.3113416e-07, 0, 1, 0, 1, 0, -1, 0, 1.3113416e-07, 4.75, 1, 2)
+
+[node name="CHEMISTRYcupboard_34" parent="." index="11" unique_id=1958753296 instance=ExtResource("4_at6dk")]
+transform = Transform3D(1.3113416e-07, 0, 1, 0, 1, 0, -1, 0, 1.3113416e-07, 4.75, 1, 1)
+
+[node name="CHEMISTRYcupboard_35" parent="." index="12" unique_id=72894717 instance=ExtResource("4_at6dk")]
+transform = Transform3D(1.3113416e-07, 0, 1, 0, 1, 0, -1, 0, 1.3113416e-07, 4.75, 1, 0)
+
+[node name="CHEMISTRYcupboard_36" parent="." index="13" unique_id=1043121326 instance=ExtResource("4_at6dk")]
+transform = Transform3D(1.3113416e-07, 0, 1, 0, 1, 0, -1, 0, 1.3113416e-07, 4.75, 1, -1)
+
+[node name="CHEMISTRYcupboard_37" parent="." index="14" unique_id=862485767 instance=ExtResource("4_at6dk")]
+transform = Transform3D(1.3113416e-07, 0, 1, 0, 1, 0, -1, 0, 1.3113416e-07, 4.75, 1, -2)
+
+[node name="CHEMISTRYcupboard_38" parent="." index="15" unique_id=1819774435 instance=ExtResource("4_at6dk")]
+transform = Transform3D(1.3113416e-07, 0, 1, 0, 1, 0, -1, 0, 1.3113416e-07, 4.75, 1, -3)

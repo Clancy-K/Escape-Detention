@@ -1,0 +1,71 @@
+[gd_scene format=4 uid="uid://c5mi1gb0pr3e4"]
+
+[ext_resource type="PackedScene" uid="uid://t1v0bi0328u6" path="res://Scenes/Props/door.tscn" id="1_fh7r4"]
+[ext_resource type="Texture2D" uid="uid://cj51dgudex0to" path="res://Assets/3D/StylooClassroomAssetPack GLTF & FBX/walls/GLB/walldoor_003_wall3t_color.png" id="2_vcmdn"]
+[ext_resource type="Texture2D" uid="uid://bss71tiya8ng5" path="res://Assets/3D/StylooClassroomAssetPack GLTF & FBX/walls/GLB/walldoor_003_wall3t_metallic-wall3t_roughness.png" id="3_dy26v"]
+[ext_resource type="Texture2D" uid="uid://cyic2k8ubrnpn" path="res://Assets/3D/StylooClassroomAssetPack GLTF & FBX/walls/GLB/walldoor_003_wall3t_normal.png" id="4_gyf1p"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_3yqcf"]
+resource_name = "wall3t"
+cull_mode = 2
+albedo_texture = ExtResource("2_vcmdn")
+metallic = 1.0
+metallic_texture = ExtResource("3_dy26v")
+metallic_texture_channel = 2
+roughness_texture = ExtResource("3_dy26v")
+roughness_texture_channel = 1
+normal_enabled = true
+normal_texture = ExtResource("4_gyf1p")
+metadata/_gltf_primary_texture_coord = 0
+
+[sub_resource type="ArrayMesh" id="ArrayMesh_sw8dd"]
+_surfaces = [{
+"aabb": AABB(-1, -1, -0.053961292, 2, 2, 0.10792252),
+"format": 34896613377,
+"index_count": 150,
+"index_data": PackedByteArray("AAABAAIAAAADAAEAAAACAAQAAAAEAAUABgABAAMABgADAAcACAAGAAcACQABAAYACAAJAAYACQACAAEACAAKAAkACgACAAkACgAEAAIACAALAAoADAAKAAsADAAEAAoADAALAA0ADAAOAAQADQAOAAwADgAFAAQADQAPAA4ADgAPAAUAEAARABIAEAASABMAFAATABIAFAASABEAEAATABUAFQATABQAFQAWABAAEAAWABEAFQAXABYAFQAUABcAGAARABYAGAAWABcAGQAUABEAGAAZABEAGgAXABQAGAAXABoAGQAbABQAGgAUABsAHAAZABgAHQAYABoAHQAcABgAHQAaABsAHAAeABkAHgAcAB0AGwAZAB4AHgAdAB8AHQAbAB8AGwAeAB8A"),
+"lods": [0.8605167, PackedByteArray("AAABAAIAAAADAAEAAAACAAQAAAAEAAUABgABAAMABgADAAcACAAGAAcACQABAAYACAAJAAYACQACAAEACAAKAAkACgACAAkACgAEAAIACAALAAoADAAKAAsADAAEAAoADAALAA0ADAAOAAQADQAOAAwADgAFAAQADQAPAA4ADgAPAAUA")],
+"name": "wall3t",
+"primitive": 3,
+"uv_scale": Vector4(0, 0, 0, 0),
+"vertex_count": 32,
+"vertex_data": PackedByteArray("AFDavb3WAAAAAAAAvdYAAAAA//+91gAAAFAAAL3WAAD/////vdYAAP6v2r291gAAAAAAAEEpAAAAUAAAQSkAAABQ2r1BKQAAAAD//0EpAAD/////QSkAAP6v2r1BKQAA//8AAEEpAAD+rwAAQSkAAP//AAC91gAA/q8AAL3WAAD+TgAA/v8AAPBVYbr+/wAA8FUAAP7/AADwVQAAAAAAAPBVYboAAAAA/k4AAAAAAAD+TlPB//8AAP5OU8EAAAAAALFTwf//AAAOqmG6/v8AAACxU8EAAAAADqphugAAAAAAsQAA/v8AAACxAAAAAAAADqoAAP7/AAAOqgAAAAAAAA==")
+}]
+blend_shape_mode = 0
+
+[sub_resource type="ArrayMesh" id="ArrayMesh_gylt3"]
+resource_name = "walldoor_003_Cube_039"
+_surfaces = [{
+"aabb": AABB(-1, -1, -0.053961292, 2, 2, 0.10792252),
+"attribute_data": PackedByteArray("XmbsWqYh/v2mIRwiXmb+/Yj9HCLRuOxaiP3//dG4//1eZuxapiH+/V5m/v2mIRwiiP0cItG47FqI/f/90bj//aYhUNBhZkbIYWZQ0KYhRsixKRAivDH+/bEp/v28MRAiuPyYKIIikzCCIpgouPyTMMc5/v28MRAixzkQIrwx/v3NuFvYiP1Q0Ij9W9jNuFDQAAH//qYd/wCmHf/+/wD/AP8A/wCmHf8AAAH//qYd//4AAf/+ph3/AKYd//4AAf8AFxwPzxMBiyoXHIsqEwEPz/8A/wCmHf8Aph3/AAAB//6mHf/+/wD/AAAB//6mHf/++RzzAP8A//7/APMA+Rz//qYd/wD/AP/+/wD/AKYd//75HP/+AAHzAPkc8wAAAf/+/wD/AKYd//7/AP/+ph3/AAAA//8AAP//AAD//wAA//8AAP//AAD//wAA//8AAP//"),
+"format": 34896613399,
+"index_count": 150,
+"index_data": PackedByteArray("AAABAAIAAAADAAEAAAACAAQAAAAEAAUABgAFAAQABgAHAAUACAAJAAoACAALAAkACAAMAAsACAANAAwADgAMAA0ADgANAA8AEAARABIAEAATABEAFAAVABYAFAAXABUAGAAZABoAGAAbABkAHAAdAB4AHAAfAB0AIAAhACIAIAAjACEAJAAlACYAJAAnACUAKAAlACcAKAApACUAKgApACgAKgArACkALAAtAC4ALAAvAC0AMAAxADIAMAAzADEANAA1ADYANwA0ADYANwA2ADgANAA5ADUAOgA1ADkAOgA7ADUAPAA9AD4APAA/AD0AQABBAEIAQABDAEEARABFAEYARABHAEUASABJAEoASABLAEkATABNAE4ATABPAE0AUABRAFIAUABTAFEA"),
+"lods": [0.8605167, PackedByteArray("AAABAAIAAAADAAEAAAACAAQAAAAEAAUABgAFAAQABgAHAAUACAAJAAoACAALAAkACAAMAAsACAANAAwADgAMAA0ADgANAA8AEAARABIAEAATABEAFAAVABYAFAAXABUAGAAZABoAGAAbABkAHAAdAB4AHAAfAB0AIAAhACIAIAAjACEA")],
+"material": SubResource("StandardMaterial3D_3yqcf"),
+"name": "wall3t",
+"primitive": 3,
+"uv_scale": Vector4(0, 0, 0, 0),
+"vertex_count": 84,
+"vertex_data": PackedByteArray("AFDavb3WAIAAAAAAvdYAgAAA//+91gCAAFAAAL3WAID/////vdYAgP6v2r291gCA//8AAL3WAID+rwAAvdYAgABQ2r1BKQAAAAAAAEEpAAAAUAAAQSkAAAAA//9BKQAA/////0EpAAD+r9q9QSkAAP//AABBKQAA/q8AAEEpAAAAAAAAQSn/vwBQAAC91v+/AFAAAEEp/78AAAAAvdb/vwAA//9BKfzFAAAAAL3W/78AAAAAQSn/vwAA//+91vzF/////0Ep/MUAAP//vdb8xQAA//9BKfzF/////73W/MX//wAAQSn/v/////+91vzF/////0Ep/MX//wAAvdb/v/6vAABBKf+///8AAL3W/7///wAAQSn/v/6vAAC91v+//k4AAP7/r4DwVWG6/v+Kn/BVAAD+/wCA/k5Twf///58AsVPB///+fw6qYbr+//5/ALEAAP7/sAAOqgAA/v8AAACxU8H//1TV/k5TwQAAVNUAsVPBAABU1f5OU8H//1TVDqphuv7/VNXwVWG6AABU1fBVYbr+/1TVDqphugAAVNUAsVPBAAD///BVYboAAAAADqphugAA//8AsQAAAAD//w6qAAAAAP///k5TwQAAAAD+TgAAAAAAAPBVAAAAAAAA/k4AAAAA///+TlPB//////5OAAD+/////k5TwQAA///wVWG6AAD/v/BVAAD+//+/8FVhuv7//7/wVQAAAAD/vwCxAAAAAP+/ALFTwf///78AsVPBAAD/vwCxAAD+//+/DqphugAA/78OqgAA/v//vw6qAAAAAP+/Dqphuv7//78OqgAA/v//vwCxAAAAAP+/DqoAAAAA/78AsQAA/v//v/5OAAD+//+/8FUAAAAA/7/+TgAAAAD/v/BVAAD+//+//3////9/////f////3////9/////f////3////9///////9//v//f/7//3////9//v//f/7//3/+//9/////fwAA/38AAP9/AAD/fwAA/3/+nADG/3////9////+nADGAMYAY//i/bn/4v25AMYAY/9/AAD9uf8c/bn/HP9/AAAAAP9/AAD/fwAA/38AAP9//3//f/9//3//f////3//f/9/////f////3//f/9//39U1aoqVNWqKlTVqipU1aoqqipU1aoqVNWqKlTVqipU1YJagdrt2u5a7lrt2u1+7P7/f///gdqCWuz+7X7///9//z//f/8//3//P/9//z//f/9/AAD/fwAA/38AAP9/AAD/fwAA/38AAP9/AAD/fwAA/3////9/////f////3///wAA/38AAP9/AAD/fwAA/38AAP9/AAD/fwAA/38AAP9/")
+}]
+blend_shape_mode = 0
+shadow_mesh = SubResource("ArrayMesh_sw8dd")
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_dhuec"]
+
+[node name="walldoor_0032" type="StaticBody3D" unique_id=708141120]
+
+[node name="door3" parent="." unique_id=1534813116 instance=ExtResource("1_fh7r4")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.34000015, -0.26600003, 0)
+
+[node name="walldoor_003" type="MeshInstance3D" parent="." unique_id=1999914509]
+mesh = SubResource("ArrayMesh_gylt3")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=894787003]
+transform = Transform3D(0.25, 0, 0, 0, 1.972, 0, 0, 0, 0.082, 0.65, 0, 0)
+shape = SubResource("BoxShape3D_dhuec")
+
+[node name="CollisionShape3D2" type="CollisionShape3D" parent="." unique_id=721760031]
+transform = Transform3D(0.25, 0, 0, 0, 1.972, 0, 0, 0, 0.082, -0.6, 0, 0)
+shape = SubResource("BoxShape3D_dhuec")
