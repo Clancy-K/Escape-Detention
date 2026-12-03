@@ -1,0 +1,10 @@
+[gd_resource type="ShaderMaterial" format=3 uid="uid://dcvuws377wq50"]
+
+[ext_resource type="Shader" uid="uid://c852ufom3en6i" path="res://Shaders/wall_cutout.gdshader" id="1_tqkcm"]
+
+[resource]
+render_priority = 0
+shader = ExtResource("1_tqkcm")
+shader_parameter/albedo_color = Color(1, 1, 1, 1)
+shader_parameter/roughness = 0.8
+shader_parameter/metallic = 0.0
