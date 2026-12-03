@@ -1,0 +1,54 @@
+[gd_scene format=3 uid="uid://madxcic0puuq"]
+
+[ext_resource type="PackedScene" uid="uid://dxu7de4tgowrn" path="res://Scenes/player.tscn" id="1_ti8f2"]
+[ext_resource type="PackedScene" uid="uid://cckrxhlvv6nw1" path="res://Scenes/Rooms/hall_and_bathroom.tscn" id="2_c8duk"]
+[ext_resource type="PackedScene" uid="uid://v8pbnf74ncii" path="res://Scenes/Rooms/ChemestryLab.tscn" id="3_uppob"]
+[ext_resource type="PackedScene" uid="uid://cmv5ecl5sriqu" path="res://Scenes/Rooms/ArtRoom.tscn" id="4_u1uw6"]
+[ext_resource type="PackedScene" uid="uid://0a8knyc1ojap" path="res://Scenes/Rooms/ComputerRoom.tscn" id="5_teqqc"]
+[ext_resource type="PackedScene" uid="uid://bp7rr05xp81ru" path="res://Scenes/Rooms/Homeroom.tscn" id="6_a250a"]
+[ext_resource type="PackedScene" uid="uid://bgp3s1sm3jsbo" path="res://Scenes/Rooms/Cafeteria.tscn" id="7_m4eou"]
+[ext_resource type="PackedScene" uid="uid://pkcnmj4rkip7" path="res://Scenes/Rooms/principals_and_detention.tscn" id="8_26ouj"]
+
+[sub_resource type="ProceduralSkyMaterial" id="ProceduralSkyMaterial_jt518"]
+sky_top_color = Color(0.6313726, 0.74509805, 1, 1)
+sky_horizon_color = Color(0.37126452, 0.54833806, 0.99998885, 1)
+ground_bottom_color = Color(0.12794173, 0.4128831, 0.083074115, 1)
+ground_horizon_color = Color(0.23884189, 0.73047566, 0.15347028, 1)
+
+[sub_resource type="Sky" id="Sky_ana5x"]
+sky_material = SubResource("ProceduralSkyMaterial_jt518")
+
+[sub_resource type="Environment" id="Environment_r4ihy"]
+background_mode = 2
+sky = SubResource("Sky_ana5x")
+
+[node name="School" type="Node3D" unique_id=1116406952]
+
+[node name="DirectionalLight3D" type="DirectionalLight3D" parent="." unique_id=1939804590]
+transform = Transform3D(1, 0, 0, 0, 0.49999997, 0.8660254, 0, -0.8660254, 0.49999997, -1, 10, 0)
+
+[node name="Player" parent="." unique_id=1927745350 instance=ExtResource("1_ti8f2")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 13.768899)
+
+[node name="Hall_and_Bathroom" parent="." unique_id=2013696888 instance=ExtResource("2_c8duk")]
+
+[node name="ChemestryLab" parent="." unique_id=749035590 instance=ExtResource("3_uppob")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 12, 0, -5)
+
+[node name="ArtRoom" parent="." unique_id=597016509 instance=ExtResource("4_u1uw6")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 12, 0, 5)
+
+[node name="ComputerRoom" parent="." unique_id=950511803 instance=ExtResource("5_teqqc")]
+transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, -12, 0, 5)
+
+[node name="Homeroom" parent="." unique_id=2042983394 instance=ExtResource("6_a250a")]
+transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, -12, 0, -5)
+
+[node name="Cafeteria" parent="." unique_id=2061544145 instance=ExtResource("7_m4eou")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -20)
+
+[node name="Principals_and_detention" parent="." unique_id=1521594237 instance=ExtResource("8_26ouj")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 15)
+
+[node name="WorldEnvironment" type="WorldEnvironment" parent="." unique_id=209498311]
+environment = SubResource("Environment_r4ihy")

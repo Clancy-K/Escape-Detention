@@ -77,9 +77,9 @@ func set_character(scene: PackedScene) -> void:
 	# The character GLBs have inconsistent origins: the male models' feet sit
 	# ~0.19 m above the origin, the female ones sit on it. Drop the visual so
 	# the lowest mesh point lands on y = 0.
-	var bounds := _visual_bounds(_character_visual)
-	if bounds.size != Vector3.ZERO:
-		_character_visual.position.y -= bounds.position.y
+#	var bounds := _visual_bounds(_character_visual)
+#	if bounds.size != Vector3.ZERO:
+#		_character_visual.position.y -= bounds.position.y
 
 	_anim_player = _character_visual.find_child("AnimationPlayer", true, false) as AnimationPlayer
 	_animation_keys.clear()
@@ -124,7 +124,7 @@ func _visual_bounds(node: Node) -> AABB:
 
 
 func _collect_bounds(node: Node, parent: Transform3D, out: Array[AABB]) -> void:
-	var transform := parent
+	#var transform := parent
 	if node is Node3D:
 		transform = parent * (node as Node3D).transform
 	if node is MeshInstance3D:

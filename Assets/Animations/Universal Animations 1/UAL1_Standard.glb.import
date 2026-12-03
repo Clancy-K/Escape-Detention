@@ -8266,7 +8266,7 @@ _subresources={
 "slices/amount": 0
 },
 "Death01": {
-"save_to_file/enabled": true,
+"save_to_file/enabled": false,
 "save_to_file/fallback_path": "res://Assets/Animations/Universal Animations 1/Death01.res",
 "save_to_file/keep_custom_tracks": "",
 "save_to_file/path": "uid://byauh2tbifu8a",
@@ -10322,7 +10322,7 @@ _subresources={
 "slices/amount": 0
 },
 "Driving": {
-"save_to_file/enabled": true,
+"save_to_file/enabled": false,
 "save_to_file/fallback_path": "res://Assets/Animations/Universal Animations 1/Driving.res",
 "save_to_file/keep_custom_tracks": "",
 "save_to_file/path": "uid://o2sa7h6xc2h2",
@@ -12378,7 +12378,7 @@ _subresources={
 "slices/amount": 0
 },
 "Fixing_Kneeling": {
-"save_to_file/enabled": true,
+"save_to_file/enabled": false,
 "save_to_file/fallback_path": "res://Assets/Animations/Universal Animations 1/Fixing_Kneeling.res",
 "save_to_file/keep_custom_tracks": "",
 "save_to_file/path": "uid://b24ycqyiy5sqm",
@@ -14434,7 +14434,7 @@ _subresources={
 "slices/amount": 0
 },
 "Hit_Chest": {
-"save_to_file/enabled": true,
+"save_to_file/enabled": false,
 "save_to_file/fallback_path": "res://Assets/Animations/Universal Animations 1/Hit_Chest.res",
 "save_to_file/keep_custom_tracks": "",
 "save_to_file/path": "uid://nnfahcvad0a5",
@@ -16490,7 +16490,7 @@ _subresources={
 "slices/amount": 0
 },
 "Hit_Head": {
-"save_to_file/enabled": true,
+"save_to_file/enabled": false,
 "save_to_file/fallback_path": "res://Assets/Animations/Universal Animations 1/Hit_Head.res",
 "save_to_file/keep_custom_tracks": "",
 "save_to_file/path": "uid://60e5ylcuryfq",
@@ -22658,7 +22658,7 @@ _subresources={
 "slices/amount": 0
 },
 "Idle_Torch": {
-"save_to_file/enabled": true,
+"save_to_file/enabled": false,
 "save_to_file/fallback_path": "res://Assets/Animations/Universal Animations 1/Idle_Torch.res",
 "save_to_file/keep_custom_tracks": "",
 "save_to_file/path": "uid://j0o50r7gntrm",
@@ -24714,7 +24714,7 @@ _subresources={
 "slices/amount": 0
 },
 "Interact": {
-"save_to_file/enabled": true,
+"save_to_file/enabled": false,
 "save_to_file/fallback_path": "res://Assets/Animations/Universal Animations 1/Interact.res",
 "save_to_file/keep_custom_tracks": "",
 "save_to_file/path": "uid://cbjw1snb2n78o",
@@ -37050,7 +37050,7 @@ _subresources={
 "slices/amount": 0
 },
 "Pistol_Aim_Down": {
-"save_to_file/enabled": true,
+"save_to_file/enabled": false,
 "save_to_file/fallback_path": "res://Assets/Animations/Universal Animations 1/Pistol_Aim_Down.res",
 "save_to_file/keep_custom_tracks": "",
 "save_to_file/path": "uid://c85pc4us5056",
@@ -39106,7 +39106,7 @@ _subresources={
 "slices/amount": 0
 },
 "Pistol_Aim_Neutral": {
-"save_to_file/enabled": true,
+"save_to_file/enabled": false,
 "save_to_file/fallback_path": "res://Assets/Animations/Universal Animations 1/Pistol_Aim_Neutral.res",
 "save_to_file/keep_custom_tracks": "",
 "save_to_file/path": "uid://hv27rw608xe4",
@@ -41162,7 +41162,7 @@ _subresources={
 "slices/amount": 0
 },
 "Pistol_Aim_Up": {
-"save_to_file/enabled": true,
+"save_to_file/enabled": false,
 "save_to_file/fallback_path": "res://Assets/Animations/Universal Animations 1/Pistol_Aim_Up.res",
 "save_to_file/keep_custom_tracks": "",
 "save_to_file/path": "uid://bcasnlfp35q6",
@@ -43218,7 +43218,7 @@ _subresources={
 "slices/amount": 0
 },
 "Pistol_Idle": {
-"save_to_file/enabled": true,
+"save_to_file/enabled": false,
 "save_to_file/fallback_path": "res://Assets/Animations/Universal Animations 1/Pistol_Idle.res",
 "save_to_file/keep_custom_tracks": "",
 "save_to_file/path": "uid://dxfi8aimk1oum",
@@ -45274,7 +45274,7 @@ _subresources={
 "slices/amount": 0
 },
 "Pistol_Reload": {
-"save_to_file/enabled": true,
+"save_to_file/enabled": false,
 "save_to_file/fallback_path": "res://Assets/Animations/Universal Animations 1/Pistol_Reload.res",
 "save_to_file/keep_custom_tracks": "",
 "save_to_file/path": "uid://bjmjc380aa4l8",
@@ -47330,7 +47330,7 @@ _subresources={
 "slices/amount": 0
 },
 "Pistol_Shoot": {
-"save_to_file/enabled": true,
+"save_to_file/enabled": false,
 "save_to_file/fallback_path": "res://Assets/Animations/Universal Animations 1/Pistol_Shoot.res",
 "save_to_file/keep_custom_tracks": "",
 "save_to_file/path": "uid://cwx3c8pxo3gx",
@@ -49386,7 +49386,7 @@ _subresources={
 "slices/amount": 0
 },
 "Punch_Cross": {
-"save_to_file/enabled": true,
+"save_to_file/enabled": false,
 "save_to_file/fallback_path": "res://Assets/Animations/Universal Animations 1/Punch_Cross.res",
 "save_to_file/keep_custom_tracks": "",
 "save_to_file/path": "uid://04goff6syqcj",
@@ -51442,7 +51442,7 @@ _subresources={
 "slices/amount": 0
 },
 "Punch_Jab": {
-"save_to_file/enabled": true,
+"save_to_file/enabled": false,
 "save_to_file/fallback_path": "res://Assets/Animations/Universal Animations 1/Punch_Jab.res",
 "save_to_file/keep_custom_tracks": "",
 "save_to_file/path": "uid://pst1mbe6qgny",
@@ -67890,7 +67890,7 @@ _subresources={
 "slices/amount": 0
 },
 "Spell_Simple_Enter": {
-"save_to_file/enabled": true,
+"save_to_file/enabled": false,
 "save_to_file/fallback_path": "res://Assets/Animations/Universal Animations 1/Spell_Simple_Enter.res",
 "save_to_file/keep_custom_tracks": "",
 "save_to_file/path": "uid://cnfnxbpf2767g",
@@ -69946,7 +69946,7 @@ _subresources={
 "slices/amount": 0
 },
 "Spell_Simple_Exit": {
-"save_to_file/enabled": true,
+"save_to_file/enabled": false,
 "save_to_file/fallback_path": "res://Assets/Animations/Universal Animations 1/Spell_Simple_Exit.res",
 "save_to_file/keep_custom_tracks": "",
 "save_to_file/path": "uid://4lyasi0s8f7c",
@@ -72002,7 +72002,7 @@ _subresources={
 "slices/amount": 0
 },
 "Spell_Simple_Idle": {
-"save_to_file/enabled": true,
+"save_to_file/enabled": false,
 "save_to_file/fallback_path": "res://Assets/Animations/Universal Animations 1/Spell_Simple_Idle.res",
 "save_to_file/keep_custom_tracks": "",
 "save_to_file/path": "uid://dqvwk8xichmds",
@@ -74058,7 +74058,7 @@ _subresources={
 "slices/amount": 0
 },
 "Spell_Simple_Shoot": {
-"save_to_file/enabled": true,
+"save_to_file/enabled": false,
 "save_to_file/fallback_path": "res://Assets/Animations/Universal Animations 1/Spell_Simple_Shoot.res",
 "save_to_file/keep_custom_tracks": "",
 "save_to_file/path": "uid://cceou5rk4f4d1",
@@ -78170,7 +78170,7 @@ _subresources={
 "slices/amount": 0
 },
 "Swim_Fwd": {
-"save_to_file/enabled": true,
+"save_to_file/enabled": false,
 "save_to_file/fallback_path": "res://Assets/Animations/Universal Animations 1/Swim_Fwd.res",
 "save_to_file/keep_custom_tracks": "",
 "save_to_file/path": "uid://dgcesso4iixc5",
@@ -80226,7 +80226,7 @@ _subresources={
 "slices/amount": 0
 },
 "Swim_Idle": {
-"save_to_file/enabled": true,
+"save_to_file/enabled": false,
 "save_to_file/fallback_path": "res://Assets/Animations/Universal Animations 1/Swim_Idle.res",
 "save_to_file/keep_custom_tracks": "",
 "save_to_file/path": "uid://c2xalmnlimq32",
@@ -82282,7 +82282,7 @@ _subresources={
 "slices/amount": 0
 },
 "Sword_Attack": {
-"save_to_file/enabled": true,
+"save_to_file/enabled": false,
 "save_to_file/fallback_path": "res://Assets/Animations/Universal Animations 1/Sword_Attack.res",
 "save_to_file/keep_custom_tracks": "",
 "save_to_file/path": "uid://dudh0i81bk4n2",
@@ -84338,7 +84338,7 @@ _subresources={
 "slices/amount": 0
 },
 "Sword_Idle": {
-"save_to_file/enabled": true,
+"save_to_file/enabled": false,
 "save_to_file/fallback_path": "res://Assets/Animations/Universal Animations 1/Sword_Idle.res",
 "save_to_file/keep_custom_tracks": "",
 "save_to_file/path": "uid://cprli2jcoevjm",
@@ -88450,7 +88450,7 @@ _subresources={
 "slices/amount": 0
 },
 "Walk_Formal": {
-"save_to_file/enabled": true,
+"save_to_file/enabled": false,
 "save_to_file/fallback_path": "res://Assets/Animations/Universal Animations 1/Walk_Formal.res",
 "save_to_file/keep_custom_tracks": "",
 "save_to_file/path": "uid://bpfr1j3ixam57",

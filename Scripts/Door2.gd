@@ -1,8 +1,8 @@
+# res://Scripts/Door.gd
 extends Node3D
 
-
 @export var closed_angle: float = 180.0
-@export var open_angle: float = 60.0
+@export var open_angle: float = 90.0
 @export var open_duration: float = 1.0
 
 var is_open := false
@@ -33,6 +33,6 @@ func _swing_to(target_angle: float) -> void:
 		_tween.kill()
 
 	_tween = create_tween()
-	_tween.set_trans(Tween.TRANS_SINE).set_ease(Tween.EASE_OUT_IN)
+	_tween.set_trans(Tween.TRANS_SINE).set_ease(Tween.EASE_IN_OUT)
 	_tween.tween_property(self, "rotation_degrees:y", target_angle, open_duration)
 	
