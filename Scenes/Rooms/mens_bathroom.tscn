@@ -1,0 +1,155 @@
+[gd_scene format=3 uid="uid://dm52pox1y6e5m"]
+
+[ext_resource type="PackedScene" uid="uid://c5mi1gb0pr3e4" path="res://Scenes/Props/walldoor.tscn" id="1_2tmhk"]
+[ext_resource type="PackedScene" uid="uid://ci43trdkhteoq" path="res://Assets/3D/StylooClassroomAssetPack GLTF & FBX/walls/GLB/wall_003.glb" id="2_piykn"]
+[ext_resource type="PackedScene" uid="uid://nosdcrnjcw34" path="res://Assets/3D/StylooClassroomAssetPack GLTF & FBX/toilet/GLTF/toiletbasictoilet.glb" id="3_k7m8c"]
+[ext_resource type="PackedScene" uid="uid://bklfhfv6k42vd" path="res://Assets/3D/StylooClassroomAssetPack GLTF & FBX/toilet/GLTF/toiletpaperhandler.glb" id="4_0snwn"]
+[ext_resource type="PackedScene" uid="uid://i32p4iolc3q0" path="res://Assets/3D/StylooClassroomAssetPack GLTF & FBX/toilet/GLTF/toiletpaper.glb" id="5_tx2x2"]
+[ext_resource type="PackedScene" uid="uid://dkr28klntogw6" path="res://Assets/3D/StylooClassroomAssetPack GLTF & FBX/toilet/GLTF/toiletpartition.glb" id="6_y8pkc"]
+[ext_resource type="PackedScene" uid="uid://drlll46x7eypt" path="res://Assets/3D/StylooClassroomAssetPack GLTF & FBX/toilet/GLTF/toiletpartition_001.glb" id="7_i3ixc"]
+[ext_resource type="PackedScene" uid="uid://b1uxppimotw0i" path="res://Assets/3D/StylooClassroomAssetPack GLTF & FBX/toilet/GLTF/toiletdoor.glb" id="8_6cmd1"]
+[ext_resource type="Script" uid="uid://yoe2kv5jtfbg" path="res://Scripts/Door2.gd" id="9_onem3"]
+[ext_resource type="PackedScene" uid="uid://b60btxgi1un1k" path="res://Assets/3D/StylooClassroomAssetPack GLTF & FBX/toilet/GLTF/toiletsink.glb" id="10_4ti8g"]
+[ext_resource type="PackedScene" uid="uid://n2dp47utsfqr" path="res://Assets/3D/StylooClassroomAssetPack GLTF & FBX/toilet/GLTF/toiletpipeforsink.glb" id="11_bitlu"]
+[ext_resource type="PackedScene" uid="uid://xf14o8jww5y5" path="res://Assets/3D/StylooClassroomAssetPack GLTF & FBX/toilet/GLTF/toileturinal.glb" id="12_i3pvg"]
+
+[node name="Mens_Bathroom" type="Node3D" unique_id=244155220]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 0, 0, 0)
+
+[node name="walldoor_0032" parent="." unique_id=708141120 instance=ExtResource("1_2tmhk")]
+transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, 4, 1, 3)
+
+[node name="wall_0034" parent="." unique_id=2122173673 instance=ExtResource("2_piykn")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3, 1, 6)
+
+[node name="wall_0035" parent="." unique_id=1373899667 instance=ExtResource("2_piykn")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1, 1, 6)
+
+[node name="wall_0036" parent="." unique_id=904303326 instance=ExtResource("2_piykn")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1, 1, 6)
+
+[node name="wall_0037" parent="." unique_id=303663824 instance=ExtResource("2_piykn")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3, 1, 6)
+
+[node name="wall_0038" parent="." unique_id=1485420939 instance=ExtResource("2_piykn")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3, 1, 0)
+
+[node name="wall_0039" parent="." unique_id=809428069 instance=ExtResource("2_piykn")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1, 1, 0)
+
+[node name="wall_0040" parent="." unique_id=584840937 instance=ExtResource("2_piykn")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1, 1, 0)
+
+[node name="wall_0041" parent="." unique_id=1050364492 instance=ExtResource("2_piykn")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3, 1, 0)
+
+[node name="wall_0032" parent="." unique_id=774962545 instance=ExtResource("2_piykn")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, -4, 1, 1)
+
+[node name="wall_0044" parent="." unique_id=108277649 instance=ExtResource("2_piykn")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 4, 1, 1)
+
+[node name="wall_0033" parent="." unique_id=1770116720 instance=ExtResource("2_piykn")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, -4, 1, 3)
+
+[node name="wall_0042" parent="." unique_id=130096135 instance=ExtResource("2_piykn")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, -4, 1, 5)
+
+[node name="wall_0043" parent="." unique_id=608929185 instance=ExtResource("2_piykn")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 4, 1, 5)
+
+[node name="basictoilet" parent="." unique_id=1557134340 instance=ExtResource("3_k7m8c")]
+transform = Transform3D(0.7, 0, 0, 0, 0.7, 0, 0, 0, 0.7, -0.16, 0.426, 0.52)
+
+[node name="toiletpaperhandler2" parent="basictoilet" unique_id=508484890 instance=ExtResource("4_0snwn")]
+transform = Transform3D(-6.244484e-08, 0, 1.4285715, 0, 1.4285715, 0, -1.4285715, 0, -6.244484e-08, 1.078844, 0.22458386, 0.42028105)
+
+[node name="toiletpaper2" parent="basictoilet/toiletpaperhandler2" unique_id=1114327742 instance=ExtResource("5_tx2x2")]
+transform = Transform3D(-4.371139e-08, 1, 0, -1, -4.371139e-08, 0, 0, 0, 0.99999994, -0.13596821, 0.0015466213, -0.08146864)
+
+[node name="toiletpartition2" parent="basictoilet" unique_id=1315227722 instance=ExtResource("6_y8pkc")]
+transform = Transform3D(0.71428573, 0, 0, 0, 0.71428573, 0, 0, 0, 0.71428573, -0.8000001, 0.7345975, 2.7014287)
+
+[node name="toiletpartition3" parent="basictoilet" unique_id=600931266 instance=ExtResource("6_y8pkc")]
+transform = Transform3D(0.71428573, 0, 0, 0, 0.71428573, 0, 0, 0, 0.71428573, 0.87142855, 0.7345975, 2.7014287)
+
+[node name="toiletpartition_0012" parent="basictoilet" unique_id=507039406 instance=ExtResource("7_i3ixc")]
+transform = Transform3D(0.71428573, 0, 0, 0, 0.71428573, 0, 0, 0, 1.4285715, 1.1285715, 0.7345975, 1.0941019)
+
+[node name="toiletdoor2" parent="basictoilet" unique_id=178317508 instance=ExtResource("8_6cmd1")]
+transform = Transform3D(-0.71428573, 0, 1.0785415e-07, 0, 0.71428573, 0, -1.0785415e-07, 0, -0.71428573, -0.5714286, 0.7345975, 2.7014287)
+script = ExtResource("9_onem3")
+
+[node name="basictoilet2" parent="." unique_id=728838925 instance=ExtResource("3_k7m8c")]
+transform = Transform3D(0.7, 0, 0, 0, 0.7, 0, 0, 0, 0.7, -1.7, 0.426, 0.52)
+
+[node name="toiletpaperhandler2" parent="basictoilet2" unique_id=1167997366 instance=ExtResource("4_0snwn")]
+transform = Transform3D(-6.244484e-08, 0, 1.4285715, 0, 1.4285715, 0, -1.4285715, 0, -6.244484e-08, 1.078844, 0.22458386, 0.42028105)
+
+[node name="toiletpaper2" parent="basictoilet2/toiletpaperhandler2" unique_id=1068066708 instance=ExtResource("5_tx2x2")]
+transform = Transform3D(-4.371139e-08, 1, 0, -1, -4.371139e-08, 0, 0, 0, 0.99999994, -0.13596821, 0.0015466213, -0.08146864)
+
+[node name="toiletpartition2" parent="basictoilet2" unique_id=1250815423 instance=ExtResource("6_y8pkc")]
+transform = Transform3D(0.71428573, 0, 0, 0, 0.71428573, 0, 0, 0, 0.71428573, -0.8000001, 0.7345975, 2.7014287)
+
+[node name="toiletpartition3" parent="basictoilet2" unique_id=1171303646 instance=ExtResource("6_y8pkc")]
+transform = Transform3D(0.71428573, 0, 0, 0, 0.71428573, 0, 0, 0, 0.71428573, 0.87142855, 0.7345975, 2.7014287)
+
+[node name="toiletpartition_0012" parent="basictoilet2" unique_id=1645583154 instance=ExtResource("7_i3ixc")]
+transform = Transform3D(0.71428573, 0, 0, 0, 0.71428573, 0, 0, 0, 1.4285715, 1.1285715, 0.7345975, 1.0941019)
+
+[node name="toiletdoor2" parent="basictoilet2" unique_id=1951593818 instance=ExtResource("8_6cmd1")]
+transform = Transform3D(-0.71428573, 0, 1.0785415e-07, 0, 0.71428573, 0, -1.0785415e-07, 0, -0.71428573, -0.5714286, 0.7345975, 2.7014287)
+script = ExtResource("9_onem3")
+
+[node name="basictoilet3" parent="." unique_id=925256957 instance=ExtResource("3_k7m8c")]
+transform = Transform3D(0.7, 0, 0, 0, 0.7, 0, 0, 0, 0.7, -3.24, 0.426, 0.52)
+
+[node name="toiletpaperhandler2" parent="basictoilet3" unique_id=1548766107 instance=ExtResource("4_0snwn")]
+transform = Transform3D(-6.244484e-08, 0, 1.4285715, 0, 1.4285715, 0, -1.4285715, 0, -6.244484e-08, 1.078844, 0.22458386, 0.42028105)
+
+[node name="toiletpaper2" parent="basictoilet3/toiletpaperhandler2" unique_id=340853517 instance=ExtResource("5_tx2x2")]
+transform = Transform3D(-4.371139e-08, 1, 0, -1, -4.371139e-08, 0, 0, 0, 0.99999994, -0.13596821, 0.0015466213, -0.08146864)
+
+[node name="toiletpartition2" parent="basictoilet3" unique_id=2076251006 instance=ExtResource("6_y8pkc")]
+transform = Transform3D(0.71428573, 0, 0, 0, 0.71428573, 0, 0, 0, 0.71428573, -0.8000001, 0.7345975, 2.7014287)
+
+[node name="toiletpartition3" parent="basictoilet3" unique_id=871089739 instance=ExtResource("6_y8pkc")]
+transform = Transform3D(0.71428573, 0, 0, 0, 0.71428573, 0, 0, 0, 0.71428573, 0.87142855, 0.7345975, 2.7014287)
+
+[node name="toiletpartition_0012" parent="basictoilet3" unique_id=1732998891 instance=ExtResource("7_i3ixc")]
+transform = Transform3D(0.71428573, 0, 0, 0, 0.71428573, 0, 0, 0, 1.4285715, 1.1285715, 0.7345975, 1.0941019)
+
+[node name="toiletdoor2" parent="basictoilet3" unique_id=471123470 instance=ExtResource("8_6cmd1")]
+transform = Transform3D(-0.71428573, 0, 1.0785415e-07, 0, 0.71428573, 0, -1.0785415e-07, 0, -0.71428573, -0.5714286, 0.7345975, 2.7014287)
+script = ExtResource("9_onem3")
+
+[node name="toiletsink2" parent="." unique_id=1437070090 instance=ExtResource("10_4ti8g")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1, 0.9, 5.561)
+
+[node name="toiletpipeforsink2" parent="toiletsink2" unique_id=1579375988 instance=ExtResource("11_bitlu")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.5047243, 0.36191618, 0.01819992)
+
+[node name="toiletpipeforsink3" parent="toiletsink2" unique_id=981352821 instance=ExtResource("11_bitlu")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.5089282, 0.36191618, 0.01819992)
+
+[node name="toiletsink3" parent="." unique_id=1621713562 instance=ExtResource("10_4ti8g")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1, 0.9, 5.561)
+
+[node name="toiletpipeforsink2" parent="toiletsink3" unique_id=1565701429 instance=ExtResource("11_bitlu")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.5047243, 0.36191618, 0.01819992)
+
+[node name="toiletpipeforsink3" parent="toiletsink3" unique_id=531653841 instance=ExtResource("11_bitlu")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.5089282, 0.36191618, 0.01819992)
+
+[node name="toileturinal2" parent="." unique_id=27204120 instance=ExtResource("12_i3pvg")]
+transform = Transform3D(-0.7, 6.119594e-08, -2.6749595e-15, 0, -3.059797e-08, -0.7, -6.119594e-08, -0.7, 3.059797e-08, 1.5, 0.75, 0.17000014)
+
+[node name="toileturinal3" parent="." unique_id=893764320 instance=ExtResource("12_i3pvg")]
+transform = Transform3D(-0.7, 6.119594e-08, -2.6749595e-15, 0, -3.059797e-08, -0.7, -6.119594e-08, -0.7, 3.059797e-08, 2.75, 0.75, 0.17000024)
+
+[node name="SpotLight3D2" type="SpotLight3D" parent="." unique_id=1123093411]
+transform = Transform3D(1, 0, 0, 0, -4.371139e-08, 1, 0, -1, -4.371139e-08, 0, 3.5, 2.75)
+light_energy = 10.0
+spot_range = 6.0
+spot_angle = 50.0
