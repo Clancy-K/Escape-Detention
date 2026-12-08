@@ -1,9 +1,9 @@
 [gd_resource type="BoneMap" format=3 uid="uid://dkjmtddj5h4yq"]
 
-[sub_resource type="SkeletonProfileHumanoid" id="SkeletonProfileHumanoid_ana5x"]
+[sub_resource type="SkeletonProfileHumanoid" id="SkeletonProfileHumanoid_nrtdw"]
 
 [resource]
-profile = SubResource("SkeletonProfileHumanoid_ana5x")
+profile = SubResource("SkeletonProfileHumanoid_nrtdw")
 bonemap = null
 bone_map/Root = &""
 bone_map/Hips = &"DEF-spine"
