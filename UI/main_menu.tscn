@@ -42,10 +42,10 @@ look_target = Vector3(6, 0, 1.5)
 swing_angle = 15.0
 
 [node name="MenuLayer" type="CanvasLayer" parent="." unique_id=1696336473]
+unique_name_in_owner = true
 script = ExtResource("2_k0a0m")
 
 [node name="MainMenu" type="Control" parent="MenuLayer" unique_id=1338636987]
-visible = false
 layout_mode = 3
 anchors_preset = 15
 anchor_right = 1.0
@@ -168,6 +168,7 @@ layout_mode = 2
 text = "Back"
 
 [node name="JoinMenu" type="Control" parent="MenuLayer" unique_id=805799007]
+visible = false
 layout_mode = 3
 anchors_preset = 0
 offset_right = 40.0
@@ -468,6 +469,7 @@ bones/198/rotation = Quaternion(0.03222787, 0.76883984, -0.6374222, 0.03923926)
 bones/204/rotation = Quaternion(0.062766604, 0.74271846, -0.6635231, -0.06455036)
 bones/205/rotation = Quaternion(3.791776e-09, 1, 5.9604645e-08, 2.0224519e-08)
 
+[connection signal="pressed" from="MenuLayer/MainMenu/VBoxContainer/StartSinglePlayer" to="MenuLayer" method="_on_start_single_player_pressed"]
 [connection signal="pressed" from="MenuLayer/MainMenu/VBoxContainer/HostGame" to="MenuLayer" method="_on_host_game_pressed"]
 [connection signal="pressed" from="MenuLayer/MainMenu/VBoxContainer/JoinGame" to="MenuLayer" method="_on_join_game_pressed"]
 [connection signal="pressed" from="MenuLayer/MainMenu/VBoxContainer/Settings" to="MenuLayer" method="_on_settings_pressed"]

@@ -11,7 +11,7 @@ config_version=5
 [application]
 
 config/name="Escape Detenion"
-run/main_scene="uid://madxcic0puuq"
+run/main_scene="uid://did5bw88jrnlc"
 config/features=PackedStringArray("4.7", "GL Compatibility")
 config/icon="res://icon.svg"
 
