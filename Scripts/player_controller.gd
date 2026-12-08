@@ -1,6 +1,6 @@
 # res://Scripts/player_controller.gd
 extends CharacterBody3D
-class_name PlayerController
+class_name PlayerControllerBad
 
 ## One player character. Each peer owns exactly one player (its multiplayer
 ## authority); remote players are driven by their MultiplayerSynchronizer.

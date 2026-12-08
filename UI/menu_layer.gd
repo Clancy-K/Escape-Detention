@@ -120,7 +120,6 @@ var is_multiplayer: bool:
 		return is_guest or is_hosting
 
 
-
 # Called when the node enters the scene tree for the first time.
 func _ready() -> void:
 	multiplayer.peer_connected.connect(_on_player_connected)
@@ -137,7 +136,6 @@ func _ready() -> void:
 	settings_menu.hide()
 	players = SyncedPlayerList.new(itemlist_peers)
 
-	
 
 # Main menu
 func _on_host_game_pressed() -> void:
@@ -192,7 +190,6 @@ func _on_join_pressed() -> void:
 		is_guest = true
 		join_menu.hide()
 		main_menu.show()
-		
 
 
 func _on_back_from_join_pressed() -> void:
@@ -226,7 +223,6 @@ func join_game():
 func leave_game():
 	multiplayer.multiplayer_peer = null
 	players.clear()
-		
 
 
 func create_game():
@@ -264,9 +260,11 @@ func player_loaded():
 		if players_loaded == players.size():
 			start_game.rpc()
 
+
 @rpc("authority", "call_local", "reliable")
 func start_game():
 	get_tree().change_scene_to_file(GAME_SCENE_PATH)
+	
 
 
 # When a peer connects, send them my player info.
@@ -283,12 +281,10 @@ func _register_player(new_player_info: Dictionary):
 	player_connected.emit(new_player_id, new_player_info)
 
 
-
 func _on_player_disconnected(id: int):
 	players.erase(id)
 	player_disconnected.emit(id)
 
-	
 
 func _on_connected_ok():
 	var peer_id = multiplayer.get_unique_id()

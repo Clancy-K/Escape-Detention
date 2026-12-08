@@ -61,15 +61,23 @@ var interaction_target: Node3D = null
 
 var _character_visual: Node3D = null
 var _anim_player: AnimationPlayer = null
-var _current_animation: StringName = &"":
-	set(value):
-		if value == _current_animation:
-			return
-		if is_local_player:
-			_current_animation = value
-		else:
-			# Remote peer received a new animation state from MultiplayerSynchronizer
-			_set_animation(value)
+
+# The setter is unnecessary, as _set_animation is only called when
+# receiving a new state anyways. Plus, now there's no infinite recursion
+# loop.
+var _current_animation: StringName = &""
+#var _current_animation: StringName:
+	#get():
+		#return goob
+	#set(value):
+		#if value == goob:
+			#return
+		#if is_local_player:
+			#goob = value
+		#else:
+			## Remote peer received a new animation state from MultiplayerSynchronizer
+			#_set_animation(value)
+			
 var _animation_keys: Dictionary = {}
 var _interaction_area: Area3D = null
 
@@ -111,6 +119,7 @@ func _ready() -> void:
 		_setup_pause_menu()
 		
 	_refresh_local_authority()
+	#set_multiplayer_authority(multiplayer.get_unique_id())
 
 func _refresh_local_authority() -> void:
 	var was_local := is_local_player
@@ -204,8 +213,9 @@ func set_character(scene: PackedScene) -> void:
 
 	_anim_player = _character_visual.find_child("AnimationPlayer", true, false) as AnimationPlayer
 	_animation_keys.clear()
-	_current_animation = &""
-	_set_animation(idle_animation)
+	#_current_animation = &""
+	#_set_animation(idle_animation)
+	_set_animation(&"")
 
 
 func _spawn_character() -> void:

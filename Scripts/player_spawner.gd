@@ -1,3 +1,4 @@
+class_name PlayerSpawner
 extends Node3D
 
 ## Spawns one player per connected peer, each with a chosen character.

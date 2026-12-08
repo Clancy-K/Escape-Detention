@@ -1,5 +1,6 @@
 [gd_scene format=3 uid="uid://madxcic0puuq"]
 
+[ext_resource type="Script" uid="uid://khbw0o74cyvk" path="res://Scripts/school.gd" id="1_c8duk"]
 [ext_resource type="PackedScene" uid="uid://dxu7de4tgowrn" path="res://Scenes/player.tscn" id="1_ti8f2"]
 [ext_resource type="PackedScene" uid="uid://cckrxhlvv6nw1" path="res://Scenes/Rooms/hall_and_bathroom.tscn" id="2_c8duk"]
 [ext_resource type="PackedScene" uid="uid://v8pbnf74ncii" path="res://Scenes/Rooms/ChemestryLab.tscn" id="3_uppob"]
@@ -8,6 +9,7 @@
 [ext_resource type="PackedScene" uid="uid://bp7rr05xp81ru" path="res://Scenes/Rooms/Homeroom.tscn" id="6_a250a"]
 [ext_resource type="PackedScene" uid="uid://bgp3s1sm3jsbo" path="res://Scenes/Rooms/Cafeteria.tscn" id="7_m4eou"]
 [ext_resource type="PackedScene" uid="uid://pkcnmj4rkip7" path="res://Scenes/Rooms/principals_and_detention.tscn" id="8_26ouj"]
+[ext_resource type="PackedScene" uid="uid://ca8hfx3pu81w7" path="res://Scenes/player_spawner.tscn" id="10_uppob"]
 
 [sub_resource type="ProceduralSkyMaterial" id="ProceduralSkyMaterial_jt518"]
 sky_top_color = Color(0.6313726, 0.74509805, 1, 1)
@@ -23,12 +25,10 @@ background_mode = 2
 sky = SubResource("Sky_ana5x")
 
 [node name="School" type="Node3D" unique_id=1116406952]
+script = ExtResource("1_c8duk")
 
 [node name="DirectionalLight3D" type="DirectionalLight3D" parent="." unique_id=1939804590]
 transform = Transform3D(1, 0, 0, 0, 0.49999997, 0.8660254, 0, -0.8660254, 0.49999997, -1, 10, 0)
-
-[node name="Player" parent="." unique_id=1927745350 instance=ExtResource("1_ti8f2")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 13.768899)
 
 [node name="Hall_and_Bathroom" parent="." unique_id=2013696888 instance=ExtResource("2_c8duk")]
 
@@ -52,3 +52,7 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 15)
 
 [node name="WorldEnvironment" type="WorldEnvironment" parent="." unique_id=209498311]
 environment = SubResource("Environment_r4ihy")
+
+[node name="PlayerSpawner" parent="." unique_id=469067940 instance=ExtResource("10_uppob")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.048116684, 0, 15.410877)
+player_scene = ExtResource("1_ti8f2")
