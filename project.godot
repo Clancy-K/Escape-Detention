@@ -123,6 +123,10 @@ Sprint={
 "events": []
 }
 
+[navigation]
+
+3d/warnings/navmesh_edge_merge_errors=false
+
 [physics]
 
 3d/physics_engine="Jolt Physics"

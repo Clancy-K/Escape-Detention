@@ -1,9 +1,9 @@
 [gd_scene format=4 uid="uid://c5mi1gb0pr3e4"]
 
 [ext_resource type="PackedScene" uid="uid://t1v0bi0328u6" path="res://Scenes/Props/door.tscn" id="1_fh7r4"]
-[ext_resource type="Texture2D" uid="uid://cj51dgudex0to" path="res://Assets/3D/StylooClassroomAssetPack GLTF & FBX/walls/GLB/walldoor_003_wall3t_color.png" id="2_vcmdn"]
-[ext_resource type="Texture2D" uid="uid://bss71tiya8ng5" path="res://Assets/3D/StylooClassroomAssetPack GLTF & FBX/walls/GLB/walldoor_003_wall3t_metallic-wall3t_roughness.png" id="3_dy26v"]
-[ext_resource type="Texture2D" uid="uid://cyic2k8ubrnpn" path="res://Assets/3D/StylooClassroomAssetPack GLTF & FBX/walls/GLB/walldoor_003_wall3t_normal.png" id="4_gyf1p"]
+[ext_resource type="Texture2D" uid="uid://nvrqd0yrapr1" path="res://Assets/3D/StylooClassroomAssetPack GLTF & FBX/walls/GLB/walldoor_003_wall3t_color.png" id="2_vcmdn"]
+[ext_resource type="Texture2D" uid="uid://heechjrb8p1o" path="res://Assets/3D/StylooClassroomAssetPack GLTF & FBX/walls/GLB/walldoor_003_wall3t_metallic-wall3t_roughness.png" id="3_dy26v"]
+[ext_resource type="Texture2D" uid="uid://ixmidw5uksm4" path="res://Assets/3D/StylooClassroomAssetPack GLTF & FBX/walls/GLB/walldoor_003_wall3t_normal.png" id="4_gyf1p"]
 
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_3yqcf"]
 resource_name = "wall3t"

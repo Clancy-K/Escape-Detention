@@ -1,17 +1,16 @@
 [gd_scene format=4 uid="uid://bgp3s1sm3jsbo"]
 
 [ext_resource type="PackedScene" uid="uid://c5mi1gb0pr3e4" path="res://Scenes/Props/walldoor.tscn" id="2_skf5d"]
-[ext_resource type="Texture2D" uid="uid://bhljowmy8w0fx" path="res://Assets/3D/StylooClassroomAssetPack GLTF & FBX/walls/GLB/floorpattern_Plane_1.png" id="3_3xgkn"]
-[ext_resource type="Texture2D" uid="uid://d21vkqoa1ow3s" path="res://Assets/3D/StylooClassroomAssetPack GLTF & FBX/walls/GLB/floorpattern_Plane.png" id="4_i4sdl"]
-[ext_resource type="Texture2D" uid="uid://o0ba5p6v24xm" path="res://Assets/3D/StylooClassroomAssetPack GLTF & FBX/walls/GLB/checkerboard-marble-floor-2k.jpg" id="5_hggjp"]
-[ext_resource type="PackedScene" uid="uid://dm7rshxyprses" path="res://Assets/3D/StylooClassroomAssetPack GLTF & FBX/walls/GLB/wallwindow_003.glb" id="5_kiuai"]
-[ext_resource type="PackedScene" uid="uid://cwik4o56h6p3" path="res://Assets/3D/StylooClassroomAssetPack GLTF & FBX/walls/GLB/window.glb" id="6_ip07j"]
-[ext_resource type="PackedScene" uid="uid://ci43trdkhteoq" path="res://Assets/3D/StylooClassroomAssetPack GLTF & FBX/walls/GLB/wall_003.glb" id="8_g2ukd"]
-[ext_resource type="PackedScene" uid="uid://ckhdq3b2a0vdu" path="res://Assets/3D/StylooClassroomAssetPack GLTF & FBX/catferia/GLTF/CAFETERIAchair.glb" id="9_ffli5"]
-[ext_resource type="PackedScene" uid="uid://csdd0g2o43sh1" path="res://Assets/3D/StylooClassroomAssetPack GLTF & FBX/catferia/GLTF/CAFETERIAchair_001.glb" id="10_n1nhk"]
-[ext_resource type="PackedScene" uid="uid://d16vsoqsy3fwk" path="res://Assets/3D/StylooClassroomAssetPack GLTF & FBX/catferia/GLTF/CAFETERIAchair_002.glb" id="11_ol84i"]
-[ext_resource type="PackedScene" uid="uid://rwf8dvkc3rwf" path="res://Assets/3D/StylooClassroomAssetPack GLTF & FBX/catferia/GLTF/CAFETERIAtable.glb" id="12_6t1h0"]
-[ext_resource type="PackedScene" uid="uid://dwlt0i6brtkok" path="res://Assets/3D/StylooClassroomAssetPack GLTF & FBX/catferia/GLTF/CAFETERIAvendingmachine.glb" id="13_cfgt7"]
+[ext_resource type="Texture2D" uid="uid://cohw4u506b1c6" path="res://Assets/3D/StylooClassroomAssetPack GLTF & FBX/walls/GLB/floorpattern_Plane_1.png" id="3_3xgkn"]
+[ext_resource type="Texture2D" uid="uid://dskbrp10ct0g" path="res://Assets/3D/StylooClassroomAssetPack GLTF & FBX/walls/GLB/floorpattern_Plane.png" id="4_i4sdl"]
+[ext_resource type="PackedScene" uid="uid://br2fcao3jctw3" path="res://Assets/3D/StylooClassroomAssetPack GLTF & FBX/walls/GLB/wallwindow_003.glb" id="5_kiuai"]
+[ext_resource type="PackedScene" uid="uid://d51jpc0y6uyi" path="res://Assets/3D/StylooClassroomAssetPack GLTF & FBX/walls/GLB/window.glb" id="6_ip07j"]
+[ext_resource type="PackedScene" uid="uid://bppt84va33oed" path="res://Assets/3D/StylooClassroomAssetPack GLTF & FBX/walls/GLB/wall_003.glb" id="8_g2ukd"]
+[ext_resource type="PackedScene" uid="uid://dkvw1no36c15b" path="res://Assets/3D/StylooClassroomAssetPack GLTF & FBX/catferia/GLTF/CAFETERIAchair.glb" id="9_ffli5"]
+[ext_resource type="PackedScene" uid="uid://dofvibk32wmhw" path="res://Assets/3D/StylooClassroomAssetPack GLTF & FBX/catferia/GLTF/CAFETERIAchair_001.glb" id="10_n1nhk"]
+[ext_resource type="PackedScene" uid="uid://ca36b8mfohv5q" path="res://Assets/3D/StylooClassroomAssetPack GLTF & FBX/catferia/GLTF/CAFETERIAchair_002.glb" id="11_ol84i"]
+[ext_resource type="PackedScene" uid="uid://eqoqdvvcuho4" path="res://Assets/3D/StylooClassroomAssetPack GLTF & FBX/catferia/GLTF/CAFETERIAtable.glb" id="12_6t1h0"]
+[ext_resource type="PackedScene" uid="uid://dsivlsodkkvsq" path="res://Assets/3D/StylooClassroomAssetPack GLTF & FBX/catferia/GLTF/CAFETERIAvendingmachine.glb" id="13_cfgt7"]
 
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_lh4tc"]
 resource_name = "Plane.002"
@@ -53,14 +52,6 @@ _surfaces = [{
 }]
 blend_shape_mode = 0
 shadow_mesh = SubResource("ArrayMesh_elvld")
-
-[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_ct0ta"]
-albedo_color = Color(0.7121294, 0.7121294, 0.71212935, 1)
-albedo_texture = ExtResource("5_hggjp")
-metallic = 0.1
-roughness = 0.75
-uv1_scale = Vector3(2, 1, 2.5)
-uv1_triplanar = true
 
 [sub_resource type="BoxShape3D" id="BoxShape3D_ayudi"]
 size = Vector3(2, 0.01, 2)
@@ -579,7 +570,6 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.8, 0, 0)
 [node name="floorpattern" type="MeshInstance3D" parent="." unique_id=771732001]
 transform = Transform3D(8, 0, 0, 0, 1, 0, 0, 0, 10, 0, 0, 0)
 mesh = SubResource("ArrayMesh_vo1ib")
-surface_material_override/0 = SubResource("StandardMaterial3D_ct0ta")
 
 [node name="StaticBody3D" type="StaticBody3D" parent="floorpattern" unique_id=1958157508]
 

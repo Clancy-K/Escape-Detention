@@ -1,19 +1,19 @@
 [gd_scene format=4 uid="uid://cckrxhlvv6nw1"]
 
-[ext_resource type="Texture2D" uid="uid://3odm4lneh0xa" path="res://Assets/textures/checkerboard-marble-floor-2k.jpg" id="1_ef0av"]
-[ext_resource type="Texture2D" uid="uid://d21vkqoa1ow3s" path="res://Assets/3D/StylooClassroomAssetPack GLTF & FBX/walls/GLB/floorpattern_Plane.png" id="2_ia1vd"]
+[ext_resource type="Texture2D" uid="uid://d38cupl4pgpat" path="res://Assets/textures/checkerboard-marble-floor-2k.jpg" id="1_ef0av"]
+[ext_resource type="Texture2D" uid="uid://dskbrp10ct0g" path="res://Assets/3D/StylooClassroomAssetPack GLTF & FBX/walls/GLB/floorpattern_Plane.png" id="2_ia1vd"]
 [ext_resource type="PackedScene" uid="uid://c5mi1gb0pr3e4" path="res://Scenes/Props/walldoor.tscn" id="4_flhm7"]
-[ext_resource type="PackedScene" uid="uid://ci43trdkhteoq" path="res://Assets/3D/StylooClassroomAssetPack GLTF & FBX/walls/GLB/wall_003.glb" id="5_ef0av"]
-[ext_resource type="PackedScene" uid="uid://nosdcrnjcw34" path="res://Assets/3D/StylooClassroomAssetPack GLTF & FBX/toilet/GLTF/toiletbasictoilet.glb" id="6_57iky"]
-[ext_resource type="PackedScene" uid="uid://bklfhfv6k42vd" path="res://Assets/3D/StylooClassroomAssetPack GLTF & FBX/toilet/GLTF/toiletpaperhandler.glb" id="7_detuc"]
-[ext_resource type="PackedScene" uid="uid://b1uxppimotw0i" path="res://Assets/3D/StylooClassroomAssetPack GLTF & FBX/toilet/GLTF/toiletdoor.glb" id="7_grhpu"]
-[ext_resource type="PackedScene" uid="uid://dkr28klntogw6" path="res://Assets/3D/StylooClassroomAssetPack GLTF & FBX/toilet/GLTF/toiletpartition.glb" id="8_e21ln"]
-[ext_resource type="PackedScene" uid="uid://i32p4iolc3q0" path="res://Assets/3D/StylooClassroomAssetPack GLTF & FBX/toilet/GLTF/toiletpaper.glb" id="8_flhm7"]
+[ext_resource type="PackedScene" uid="uid://bppt84va33oed" path="res://Assets/3D/StylooClassroomAssetPack GLTF & FBX/walls/GLB/wall_003.glb" id="5_ef0av"]
+[ext_resource type="PackedScene" uid="uid://b1xbqsck73ux6" path="res://Assets/3D/StylooClassroomAssetPack GLTF & FBX/toilet/GLTF/toiletbasictoilet.glb" id="6_57iky"]
+[ext_resource type="PackedScene" uid="uid://bgcjx25ndm40y" path="res://Assets/3D/StylooClassroomAssetPack GLTF & FBX/toilet/GLTF/toiletpaperhandler.glb" id="7_detuc"]
+[ext_resource type="PackedScene" uid="uid://cehx41rxrunc1" path="res://Assets/3D/StylooClassroomAssetPack GLTF & FBX/toilet/GLTF/toiletdoor.glb" id="7_grhpu"]
+[ext_resource type="PackedScene" uid="uid://cdbirmn3ckv1q" path="res://Assets/3D/StylooClassroomAssetPack GLTF & FBX/toilet/GLTF/toiletpartition.glb" id="8_e21ln"]
+[ext_resource type="PackedScene" uid="uid://dkhhhm8a6e6b7" path="res://Assets/3D/StylooClassroomAssetPack GLTF & FBX/toilet/GLTF/toiletpaper.glb" id="8_flhm7"]
 [ext_resource type="Script" uid="uid://yoe2kv5jtfbg" path="res://Scripts/Door2.gd" id="9_57iky"]
-[ext_resource type="PackedScene" uid="uid://drlll46x7eypt" path="res://Assets/3D/StylooClassroomAssetPack GLTF & FBX/toilet/GLTF/toiletpartition_001.glb" id="9_xe5nw"]
-[ext_resource type="PackedScene" uid="uid://b60btxgi1un1k" path="res://Assets/3D/StylooClassroomAssetPack GLTF & FBX/toilet/GLTF/toiletsink.glb" id="12_ef0av"]
-[ext_resource type="PackedScene" uid="uid://n2dp47utsfqr" path="res://Assets/3D/StylooClassroomAssetPack GLTF & FBX/toilet/GLTF/toiletpipeforsink.glb" id="13_57iky"]
-[ext_resource type="PackedScene" uid="uid://xf14o8jww5y5" path="res://Assets/3D/StylooClassroomAssetPack GLTF & FBX/toilet/GLTF/toileturinal.glb" id="14_57iky"]
+[ext_resource type="PackedScene" uid="uid://b8aar6rdstl72" path="res://Assets/3D/StylooClassroomAssetPack GLTF & FBX/toilet/GLTF/toiletpartition_001.glb" id="9_xe5nw"]
+[ext_resource type="PackedScene" uid="uid://1qtw5ua74y0k" path="res://Assets/3D/StylooClassroomAssetPack GLTF & FBX/toilet/GLTF/toiletsink.glb" id="12_ef0av"]
+[ext_resource type="PackedScene" uid="uid://c0r0l4k854f8q" path="res://Assets/3D/StylooClassroomAssetPack GLTF & FBX/toilet/GLTF/toiletpipeforsink.glb" id="13_57iky"]
+[ext_resource type="PackedScene" uid="uid://n8efumex67mf" path="res://Assets/3D/StylooClassroomAssetPack GLTF & FBX/toilet/GLTF/toileturinal.glb" id="14_57iky"]
 
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_lh4tc"]
 resource_name = "Plane.002"
@@ -56,13 +56,6 @@ _surfaces = [{
 blend_shape_mode = 0
 shadow_mesh = SubResource("ArrayMesh_vq70s")
 
-[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_5ku66"]
-albedo_texture = ExtResource("1_ef0av")
-metallic = 0.1
-roughness = 0.75
-uv1_scale = Vector3(4, 5, 1)
-uv1_offset = Vector3(0.5, 0, 0)
-
 [sub_resource type="BoxShape3D" id="BoxShape3D_fc22x"]
 size = Vector3(2, 0.01, 2)
 
@@ -71,7 +64,7 @@ size = Vector3(2, 0.01, 2)
 [node name="floorpattern" type="MeshInstance3D" parent="." unique_id=410220586]
 transform = Transform3D(8, 0, 0, 0, 1, 0, 0, 0, 10, 0, 0, 0)
 mesh = SubResource("ArrayMesh_q1nr5")
-surface_material_override/0 = SubResource("StandardMaterial3D_5ku66")
+metadata/_edit_lock_ = true
 
 [node name="StaticBody3D" type="StaticBody3D" parent="floorpattern" unique_id=2092047213]
 

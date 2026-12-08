@@ -1,14 +1,14 @@
 [gd_scene format=4 uid="uid://cmv5ecl5sriqu"]
 
 [ext_resource type="PackedScene" uid="uid://f8winuvflcn2" path="res://Scenes/Rooms/Classroom_base.tscn" id="1_cx3x8"]
-[ext_resource type="Texture2D" uid="uid://6ot26g30rlec" path="res://Assets/3D/StylooClassroomAssetPack GLTF & FBX/ArtRoom/glb/easel_ImphenziaPalette01-256-Gradient.png" id="2_wrjby"]
-[ext_resource type="PackedScene" uid="uid://nya0n7ddkpfx" path="res://Assets/3D/StylooClassroomAssetPack GLTF & FBX/ArtRoom/glb/painting.glb" id="3_m40vc"]
-[ext_resource type="Texture2D" uid="uid://cyak2ti0pu8g1" path="res://Assets/3D/StylooClassroomAssetPack GLTF & FBX/ArtRoom/glb/easel_001_ImphenziaPalette01-256-Gradient.png" id="4_57jnx"]
-[ext_resource type="PackedScene" uid="uid://quwdmdi22lfa" path="res://Assets/3D/StylooClassroomAssetPack GLTF & FBX/ArtRoom/glb/stool.glb" id="4_ukkrm"]
-[ext_resource type="PackedScene" uid="uid://j5p4kedp4sj1" path="res://Assets/3D/StylooClassroomAssetPack GLTF & FBX/ArtRoom/glb/table_001.glb" id="5_ukkrm"]
-[ext_resource type="PackedScene" uid="uid://cvrdhwv7a0707" path="res://Assets/3D/StylooClassroomAssetPack GLTF & FBX/ArtRoom/glb/stool_001.glb" id="6_3qaiw"]
-[ext_resource type="PackedScene" uid="uid://chgxl6lns0ig7" path="res://Assets/3D/StylooClassroomAssetPack GLTF & FBX/ArtRoom/glb/statue.glb" id="6_bgx51"]
-[ext_resource type="PackedScene" uid="uid://c7rbb5pech25i" path="res://Assets/3D/StylooClassroomAssetPack GLTF & FBX/ArtRoom/glb/paintingbig.glb" id="7_3qaiw"]
+[ext_resource type="Texture2D" uid="uid://b67tycgudubso" path="res://Assets/3D/StylooClassroomAssetPack GLTF & FBX/ArtRoom/glb/easel_ImphenziaPalette01-256-Gradient.png" id="2_wrjby"]
+[ext_resource type="PackedScene" uid="uid://bxqf5haekk75o" path="res://Assets/3D/StylooClassroomAssetPack GLTF & FBX/ArtRoom/glb/painting.glb" id="3_m40vc"]
+[ext_resource type="Texture2D" uid="uid://bw36ikv3sirn5" path="res://Assets/3D/StylooClassroomAssetPack GLTF & FBX/ArtRoom/glb/easel_001_ImphenziaPalette01-256-Gradient.png" id="4_57jnx"]
+[ext_resource type="PackedScene" uid="uid://gnh3p2vx1jnr" path="res://Assets/3D/StylooClassroomAssetPack GLTF & FBX/ArtRoom/glb/stool.glb" id="4_ukkrm"]
+[ext_resource type="PackedScene" uid="uid://cos4akw484seo" path="res://Assets/3D/StylooClassroomAssetPack GLTF & FBX/ArtRoom/glb/table_001.glb" id="5_ukkrm"]
+[ext_resource type="PackedScene" uid="uid://tmjbsn5aai4b" path="res://Assets/3D/StylooClassroomAssetPack GLTF & FBX/ArtRoom/glb/stool_001.glb" id="6_3qaiw"]
+[ext_resource type="PackedScene" uid="uid://cwfdwwolar8tw" path="res://Assets/3D/StylooClassroomAssetPack GLTF & FBX/ArtRoom/glb/statue.glb" id="6_bgx51"]
+[ext_resource type="PackedScene" uid="uid://c1hhhfjl2wmrp" path="res://Assets/3D/StylooClassroomAssetPack GLTF & FBX/ArtRoom/glb/paintingbig.glb" id="7_3qaiw"]
 
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_vxjla"]
 resource_name = "normal "
