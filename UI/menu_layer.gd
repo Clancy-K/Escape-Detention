@@ -29,7 +29,7 @@ class SyncedPlayerList:
 
 
 const GAME_SCENE_PATH := "res://Scenes/school.tscn"
-const MAX_CLIENTS := 2
+const MAX_CLIENTS := 4
 const DEFAULT_SERVER_IP := "127.0.0.1"
 const PORT := 9218
 const SERVER_ID := 1
