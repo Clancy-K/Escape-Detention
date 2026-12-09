@@ -1,0 +1,59 @@
+[gd_scene format=3 uid="uid://csjelqyxwv0d0"]
+
+[ext_resource type="Script" uid="uid://bmmlgwpr284ef" path="res://Scripts/teacher.gd" id="1_pnpsl"]
+
+[sub_resource type="SceneReplicationConfig" id="SceneReplicationConfig_6fqrr"]
+
+[sub_resource type="CapsuleShape3D" id="CapsuleShape3D_f60y1"]
+radius = 0.35
+height = 1.8
+
+[sub_resource type="SphereShape3D" id="SphereShape3D_x4oa5"]
+radius = 1.9966242
+
+[node name="Teacher" type="CharacterBody3D" unique_id=552444598 groups=["teachers"]]
+collision_layer = 9
+script = ExtResource("1_pnpsl")
+
+[node name="MultiplayerSynchronizer" type="MultiplayerSynchronizer" parent="." unique_id=786802561]
+replication_config = SubResource("SceneReplicationConfig_6fqrr")
+
+[node name="NavigationAgent3D" type="NavigationAgent3D" parent="." unique_id=1418035200]
+path_desired_distance = 0.5
+path_height_offset = 0.45
+debug_enabled = true
+debug_use_custom = true
+debug_path_custom_color = Color(1, 0.31, 0.31, 1)
+debug_path_custom_point_size = 18.86
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=727968696]
+transform = Transform3D(0.75, 0, 0, 0, 0.75, 0, 0, 0, 0.75, 0, 0.68, 0)
+shape = SubResource("CapsuleShape3D_f60y1")
+disabled = true
+
+[node name="TargetUpdateTimer" type="Timer" parent="." unique_id=679113422]
+wait_time = 0.5
+
+[node name="RayCast3D" type="RayCast3D" parent="." unique_id=1859597725]
+transform = Transform3D(-1, -3.496911e-07, 3.821371e-15, 0, -1.7484555e-07, -1, 8.742278e-08, -4, 4.371139e-08, 0, 1, 0)
+collision_mask = 11
+collide_with_areas = true
+
+[node name="CaptureArea" type="Area3D" parent="." unique_id=1820366430]
+collision_layer = 0
+collision_mask = 2
+
+[node name="CaptureShape" type="CollisionShape3D" parent="CaptureArea" unique_id=479907359]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.7330931, 0)
+shape = SubResource("SphereShape3D_x4oa5")
+debug_color = Color(0.8306368, 0.0014416123, 0.9451644, 0.41960785)
+
+[node name="GiveUpTimer" type="Timer" parent="." unique_id=1152969890]
+wait_time = 3.0
+one_shot = true
+
+[node name="ImmunityTimer" type="Timer" parent="." unique_id=126576854]
+wait_time = 5.0
+one_shot = true
+
+[connection signal="timeout" from="GiveUpTimer" to="." method="_on_give_up_timer_timeout"]

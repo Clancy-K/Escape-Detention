@@ -35,6 +35,11 @@ version_control/autoload_on_startup=true
 
 enabled=PackedStringArray()
 
+[global_group]
+
+teachers=""
+player="All instantiated players"
+
 [input]
 
 Interact={
@@ -122,6 +127,13 @@ Sprint={
 "deadzone": 0.2,
 "events": []
 }
+
+[layer_names]
+
+3d_physics/layer_1="Normal things"
+3d_physics/layer_2="Players"
+3d_physics/layer_3="Doors"
+3d_physics/layer_4="Player hiding spots"
 
 [navigation]
 

@@ -42,7 +42,6 @@ materials/extract_path=""
 _subresources={
 "nodes": {
 "PATH:toiletbasictoilet": {
-"generate/navmesh": 1,
 "generate/physics": true,
 "physics/shape_type": 1
 }

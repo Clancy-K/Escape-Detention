@@ -1,21 +1,22 @@
 [gd_scene format=4 uid="uid://pkcnmj4rkip7"]
 
 [ext_resource type="PackedScene" uid="uid://c5mi1gb0pr3e4" path="res://Scenes/Props/walldoor.tscn" id="1_cgjq6"]
-[ext_resource type="Texture2D" uid="uid://bhljowmy8w0fx" path="res://Assets/3D/StylooClassroomAssetPack GLTF & FBX/walls/GLB/floorpattern_Plane_1.png" id="2_l2c5f"]
-[ext_resource type="Texture2D" uid="uid://d21vkqoa1ow3s" path="res://Assets/3D/StylooClassroomAssetPack GLTF & FBX/walls/GLB/floorpattern_Plane.png" id="3_j084f"]
-[ext_resource type="PackedScene" uid="uid://ci43trdkhteoq" path="res://Assets/3D/StylooClassroomAssetPack GLTF & FBX/walls/GLB/wall_003.glb" id="5_l2c5f"]
-[ext_resource type="PackedScene" uid="uid://dm7rshxyprses" path="res://Assets/3D/StylooClassroomAssetPack GLTF & FBX/walls/GLB/wallwindow_003.glb" id="6_x5vxe"]
-[ext_resource type="PackedScene" uid="uid://cwik4o56h6p3" path="res://Assets/3D/StylooClassroomAssetPack GLTF & FBX/walls/GLB/window.glb" id="7_vyt5m"]
-[ext_resource type="PackedScene" uid="uid://bfy2dxpa32u52" path="res://Assets/3D/StylooClassroomAssetPack GLTF & FBX/principal office/GLTF/PRINCIPALOFFICEdesk.glb" id="8_nv1o5"]
-[ext_resource type="PackedScene" uid="uid://cvgxg88qcbnqv" path="res://Assets/3D/StylooClassroomAssetPack GLTF & FBX/principal office/GLTF/PRINCIPALOFFICEprincipalchair.glb" id="9_gk7tr"]
-[ext_resource type="PackedScene" uid="uid://bcuf0g2c82e3u" path="res://Assets/3D/StylooClassroomAssetPack GLTF & FBX/principal office/GLTF/PRINCIPALOFFICEchair.glb" id="10_gk7tr"]
-[ext_resource type="PackedScene" uid="uid://c7e2ntqg56ofu" path="res://Assets/3D/StylooClassroomAssetPack GLTF & FBX/principal office/GLTF/PRINCIPALOFFICEshelf.glb" id="11_tlwmm"]
-[ext_resource type="PackedScene" uid="uid://s3uflg35b7wb" path="res://Assets/3D/StylooClassroomAssetPack GLTF & FBX/principal office/GLTF/PRINCIPALOFFICEdrawer.glb" id="12_t34tq"]
-[ext_resource type="PackedScene" uid="uid://dlyg6q7kqdvbo" path="res://Assets/3D/StylooClassroomAssetPack GLTF & FBX/ArtRoom/glb/paintingreal.glb" id="13_vy0xe"]
-[ext_resource type="PackedScene" uid="uid://bcvu4au5ixwln" path="res://Assets/3D/StylooClassroomAssetPack GLTF & FBX/ArtRoom/glb/paintingreal_001.glb" id="14_7sker"]
-[ext_resource type="PackedScene" uid="uid://cjpc8is21kuso" path="res://Assets/3D/StylooClassroomAssetPack GLTF & FBX/ArtRoom/glb/paintingreference_002.glb" id="15_goo37"]
-[ext_resource type="PackedScene" uid="uid://cgvpqvhif1ejn" path="res://Assets/3D/StylooClassroomAssetPack GLTF & FBX/ArtRoom/glb/paintingreference_003.glb" id="16_mbcpn"]
-[ext_resource type="PackedScene" uid="uid://chgxl6lns0ig7" path="res://Assets/3D/StylooClassroomAssetPack GLTF & FBX/ArtRoom/glb/statue.glb" id="17_eawce"]
+[ext_resource type="Texture2D" uid="uid://cohw4u506b1c6" path="res://Assets/3D/StylooClassroomAssetPack GLTF & FBX/walls/GLB/floorpattern_Plane_1.png" id="2_l2c5f"]
+[ext_resource type="Texture2D" uid="uid://dskbrp10ct0g" path="res://Assets/3D/StylooClassroomAssetPack GLTF & FBX/walls/GLB/floorpattern_Plane.png" id="3_j084f"]
+[ext_resource type="PackedScene" uid="uid://bppt84va33oed" path="res://Assets/3D/StylooClassroomAssetPack GLTF & FBX/walls/GLB/wall_003.glb" id="5_l2c5f"]
+[ext_resource type="PackedScene" uid="uid://br2fcao3jctw3" path="res://Assets/3D/StylooClassroomAssetPack GLTF & FBX/walls/GLB/wallwindow_003.glb" id="6_x5vxe"]
+[ext_resource type="PackedScene" uid="uid://d51jpc0y6uyi" path="res://Assets/3D/StylooClassroomAssetPack GLTF & FBX/walls/GLB/window.glb" id="7_vyt5m"]
+[ext_resource type="PackedScene" uid="uid://brr0hn2611lje" path="res://Assets/3D/StylooClassroomAssetPack GLTF & FBX/principal office/GLTF/PRINCIPALOFFICEdesk.glb" id="8_nv1o5"]
+[ext_resource type="PackedScene" uid="uid://nmsg5cx38w0q" path="res://Assets/3D/StylooClassroomAssetPack GLTF & FBX/principal office/GLTF/PRINCIPALOFFICEprincipalchair.glb" id="9_gk7tr"]
+[ext_resource type="PackedScene" uid="uid://x0bcljd08f2p" path="res://Assets/3D/StylooClassroomAssetPack GLTF & FBX/principal office/GLTF/PRINCIPALOFFICEchair.glb" id="10_gk7tr"]
+[ext_resource type="Script" uid="uid://clvr34p6vihlh" path="res://Scenes/Rooms/actual_detention_room.gd" id="10_vy0xe"]
+[ext_resource type="PackedScene" uid="uid://btlxws8kbthiw" path="res://Assets/3D/StylooClassroomAssetPack GLTF & FBX/principal office/GLTF/PRINCIPALOFFICEshelf.glb" id="11_tlwmm"]
+[ext_resource type="PackedScene" uid="uid://c7q8qoilg7ebx" path="res://Assets/3D/StylooClassroomAssetPack GLTF & FBX/principal office/GLTF/PRINCIPALOFFICEdrawer.glb" id="12_t34tq"]
+[ext_resource type="PackedScene" uid="uid://dvcws2axawhfe" path="res://Assets/3D/StylooClassroomAssetPack GLTF & FBX/ArtRoom/glb/paintingreal.glb" id="13_vy0xe"]
+[ext_resource type="PackedScene" uid="uid://cmiao2piwt7gw" path="res://Assets/3D/StylooClassroomAssetPack GLTF & FBX/ArtRoom/glb/paintingreal_001.glb" id="14_7sker"]
+[ext_resource type="PackedScene" uid="uid://dx57avr1mx45y" path="res://Assets/3D/StylooClassroomAssetPack GLTF & FBX/ArtRoom/glb/paintingreference_002.glb" id="15_goo37"]
+[ext_resource type="PackedScene" uid="uid://by5wbvnhll5nu" path="res://Assets/3D/StylooClassroomAssetPack GLTF & FBX/ArtRoom/glb/paintingreference_003.glb" id="16_mbcpn"]
+[ext_resource type="PackedScene" uid="uid://cwfdwwolar8tw" path="res://Assets/3D/StylooClassroomAssetPack GLTF & FBX/ArtRoom/glb/statue.glb" id="17_eawce"]
 [ext_resource type="PackedScene" uid="uid://85df5uqh1acr" path="res://Scenes/Props/desk_chair_out.tscn" id="18_vy0xe"]
 
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_lh4tc"]
@@ -62,6 +63,9 @@ shadow_mesh = SubResource("ArrayMesh_vyt5m")
 [sub_resource type="BoxShape3D" id="BoxShape3D_tlwmm"]
 size = Vector3(2, 0.01, 2)
 
+[sub_resource type="BoxShape3D" id="BoxShape3D_x4oa5"]
+size = Vector3(6, 2, 10)
+
 [node name="Principals_and_detention" type="Node3D" unique_id=1521594237]
 
 [node name="floorpattern" type="MeshInstance3D" parent="." unique_id=876132884]
@@ -103,43 +107,43 @@ mesh = SubResource("ArrayMesh_nv1o5")
 [node name="CollisionShape3D" type="CollisionShape3D" parent="Detention/floorpattern2/StaticBody3D" unique_id=797684999]
 shape = SubResource("BoxShape3D_tlwmm")
 
-[node name="wall_0032" type="Node3D" parent="Detention" unique_id=1303603917 instance=ExtResource("5_l2c5f")]
+[node name="wall_0032" parent="Detention" unique_id=1303603917 instance=ExtResource("5_l2c5f")]
 transform = Transform3D(-1, 0, 8.742278e-08, 0, 1, 0, -8.742278e-08, 0, -1, -4, 0, 0)
 
-[node name="wall_0033" type="Node3D" parent="Detention" unique_id=1368968477 instance=ExtResource("5_l2c5f")]
+[node name="wall_0033" parent="Detention" unique_id=1368968477 instance=ExtResource("5_l2c5f")]
 transform = Transform3D(-1, 0, 8.742278e-08, 0, 1, 0, -8.742278e-08, 0, -1, -6, 0, -2.3841858e-07)
 
-[node name="wall_0034" type="Node3D" parent="Detention" unique_id=304012114 instance=ExtResource("5_l2c5f")]
+[node name="wall_0034" parent="Detention" unique_id=304012114 instance=ExtResource("5_l2c5f")]
 transform = Transform3D(-1, 0, 8.742278e-08, 0, 1, 0, -8.742278e-08, 0, -1, -2, 0, 0)
 
-[node name="wall_0036" type="Node3D" parent="Detention" unique_id=900781556 instance=ExtResource("5_l2c5f")]
+[node name="wall_0036" parent="Detention" unique_id=900781556 instance=ExtResource("5_l2c5f")]
 transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, 2.9999995, 0, 3)
 
-[node name="wall_0037" type="Node3D" parent="Detention" unique_id=1477814528 instance=ExtResource("5_l2c5f")]
+[node name="wall_0037" parent="Detention" unique_id=1477814528 instance=ExtResource("5_l2c5f")]
 transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, 2.9999995, 0, 5)
 
-[node name="wall_0038" type="Node3D" parent="Detention" unique_id=1987407157 instance=ExtResource("5_l2c5f")]
+[node name="wall_0038" parent="Detention" unique_id=1987407157 instance=ExtResource("5_l2c5f")]
 transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, 3, 0, 1)
 
-[node name="wall_0039" type="Node3D" parent="Detention" unique_id=235585171 instance=ExtResource("5_l2c5f")]
+[node name="wall_0039" parent="Detention" unique_id=235585171 instance=ExtResource("5_l2c5f")]
 transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, -7.0000005, 0, 3)
 
-[node name="wall_0040" type="Node3D" parent="Detention" unique_id=703298979 instance=ExtResource("5_l2c5f")]
+[node name="wall_0040" parent="Detention" unique_id=703298979 instance=ExtResource("5_l2c5f")]
 transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, -7.0000005, 0, 5)
 
-[node name="wall_0041" type="Node3D" parent="Detention" unique_id=844033162 instance=ExtResource("5_l2c5f")]
+[node name="wall_0041" parent="Detention" unique_id=844033162 instance=ExtResource("5_l2c5f")]
 transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, -7, 0, 0.99999976)
 
-[node name="wall_0042" type="Node3D" parent="Detention" unique_id=418044042 instance=ExtResource("5_l2c5f")]
+[node name="wall_0042" parent="Detention" unique_id=418044042 instance=ExtResource("5_l2c5f")]
 transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, -7.0000005, 0, 3)
 
-[node name="wall_0043" type="Node3D" parent="Detention" unique_id=832454775 instance=ExtResource("5_l2c5f")]
+[node name="wall_0043" parent="Detention" unique_id=832454775 instance=ExtResource("5_l2c5f")]
 transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, -7.0000005, 0, 5)
 
-[node name="wall_0044" type="Node3D" parent="Detention" unique_id=1314825187 instance=ExtResource("5_l2c5f")]
+[node name="wall_0044" parent="Detention" unique_id=1314825187 instance=ExtResource("5_l2c5f")]
 transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, -7, 0, 0.99999976)
 
-[node name="wall_0035" type="Node3D" parent="Detention" unique_id=649679259 instance=ExtResource("5_l2c5f")]
+[node name="wall_0035" parent="Detention" unique_id=649679259 instance=ExtResource("5_l2c5f")]
 transform = Transform3D(-1, 0, 8.742278e-08, 0, 1, 0, -8.742278e-08, 0, -1, 1.9999999, 0, 2.3841858e-07)
 
 [node name="wallwindow_0037" parent="Detention" unique_id=615458026 instance=ExtResource("6_x5vxe")]
@@ -193,6 +197,19 @@ transform = Transform3D(-1.0927847e-08, 0, -0.25, 0, 0.25, 0, 0.25, 0, -1.092784
 [node name="PRINCIPALOFFICEprincipalchair2" parent="Detention/PRINCIPALOFFICEdesk2" unique_id=1653402098 instance=ExtResource("9_gk7tr")]
 transform = Transform3D(-1.6, 0, -2.4159328e-07, 0, 1.6, 0, 2.4159328e-07, 0, -1.6, 0.7709179, 0.5184963, -2.3810196)
 
+[node name="ActualDetentionRoom" type="Area3D" parent="Detention" unique_id=1286141367]
+unique_name_in_owner = true
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2, 0, 3)
+collision_layer = 0
+collision_mask = 2
+script = ExtResource("10_vy0xe")
+
+[node name="CollisionShape3D3" type="CollisionShape3D" parent="Detention/ActualDetentionRoom" unique_id=2023343020]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 0, 0, 0)
+shape = SubResource("BoxShape3D_x4oa5")
+debug_color = Color(0.64893514, 0.8553165, 1.0541391e-06, 0.65882355)
+debug_fill = false
+
 [node name="Principals_Office" parent="." unique_id=1761355365 instance=ExtResource("1_cgjq6")]
 transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, -3, 1, -2)
 
@@ -205,43 +222,43 @@ mesh = SubResource("ArrayMesh_nv1o5")
 [node name="CollisionShape3D" type="CollisionShape3D" parent="Principals_Office/floorpattern2/StaticBody3D" unique_id=747694035]
 shape = SubResource("BoxShape3D_tlwmm")
 
-[node name="wall_0032" type="Node3D" parent="Principals_Office" unique_id=1865424588 instance=ExtResource("5_l2c5f")]
+[node name="wall_0032" parent="Principals_Office" unique_id=1865424588 instance=ExtResource("5_l2c5f")]
 transform = Transform3D(-1, 0, 8.742277e-08, 0, 1, 0, -8.742277e-08, 0, -1, 4, 0, -2.3841858e-07)
 
-[node name="wall_0033" type="Node3D" parent="Principals_Office" unique_id=564713763 instance=ExtResource("5_l2c5f")]
+[node name="wall_0033" parent="Principals_Office" unique_id=564713763 instance=ExtResource("5_l2c5f")]
 transform = Transform3D(-1, 0, 8.742277e-08, 0, 1, 0, -8.742277e-08, 0, -1, -1.9999999, 0, -2.3841858e-07)
 
-[node name="wall_0034" type="Node3D" parent="Principals_Office" unique_id=1798078420 instance=ExtResource("5_l2c5f")]
+[node name="wall_0034" parent="Principals_Office" unique_id=1798078420 instance=ExtResource("5_l2c5f")]
 transform = Transform3D(-1, 0, 8.742277e-08, 0, 1, 0, -8.742277e-08, 0, -1, 2, 0, 0)
 
-[node name="wall_0036" type="Node3D" parent="Principals_Office" unique_id=769748466 instance=ExtResource("5_l2c5f")]
+[node name="wall_0036" parent="Principals_Office" unique_id=769748466 instance=ExtResource("5_l2c5f")]
 transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, 6.9999995, 0, 3)
 
-[node name="wall_0037" type="Node3D" parent="Principals_Office" unique_id=1755250866 instance=ExtResource("5_l2c5f")]
+[node name="wall_0037" parent="Principals_Office" unique_id=1755250866 instance=ExtResource("5_l2c5f")]
 transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, 6.9999995, 0, 5)
 
-[node name="wall_0038" type="Node3D" parent="Principals_Office" unique_id=1257481863 instance=ExtResource("5_l2c5f")]
+[node name="wall_0038" parent="Principals_Office" unique_id=1257481863 instance=ExtResource("5_l2c5f")]
 transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, 7, 0, 0.99999976)
 
-[node name="wall_0039" type="Node3D" parent="Principals_Office" unique_id=1259892166 instance=ExtResource("5_l2c5f")]
+[node name="wall_0039" parent="Principals_Office" unique_id=1259892166 instance=ExtResource("5_l2c5f")]
 transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, -3, 0, 3)
 
-[node name="wall_0040" type="Node3D" parent="Principals_Office" unique_id=877411898 instance=ExtResource("5_l2c5f")]
+[node name="wall_0040" parent="Principals_Office" unique_id=877411898 instance=ExtResource("5_l2c5f")]
 transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, -3, 0, 4.9999995)
 
-[node name="wall_0041" type="Node3D" parent="Principals_Office" unique_id=2010064476 instance=ExtResource("5_l2c5f")]
+[node name="wall_0041" parent="Principals_Office" unique_id=2010064476 instance=ExtResource("5_l2c5f")]
 transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, -3, 0, 0.99999976)
 
-[node name="wall_0042" type="Node3D" parent="Principals_Office" unique_id=1820310451 instance=ExtResource("5_l2c5f")]
+[node name="wall_0042" parent="Principals_Office" unique_id=1820310451 instance=ExtResource("5_l2c5f")]
 transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, -3, 0, 3)
 
-[node name="wall_0043" type="Node3D" parent="Principals_Office" unique_id=617209749 instance=ExtResource("5_l2c5f")]
+[node name="wall_0043" parent="Principals_Office" unique_id=617209749 instance=ExtResource("5_l2c5f")]
 transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, -3, 0, 4.9999995)
 
-[node name="wall_0044" type="Node3D" parent="Principals_Office" unique_id=202310026 instance=ExtResource("5_l2c5f")]
+[node name="wall_0044" parent="Principals_Office" unique_id=202310026 instance=ExtResource("5_l2c5f")]
 transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, -3, 0, 0.99999976)
 
-[node name="wall_0035" type="Node3D" parent="Principals_Office" unique_id=1761354009 instance=ExtResource("5_l2c5f")]
+[node name="wall_0035" parent="Principals_Office" unique_id=1761354009 instance=ExtResource("5_l2c5f")]
 transform = Transform3D(-1, 0, 8.742277e-08, 0, 1, 0, -8.742277e-08, 0, -1, 6, 0, 0)
 
 [node name="wallwindow_0037" parent="Principals_Office" unique_id=1479605416 instance=ExtResource("6_x5vxe")]
@@ -333,3 +350,6 @@ transform = Transform3D(-4.371139e-08, 1, 4.371139e-08, 0, -4.371139e-08, 1, 1, 
 light_energy = 10.0
 spot_range = 6.0
 spot_angle = 50.0
+
+[connection signal="body_entered" from="Detention/ActualDetentionRoom" to="Detention/ActualDetentionRoom" method="_on_body_entered"]
+[connection signal="body_exited" from="Detention/ActualDetentionRoom" to="Detention/ActualDetentionRoom" method="_on_body_exited"]

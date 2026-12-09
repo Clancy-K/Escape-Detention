@@ -55,6 +55,7 @@ shadow_mesh = SubResource("ArrayMesh_sw8dd")
 [sub_resource type="BoxShape3D" id="BoxShape3D_dhuec"]
 
 [node name="walldoor_0032" type="StaticBody3D" unique_id=708141120]
+collision_layer = 5
 
 [node name="door3" parent="." unique_id=1534813116 instance=ExtResource("1_fh7r4")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.34000015, -0.26600003, 0)

@@ -137,6 +137,12 @@ transform = Transform3D(0.71428573, 0, 0, 0, 0.71428573, 0, 0, 0, 0.71428573, 0.
 [node name="toiletpartition_0012" parent="Bathroom/basictoilet" unique_id=150527009 instance=ExtResource("9_xe5nw")]
 transform = Transform3D(0.71428573, 0, 0, 0, 0.71428573, 0, 0, 0, 1.4285715, 1.1285715, 0.7345975, 1.0941019)
 
+[node name="NavigationObstacle3D" type="NavigationObstacle3D" parent="Bathroom/basictoilet" unique_id=766254844]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.029360294, 0, 0.55863327)
+height = 2.66
+vertices = PackedVector3Array(0.48522186, 0, 1.6161809, -0.46295452, 0, 1.6548765, -0.5332494, 0, 0.32266295, 0.5857444, 0, 0.34821713)
+affect_navigation_mesh = true
+
 [node name="basictoilet4" parent="Bathroom" unique_id=647895177 instance=ExtResource("6_57iky")]
 transform = Transform3D(0.7, 0, 0, 0, 0.7, 0, 0, 0, 0.7, 1.3842177, 0.426, 0.52)
 
@@ -158,6 +164,12 @@ transform = Transform3D(0.71428573, 0, 0, 0, 0.71428573, 0, 0, 0, 1.4285715, 1.1
 [node name="toiletdoor2" parent="Bathroom/basictoilet4" unique_id=178317508 instance=ExtResource("7_grhpu")]
 transform = Transform3D(-0.71428573, 0, 1.0785415e-07, 0, 0.71428573, 0, -1.0785415e-07, 0, -0.71428573, -0.5714286, 0.7345975, 2.7014287)
 script = ExtResource("9_57iky")
+
+[node name="NavigationObstacle3D" type="NavigationObstacle3D" parent="Bathroom/basictoilet4" unique_id=1140423402]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.029360294, 0, 0.55863327)
+height = 2.66
+vertices = PackedVector3Array(0.48522186, 0, 1.6161809, -0.46295452, 0, 1.6548765, -0.5332494, 0, 0.32266295, 0.5857444, 0, 0.34821713)
+affect_navigation_mesh = true
 
 [node name="basictoilet5" parent="Bathroom" unique_id=1894171787 instance=ExtResource("6_57iky")]
 transform = Transform3D(0.7, 0, 0, 0, 0.7, 0, 0, 0, 0.7, 2.9535303, 0.426, 0.52)
@@ -181,6 +193,12 @@ transform = Transform3D(0.71428573, 0, 0, 0, 0.71428573, 0, 0, 0, 1.4285715, 1.1
 transform = Transform3D(-0.71428573, 0, 1.0785415e-07, 0, 0.71428573, 0, -1.0785415e-07, 0, -0.71428573, -0.5714286, 0.7345975, 2.7014287)
 script = ExtResource("9_57iky")
 
+[node name="NavigationObstacle3D" type="NavigationObstacle3D" parent="Bathroom/basictoilet5" unique_id=397468121]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.029360294, 0, 0.55863327)
+height = 2.66
+vertices = PackedVector3Array(0.48522186, 0, 1.6161809, -0.46295452, 0, 1.6548765, -0.5332494, 0, 0.32266295, 0.5857444, 0, 0.34821713)
+affect_navigation_mesh = true
+
 [node name="basictoilet2" parent="Bathroom" unique_id=2090414606 instance=ExtResource("6_57iky")]
 transform = Transform3D(0.7, 0, 0, 0, 0.7, 0, 0, 0, 0.7, -1.7, 0.426, 0.52)
 
@@ -203,6 +221,12 @@ transform = Transform3D(0.71428573, 0, 0, 0, 0.71428573, 0, 0, 0, 1.4285715, 1.1
 transform = Transform3D(-0.71428573, 0, 1.0785415e-07, 0, 0.71428573, 0, -1.0785415e-07, 0, -0.71428573, -0.5714286, 0.7345975, 2.7014287)
 script = ExtResource("9_57iky")
 
+[node name="NavigationObstacle3D" type="NavigationObstacle3D" parent="Bathroom/basictoilet2" unique_id=399048877]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.029360294, 0, 0.55863327)
+height = 2.66
+vertices = PackedVector3Array(0.48522186, 0, 1.6161809, -0.46295452, 0, 1.6548765, -0.5332494, 0, 0.32266295, 0.5857444, 0, 0.34821713)
+affect_navigation_mesh = true
+
 [node name="basictoilet3" parent="Bathroom" unique_id=1071079591 instance=ExtResource("6_57iky")]
 transform = Transform3D(0.7, 0, 0, 0, 0.7, 0, 0, 0, 0.7, -3.24, 0.426, 0.52)
 
@@ -224,6 +248,12 @@ transform = Transform3D(0.71428573, 0, 0, 0, 0.71428573, 0, 0, 0, 1.4285715, 1.1
 [node name="toiletdoor2" parent="Bathroom/basictoilet3" unique_id=2036561194 instance=ExtResource("7_grhpu")]
 transform = Transform3D(-0.71428573, 0, 1.0785415e-07, 0, 0.71428573, 0, -1.0785415e-07, 0, -0.71428573, -0.5714286, 0.7345975, 2.7014287)
 script = ExtResource("9_57iky")
+
+[node name="NavigationObstacle3D" type="NavigationObstacle3D" parent="Bathroom/basictoilet3" unique_id=1291346082]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.029360294, 0, 0.55863327)
+height = 2.66
+vertices = PackedVector3Array(0.48522186, 0, 1.6161809, -0.46295452, 0, 1.6548765, -0.5332494, 0, 0.32266295, 0.5857444, 0, 0.34821713)
+affect_navigation_mesh = true
 
 [node name="toiletsink2" parent="Bathroom" unique_id=371305744 instance=ExtResource("12_ef0av")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1, 0.9, 5.561)
@@ -248,6 +278,17 @@ transform = Transform3D(1, 0, 0, 0, -4.371139e-08, 1, 0, -1, -4.371139e-08, 0, 3
 light_energy = 10.0
 spot_range = 6.0
 spot_angle = 50.0
+
+[node name="NavigationObstacle3D_Corner1" type="NavigationObstacle3D" parent="Bathroom" unique_id=1313035774]
+height = 2.66
+vertices = PackedVector3Array(-3.8804765, 0, 5.883177, -2.7873845, 0, 5.883177, -3.9117074, 0, 4.84474)
+affect_navigation_mesh = true
+
+[node name="NavigationObstacle3D_Corner2" type="NavigationObstacle3D" parent="Bathroom" unique_id=576264551]
+transform = Transform3D(-4.3711392e-08, 0, 1.0000001, 0, 1, 0, -1.0000001, 0, -4.3711392e-08, -2.024735, 0, 1.9909898)
+height = 2.66
+vertices = PackedVector3Array(-3.8804765, 0, 5.883177, -2.7873845, 0, 5.883177, -3.9117074, 0, 4.84474)
+affect_navigation_mesh = true
 
 [node name="Bathroom2" type="Node3D" parent="." unique_id=1962762583]
 transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 0, 0, 0)
@@ -316,6 +357,12 @@ transform = Transform3D(0.71428573, 0, 0, 0, 0.71428573, 0, 0, 0, 1.4285715, 1.1
 transform = Transform3D(-0.71428573, 0, 1.0785415e-07, 0, 0.71428573, 0, -1.0785415e-07, 0, -0.71428573, -0.5714286, 0.7345975, 2.7014287)
 script = ExtResource("9_57iky")
 
+[node name="NavigationObstacle3D" type="NavigationObstacle3D" parent="Bathroom2/basictoilet" unique_id=431417654]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.029360294, 0, 0.55863327)
+height = 2.66
+vertices = PackedVector3Array(0.48522186, 0, 1.6161809, -0.46295452, 0, 1.6548765, -0.5332494, 0, 0.32266295, 0.5857444, 0, 0.34821713)
+affect_navigation_mesh = true
+
 [node name="basictoilet2" parent="Bathroom2" unique_id=428652301 instance=ExtResource("6_57iky")]
 transform = Transform3D(0.7, 0, 0, 0, 0.7, 0, 0, 0, 0.7, -1.7, 0.426, 0.52)
 
@@ -338,6 +385,12 @@ transform = Transform3D(0.71428573, 0, 0, 0, 0.71428573, 0, 0, 0, 1.4285715, 1.1
 transform = Transform3D(-0.71428573, 0, 1.0785415e-07, 0, 0.71428573, 0, -1.0785415e-07, 0, -0.71428573, -0.5714286, 0.7345975, 2.7014287)
 script = ExtResource("9_57iky")
 
+[node name="NavigationObstacle3D" type="NavigationObstacle3D" parent="Bathroom2/basictoilet2" unique_id=1711417109]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.029360294, 0, 0.5586334)
+height = 2.66
+vertices = PackedVector3Array(0.48522186, 0, 1.6161809, -0.46295452, 0, 1.6548765, -0.5332494, 0, 0.32266295, 0.5857444, 0, 0.34821713)
+affect_navigation_mesh = true
+
 [node name="basictoilet3" parent="Bathroom2" unique_id=899950229 instance=ExtResource("6_57iky")]
 transform = Transform3D(0.7, 0, 0, 0, 0.7, 0, 0, 0, 0.7, -3.24, 0.426, 0.52)
 
@@ -359,6 +412,12 @@ transform = Transform3D(0.71428573, 0, 0, 0, 0.71428573, 0, 0, 0, 1.4285715, 1.1
 [node name="toiletdoor2" parent="Bathroom2/basictoilet3" unique_id=564445737 instance=ExtResource("7_grhpu")]
 transform = Transform3D(-0.71428573, 0, 1.0785415e-07, 0, 0.71428573, 0, -1.0785415e-07, 0, -0.71428573, -0.5714286, 0.7345975, 2.7014287)
 script = ExtResource("9_57iky")
+
+[node name="NavigationObstacle3D" type="NavigationObstacle3D" parent="Bathroom2/basictoilet3" unique_id=1064031711]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.029360294, 0, 0.55863327)
+height = 2.66
+vertices = PackedVector3Array(0.48522186, 0, 1.6161809, -0.46295452, 0, 1.6548765, -0.5332494, 0, 0.32266295, 0.5857444, 0, 0.34821713)
+affect_navigation_mesh = true
 
 [node name="toiletsink2" parent="Bathroom2" unique_id=895254215 instance=ExtResource("12_ef0av")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1, 0.9, 5.561)
@@ -389,6 +448,18 @@ transform = Transform3D(1, 0, 0, 0, -4.371139e-08, 1, 0, -1, -4.371139e-08, 0, 3
 light_energy = 10.0
 spot_range = 6.0
 spot_angle = 50.0
+
+[node name="NavigationObstacle3D_Corner1" type="NavigationObstacle3D" parent="Bathroom2" unique_id=1902252687]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.80256444, 0, 0.74655443)
+height = 2.66
+vertices = PackedVector3Array(-3.8804765, 0, 5.883177, -1.4628032, 0, 5.8835373, -1.4608799, 0, 3.8691554, -3.8014112, 0, 2.7991612)
+affect_navigation_mesh = true
+
+[node name="NavigationObstacle3D_Corner2" type="NavigationObstacle3D" parent="Bathroom2" unique_id=836415561]
+transform = Transform3D(-4.371138e-08, 0, 1, 0, 1, 0, -1, 0, -4.371138e-08, -2.0222208, 0, 1.944142)
+height = 2.66
+vertices = PackedVector3Array(-3.8804765, 0, 5.883177, -2.7873845, 0, 5.883177, -3.9117074, 0, 4.84474)
+affect_navigation_mesh = true
 
 [node name="SpotLight3D2" type="SpotLight3D" parent="." unique_id=2110276013]
 transform = Transform3D(1, 0, 0, 0, -4.371139e-08, 1, 0, -1, -4.371139e-08, -5, 3.5, 7)

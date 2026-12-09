@@ -42,8 +42,8 @@ materials/extract_path=""
 _subresources={
 "nodes": {
 "PATH:walldoor_003": {
-"generate/navmesh": 1,
 "generate/physics": true,
+"physics/layer": 12,
 "physics/shape_type": 2
 }
 }
