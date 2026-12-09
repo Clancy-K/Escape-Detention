@@ -205,9 +205,9 @@ func _update_target() -> void:
 				shortest_distance = dist
 		
 		set_movement_target(closest_player.global_position)
-		print("Attempting to chase player (obj id %s): pos (%f, %f)" % [
-			closest_player, closest_player.global_position.x, closest_player.global_position.y
-		])
+		#print("Attempting to chase player (obj id %s): pos (%f, %f)" % [
+			#closest_player, closest_player.global_position.x, closest_player.global_position.y
+		#])
 
 
 # ANIMATIONS
