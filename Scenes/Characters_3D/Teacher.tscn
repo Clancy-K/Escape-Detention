@@ -11,6 +11,10 @@ height = 1.8
 [sub_resource type="SphereShape3D" id="SphereShape3D_x4oa5"]
 radius = 1.9966242
 
+[sub_resource type="QuadMesh" id="QuadMesh_jqvsc"]
+size = Vector2(1.5, 1.5)
+orientation = 1
+
 [node name="Teacher" type="CharacterBody3D" unique_id=552444598 groups=["teachers"]]
 collision_layer = 9
 script = ExtResource("1_pnpsl")
@@ -21,7 +25,6 @@ replication_config = SubResource("SceneReplicationConfig_6fqrr")
 [node name="NavigationAgent3D" type="NavigationAgent3D" parent="." unique_id=1418035200]
 path_desired_distance = 0.5
 path_height_offset = 0.45
-debug_enabled = true
 debug_use_custom = true
 debug_path_custom_color = Color(1, 0.31, 0.31, 1)
 debug_path_custom_point_size = 18.86
@@ -55,5 +58,10 @@ one_shot = true
 [node name="ImmunityTimer" type="Timer" parent="." unique_id=126576854]
 wait_time = 5.0
 one_shot = true
+
+[node name="MinimapDot" type="MeshInstance3D" parent="." unique_id=1699481185]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.7072616, 0)
+layers = 2
+mesh = SubResource("QuadMesh_jqvsc")
 
 [connection signal="timeout" from="GiveUpTimer" to="." method="_on_give_up_timer_timeout"]

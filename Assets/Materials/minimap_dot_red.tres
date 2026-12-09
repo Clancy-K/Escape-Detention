@@ -1,0 +1,9 @@
+[gd_resource type="ShaderMaterial" format=3 uid="uid://b422gs1u213ya"]
+
+[ext_resource type="Shader" uid="uid://cb5db80sje6ys" path="res://Shaders/minimap_dot.gdshader" id="1_4xhv5"]
+
+[resource]
+render_priority = 0
+shader = ExtResource("1_4xhv5")
+shader_parameter/dot_color = Color(0.69, 0.69, 0.69, 1)
+shader_parameter/outline_width = 0.1

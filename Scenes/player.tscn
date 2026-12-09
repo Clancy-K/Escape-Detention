@@ -3,6 +3,7 @@
 [ext_resource type="Script" uid="uid://bh50h25uaews4" path="res://Scripts/player.gd" id="1_cvnsp"]
 [ext_resource type="PackedScene" uid="uid://c7xshkfxp505y" path="res://UI/PauseMenu.tscn" id="2_6t5aa"]
 [ext_resource type="Script" uid="uid://bod4dpccr8c3f" path="res://Scripts/camera_rig.gd" id="2_cvnsp"]
+[ext_resource type="Material" uid="uid://hbeh3pspj6f8" path="res://Assets/Materials/minimap_dot_green.tres" id="3_vgqql"]
 
 [sub_resource type="CapsuleShape3D" id="CapsuleShape3D_f60y1"]
 radius = 0.35
@@ -29,6 +30,12 @@ properties/4/spawn = true
 properties/4/replication_mode = 2
 
 [sub_resource type="SeparationRayShape3D" id="SeparationRayShape3D_fkybt"]
+
+[sub_resource type="QuadMesh" id="QuadMesh_6t5aa"]
+lightmap_size_hint = Vector2i(9, 9)
+material = ExtResource("3_vgqql")
+size = Vector2(1.5, 1.5)
+orientation = 1
 
 [node name="Player" type="CharacterBody3D" unique_id=1927745350 groups=["players"]]
 collision_layer = 7
@@ -64,3 +71,9 @@ spring_length = 1.5
 margin = 0.2
 
 [node name="Camera3D" type="Camera3D" parent="CameraRig/SpringArm3D" unique_id=1909771539]
+cull_mask = 1048573
+
+[node name="MinimapDot" type="MeshInstance3D" parent="." unique_id=78131993]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.7072616, 0)
+layers = 2
+mesh = SubResource("QuadMesh_6t5aa")

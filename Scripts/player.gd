@@ -52,19 +52,12 @@ signal pause_toggled(is_paused: bool)
 ## Testing aid: logs everything InteractionArea overlaps each refresh.
 @export var debug_interaction := false
 
-
 var is_local_player := false
 var is_paused := false
 var seated := false
 var hidden := false
 var interaction_target: Node3D = null
 
-
-#var in_immunity := false:
-	#set(val):
-		#in_immunity = val
-		#if val == true:
-			#get_tree().create_timer(5).timeout.connect(func(): in_immunity = false)
 
 var _character_visual: Node3D = null
 var _anim_player: AnimationPlayer = null
@@ -89,8 +82,8 @@ var _camera_rig: Node3D = null
 var _spring_arm: SpringArm3D = null
 var _camera: Camera3D = null
 var _hidden_objects: Array[GeometryInstance3D] = []
+var _pulsing_shader: ShaderMaterial = preload("res://Assets/Materials/pulsing_3d_character.tres")
 
-var _pulsing_shader: ShaderMaterial = preload("res://Shaders/pulsing_3d_character.tres")
 
 var is_frozen := false:
 	set(val):
@@ -124,21 +117,16 @@ func _ready() -> void:
 	else:
 		_spawn_character()
 	_set_animation.rpc(idle_animation)
-
+	
 	if is_local_player:
 		_setup_camera_rig()
 		_setup_pause_menu()
-		
+		add_to_group("local_player")
+	
 	_refresh_local_authority()
 	
 	caught.connect(_on_caught)
-	#_rebuild_material_overlays()
-
-
-#func _rebuild_material_overlays() -> void:
-	#_material_overlays.clear()
-	#_walk_through_meshes(self)
-
+	
 
 func _walk_through_meshes(node: Node, do_what: Callable) -> void:
 	for c in node.get_children():
@@ -299,7 +287,7 @@ func _collect_bounds(node: Node, parent: Transform3D, out: Array[AABB]) -> void:
 func _process(delta: float) -> void:
 	if not is_local_player or _camera_rig == null:
 		return
-
+	
 	_camera_rig.global_position = global_position + camera_target_offset
 
 	if is_paused:

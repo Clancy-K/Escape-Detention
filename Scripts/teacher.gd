@@ -5,6 +5,10 @@ extends CharacterBody3D
 @export var student_return_point: Node3D
 @export var character_model: PackedScene
 
+@export_group("Minimap")
+@export var idle_dot_material: ShaderMaterial = preload("res://Assets/Materials/minimap_dot_red.tres")
+@export var chasing_dot_material: ShaderMaterial = preload("res://Assets/Materials/minimap_dot_grey.tres")
+
 const WALKING_SPEED := 40.0
 const CHASING_SPEED := 120.0
 const ROTATION_SPEED := 6.0
@@ -18,7 +22,18 @@ const ANIMATION_BLEND := 0.2
 #const SIT_ANIMATION: StringName = &"Sit"
 
 var movement_speed: float = WALKING_SPEED
-var chasing := false
+
+
+@onready var minimap_dot: MeshInstance3D = $MinimapDot
+var chasing := false:
+	set(val):
+		chasing = val
+		if val:
+			minimap_dot.mesh.surface_set_material(0, chasing_dot_material)
+			movement_speed = CHASING_SPEED
+		else:
+			minimap_dot.mesh.surface_set_material(0, idle_dot_material)
+			movement_speed = WALKING_SPEED
 
 var in_immunity := false:
 	set(val):
@@ -71,7 +86,7 @@ func return_to_home():
 
 func start_chasing() -> void:
 	chasing = true
-	movement_speed = CHASING_SPEED
+	#movement_speed = CHASING_SPEED
 	_update_target()
 	target_update_timer.start()
 	in_immunity = true
@@ -79,7 +94,7 @@ func start_chasing() -> void:
 
 func stop_chasing() -> void:
 	chasing = false
-	movement_speed = WALKING_SPEED
+	#movement_speed = WALKING_SPEED
 	target_update_timer.stop()
 	print(target_update_timer.is_stopped())
 	return_to_home()
@@ -132,7 +147,7 @@ func _physics_process(delta: float) -> void:
 				
 	else:
 		var players = get_tree().get_nodes_in_group("chaseable_players")
-		if pointing_at in players:
+		if pointing_at in players and not chasing:
 			print("spotted player")
 			start_chasing()
 		
