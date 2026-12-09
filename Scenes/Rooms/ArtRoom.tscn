@@ -240,3 +240,8 @@ transform = Transform3D(1.5, 0, 0, 0, 1.5, 0, 0, 0, 1.5, 0, 1.14, -0.19999981)
 
 [node name="paintingbig" parent="Props" parent_id_path=PackedInt32Array(602823785) index="9" unique_id=427807983 instance=ExtResource("7_3qaiw")]
 transform = Transform3D(1.3113416e-07, 0, 1, 0, 1, 0, -1, 0, 1.3113416e-07, 4.85, 1, 0.5)
+
+[node name="NavigationObstacle3D" type="NavigationObstacle3D" parent="." index="2" unique_id=2064058451]
+height = 2.4
+vertices = PackedVector3Array(0.051736835, 0, 2.0282726, 1.293787, 0, 1.2040558, 2.0425491, 0, -0.111953735, 1.3198223, 0, -1.392273, -0.008649826, 0, -2.175171, -1.3250942, 0, -1.3620911, -2.0685768, 0, -0.1113739, -1.2953968, 0, 1.214798)
+affect_navigation_mesh = true

@@ -42,13 +42,12 @@ materials/extract_path=""
 _subresources={
 "nodes": {
 "PATH:locker_001": {
-"generate/navmesh": 1,
 "generate/physics": true,
 "physics/shape_type": 1
 },
 "PATH:locker_001/locker_001_1": {
-"generate/navmesh": 1,
 "generate/physics": true,
+"physics/layer": 8,
 "physics/shape_type": 1
 }
 }

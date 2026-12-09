@@ -1,9 +1,9 @@
 [gd_scene format=4 uid="uid://bp7rr05xp81ru"]
 
 [ext_resource type="PackedScene" uid="uid://f8winuvflcn2" path="res://Scenes/Rooms/Classroom_base.tscn" id="1_dg7oa"]
-[ext_resource type="Texture2D" uid="uid://dfvgc3xvh4hit" path="res://Assets/3D/StylooClassroomAssetPack GLTF & FBX/classroom/GLTF/shelf_ImphenziaPalette01-256-Gradient.png" id="2_hsu6v"]
-[ext_resource type="PackedScene" uid="uid://bfy2dxpa32u52" path="res://Assets/3D/StylooClassroomAssetPack GLTF & FBX/principal office/GLTF/PRINCIPALOFFICEdesk.glb" id="4_o3b7g"]
-[ext_resource type="PackedScene" uid="uid://cvgxg88qcbnqv" path="res://Assets/3D/StylooClassroomAssetPack GLTF & FBX/principal office/GLTF/PRINCIPALOFFICEprincipalchair.glb" id="5_210ar"]
+[ext_resource type="Texture2D" uid="uid://x71oaspfn0cr" path="res://Assets/3D/StylooClassroomAssetPack GLTF & FBX/classroom/GLTF/shelf_ImphenziaPalette01-256-Gradient.png" id="2_hsu6v"]
+[ext_resource type="PackedScene" uid="uid://brr0hn2611lje" path="res://Assets/3D/StylooClassroomAssetPack GLTF & FBX/principal office/GLTF/PRINCIPALOFFICEdesk.glb" id="4_o3b7g"]
+[ext_resource type="PackedScene" uid="uid://nmsg5cx38w0q" path="res://Assets/3D/StylooClassroomAssetPack GLTF & FBX/principal office/GLTF/PRINCIPALOFFICEprincipalchair.glb" id="5_210ar"]
 [ext_resource type="PackedScene" uid="uid://85df5uqh1acr" path="res://Scenes/Props/desk_chair_out.tscn" id="13_slj2x"]
 
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_8mmjv"]
@@ -104,10 +104,7 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -3)
 [node name="desk_chair_out2" parent="Props/Chairs/Chair_Row_4" index="1" unique_id=337361088 instance=ExtResource("13_slj2x")]
 transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 1.5, 0, 0)
 
-[node name="desk_chair_out3" parent="Props/Chairs/Chair_Row_4" index="2" unique_id=1383139578 instance=ExtResource("13_slj2x")]
-transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 3, 0, 0)
-
-[node name="desk_chair_out4" parent="Props/Chairs/Chair_Row_4" index="3" unique_id=1553173680 instance=ExtResource("13_slj2x")]
+[node name="desk_chair_out4" parent="Props/Chairs/Chair_Row_4" index="2" unique_id=1553173680 instance=ExtResource("13_slj2x")]
 transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, -1.5, 0, 0)
 
 [node name="shelf2" type="StaticBody3D" parent="Props" parent_id_path=PackedInt32Array(602823785) index="3" unique_id=1646549232]

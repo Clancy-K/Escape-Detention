@@ -42,7 +42,8 @@ materials/extract_path=""
 _subresources={
 "nodes": {
 "PATH:toiletdoor": {
-"generate/navmesh": 1,
+"generate/physics": true,
+"physics/layer": 8,
 "physics/shape_type": 1
 }
 }

@@ -66,17 +66,6 @@ var _anim_player: AnimationPlayer = null
 # receiving a new state anyways. Plus, now there's no infinite recursion
 # loop.
 var _current_animation: StringName = &""
-#var _current_animation: StringName:
-	#get():
-		#return goob
-	#set(value):
-		#if value == goob:
-			#return
-		#if is_local_player:
-			#goob = value
-		#else:
-			## Remote peer received a new animation state from MultiplayerSynchronizer
-			#_set_animation(value)
 			
 var _animation_keys: Dictionary = {}
 var _interaction_area: Area3D = null
@@ -112,7 +101,6 @@ func _ready() -> void:
 		set_character(character_scene)
 	else:
 		_spawn_character()
-	#_set_animation(idle_animation)
 	_set_animation.rpc(idle_animation)
 
 	if is_local_player:
@@ -214,9 +202,6 @@ func set_character(scene: PackedScene) -> void:
 
 	_anim_player = _character_visual.find_child("AnimationPlayer", true, false) as AnimationPlayer
 	_animation_keys.clear()
-	#_current_animation = &""
-	#_set_animation(idle_animation)
-	#_set_animation(&"")
 	_set_animation.rpc(&"")
 
 
@@ -307,7 +292,6 @@ func _physics_process(delta: float) -> void:
 		if not is_paused:
 			_refresh_interaction_target()
 		else:
-			#_set_animation(idle_animation)
 			_set_animation.rpc(idle_animation)
 		return
 
@@ -346,13 +330,11 @@ func _physics_process(delta: float) -> void:
 		var effective_turn := turn_speed * (1.4 if _is_sprinting else 1.0)
 		var target_yaw := atan2(direction.x, direction.z)
 		rotation.y = lerp_angle(rotation.y, target_yaw, minf(effective_turn * delta, 1.0))
-		#_set_animation(move_animation)
 		_set_animation.rpc(move_animation)
 	else:
 		_is_sprinting = false
 		velocity.x = move_toward(velocity.x, 0.0, deceleration * delta)
 		velocity.z = move_toward(velocity.z, 0.0, deceleration * delta)
-		#_set_animation(idle_animation)
 		_set_animation.rpc(idle_animation)
 
 	move_and_slide()
@@ -456,7 +438,6 @@ func sit(seat: Node3D) -> void:
 	global_position = seat.global_position
 	global_rotation = Vector3(0.0, seat.global_rotation.y, 0.0)
 	_set_interaction_target(null)
-	#_set_animation(sit_animation)
 	_set_animation.rpc(sit_animation)
 
 
@@ -464,7 +445,6 @@ func stand_up() -> void:
 	if not seated:
 		return
 	seated = false
-	#_set_animation(idle_animation)
 	_set_animation.rpc(idle_animation)
 
 
