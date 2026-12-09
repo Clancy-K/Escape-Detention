@@ -52,7 +52,6 @@ signal pause_toggled(is_paused: bool)
 @export var debug_interaction := false
 
 
-
 var is_local_player := false
 var is_paused := false
 var seated := false
@@ -82,10 +81,13 @@ var _camera_rig: Node3D = null
 var _spring_arm: SpringArm3D = null
 var _camera: Camera3D = null
 var _hidden_objects: Array[GeometryInstance3D] = []
+#var chaseable := false
+
 
 
 func _ready() -> void:
 	add_to_group("player")
+	add_to_group("chaseable_players")
 	add_to_group("player_%d" % player_id)
 	# Ensure this node still receives Pause input when SceneTree is paused in solo mode
 	process_mode = Node.PROCESS_MODE_ALWAYS
@@ -108,6 +110,22 @@ func _ready() -> void:
 		_setup_pause_menu()
 		
 	_refresh_local_authority()
+	
+	#var detention_room: Area3D = %ActualDetentionRoom
+	#detention_room.body_entered.connect(_on_entered_detention_room)
+	#detention_room.body_exited.connect(_on_exited_detention_room)
+#
+#
+#func _on_entered_detention_room(body: Node3D):
+	#if body == self:
+		##chaseable = false
+		#remove_from_group("player")
+	#
+#func _on_exited_detention_room(body: Node3D):
+	#if body == self:
+		##chaseable = true
+		#add_to_group("player")
+	
 	#set_multiplayer_authority(multiplayer.get_unique_id())
 
 func _refresh_local_authority() -> void:

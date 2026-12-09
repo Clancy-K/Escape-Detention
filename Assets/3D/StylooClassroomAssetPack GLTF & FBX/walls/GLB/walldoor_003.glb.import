@@ -43,7 +43,7 @@ _subresources={
 "nodes": {
 "PATH:walldoor_003": {
 "generate/physics": true,
-"physics/layer": 4,
+"physics/layer": 12,
 "physics/shape_type": 2
 }
 }

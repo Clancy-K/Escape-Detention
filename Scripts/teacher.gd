@@ -1,7 +1,8 @@
 extends CharacterBody3D
 
 @export var trigger_distance: float = 4.0
-@export var home: Node3D;
+@export var home: Node3D
+@export var character_model: PackedScene
 
 const WALKING_SPEED := 40.0
 const CHASING_SPEED := 120.0
@@ -45,7 +46,9 @@ var _animation_keys: Dictionary = {}
 
 
 func _ready() -> void:
-	#players = get_tree().get_nodes_in_group("player")
+	var character_node := character_model.instantiate()
+	add_child(character_node)
+	
 	_anim_player = find_child("AnimationPlayer", true, false) as AnimationPlayer
 	
 	navigation_agent = $NavigationAgent3D
@@ -119,7 +122,7 @@ func _physics_process(delta: float) -> void:
 					give_up_timer.start()
 				
 	else:
-		var players = get_tree().get_nodes_in_group("player")
+		var players = get_tree().get_nodes_in_group("chaseable_players")
 		if pointing_at in players:
 			print("spotted player")
 			start_chasing()
@@ -150,8 +153,10 @@ func _physics_process(delta: float) -> void:
 	#transform.rotated(Vector3.UP)
 	var direction = global_position.direction_to(next_path_position)
 	var new_velocity: Vector3 = direction * movement_speed * delta
-	var target_basis := Basis.looking_at(direction, Vector3.UP, true)
-	basis = basis.slerp(target_basis, ROTATION_SPEED * delta)
+	
+	if direction != Vector3.ZERO:
+		var target_basis := Basis.looking_at(direction, Vector3.UP, true)
+		basis = basis.slerp(target_basis, ROTATION_SPEED * delta)
 	
 	if direction.length_squared() > 0.01:
 		_set_animation.rpc(JOG_ANIMATION if chasing else WALK_ANIMATION)
@@ -178,8 +183,11 @@ func _on_velocity_computed(safe_velocity: Vector3):
 
 func _update_target() -> void:
 	if chasing:
-		var players = get_tree().get_nodes_in_group("player")
-		var closest_player: Node3D
+		var players = get_tree().get_nodes_in_group("chaseable_players")
+		if not players:
+			stop_chasing()
+			return
+		var closest_player: PlayerController
 		var shortest_distance := INF
 		for player in players:
 			var dist = global_position.distance_to(player.global_position)
