@@ -20,7 +20,6 @@ replication_config = SubResource("SceneReplicationConfig_6fqrr")
 
 [node name="NavigationAgent3D" type="NavigationAgent3D" parent="." unique_id=1418035200]
 path_desired_distance = 0.5
-target_desired_distance = 0.5
 path_height_offset = 0.45
 debug_enabled = true
 debug_use_custom = true

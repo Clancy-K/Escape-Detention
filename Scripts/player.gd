@@ -16,6 +16,7 @@ signal pause_toggled(is_paused: bool)
 			_refresh_local_authority()
 @export var character_scene: PackedScene
 @export var pause_menu_scene: PackedScene # Assign res://UI/PauseMenu.tscn in Inspector
+@export var caught_cooldown_time := 5.0
 
 @export_group("Camera")
 @export var camera_target_offset := Vector3(0.0, 1.2, 0.0)
@@ -58,6 +59,13 @@ var seated := false
 var hidden := false
 var interaction_target: Node3D = null
 
+
+#var in_immunity := false:
+	#set(val):
+		#in_immunity = val
+		#if val == true:
+			#get_tree().create_timer(5).timeout.connect(func(): in_immunity = false)
+
 var _character_visual: Node3D = null
 var _anim_player: AnimationPlayer = null
 
@@ -81,8 +89,20 @@ var _camera_rig: Node3D = null
 var _spring_arm: SpringArm3D = null
 var _camera: Camera3D = null
 var _hidden_objects: Array[GeometryInstance3D] = []
-#var chaseable := false
 
+var _pulsing_shader: ShaderMaterial = preload("res://Shaders/pulsing_3d_character.tres")
+
+var is_frozen := false:
+	set(val):
+		is_frozen = val
+		if val == true:
+			get_tree().create_timer(caught_cooldown_time).timeout.connect(func(): is_frozen = false)
+			_walk_through_meshes(self, _attach_material_overlay)
+			#_pulsing_shader.set_shader_parameter("pulse_strength", 1.0)
+			_set_animation.rpc(idle_animation)
+		else:
+			#_pulsing_shader.set_shader_parameter("pulse_strength", 0.0)
+			_walk_through_meshes(self, _detach_material_overlay)
 
 
 func _ready() -> void:
@@ -111,22 +131,32 @@ func _ready() -> void:
 		
 	_refresh_local_authority()
 	
-	#var detention_room: Area3D = %ActualDetentionRoom
-	#detention_room.body_entered.connect(_on_entered_detention_room)
-	#detention_room.body_exited.connect(_on_exited_detention_room)
-#
-#
-#func _on_entered_detention_room(body: Node3D):
-	#if body == self:
-		##chaseable = false
-		#remove_from_group("player")
-	#
-#func _on_exited_detention_room(body: Node3D):
-	#if body == self:
-		##chaseable = true
-		#add_to_group("player")
+	caught.connect(_on_caught)
+	#_rebuild_material_overlays()
+
+
+#func _rebuild_material_overlays() -> void:
+	#_material_overlays.clear()
+	#_walk_through_meshes(self)
+
+
+func _walk_through_meshes(node: Node, do_what: Callable) -> void:
+	for c in node.get_children():
+		if c is MeshInstance3D:
+			do_what.call(c)
+		_walk_through_meshes(c, do_what)
+
+
+func _attach_material_overlay(mi: MeshInstance3D) -> void:
+	if mi.material_overlay is not ShaderMaterial or mi.material_overlay != _pulsing_shader:
+		mi.material_overlay = _pulsing_shader
+
+
+func _detach_material_overlay(mi: MeshInstance3D) -> void:
+	if mi.material_overlay is ShaderMaterial and mi.material_overlay == _pulsing_shader:
+		mi.material_overlay = null
 	
-	#set_multiplayer_authority(multiplayer.get_unique_id())
+
 
 func _refresh_local_authority() -> void:
 	var was_local := is_local_player
@@ -303,7 +333,7 @@ func _physics_process(delta: float) -> void:
 
 	# In multiplayer mode, the paused player decelerates to a stop and cannot act,
 	# while gravity, idle animation, and network sync continue normally
-	if is_paused or seated:
+	if is_paused or seated or is_frozen:
 		velocity.x = move_toward(velocity.x, 0.0, deceleration * delta)
 		velocity.z = move_toward(velocity.z, 0.0, deceleration * delta)
 		move_and_slide()
@@ -474,8 +504,10 @@ func set_hidden(value: bool) -> void:
 		velocity = Vector3.ZERO
 
 
-func on_caught() -> void:
-	caught.emit()
+func _on_caught() -> void:
+	is_frozen = true
+
+
 
 
 func _camera_relative(input_dir: Vector2) -> Vector3:

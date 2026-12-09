@@ -1,6 +1,6 @@
 [gd_scene format=3 uid="uid://crbacstqe327c"]
 
-[ext_resource type="PackedScene" uid="uid://b3orgeyeuussw" path="res://Assets/3D/Models/Humanz - Female/Humanz_Female_teacher.glb" id="1_5cfg4"]
+[ext_resource type="PackedScene" uid="uid://3176m5cwo4h6" path="res://Assets/3D/Models/Humanz - Female/Humanz_Female_teacher.glb" id="1_5cfg4"]
 [ext_resource type="AnimationLibrary" uid="uid://c3s6rykuwvdgw" path="res://Assets/Animations/Universal Animations 1/UAL1_Standard.glb" id="2_uep5f"]
 
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_at6t3"]
@@ -12,7 +12,7 @@ albedo_color = Color(0.34301996, 0, 0.05801657, 1)
 [node name="Humanz_Female_teacher" unique_id=684686438 instance=ExtResource("1_5cfg4")]
 transform = Transform3D(0.8, 0, 0, 0, 0.8, 0, 0, 0, 0.8, 0, 0, 0)
 
-[node name="GeneralSkeleton" parent="R_ShapeKeys" parent_id_path=PackedInt32Array(1351525858) index="0" unique_id=1568429522]
+[node name="GeneralSkeleton" parent="R_ShapeKeys" parent_id_path=PackedInt32Array(29597100) index="0" unique_id=467131051]
 bones/2/position = Vector3(0, 0.8422558, -0.04603146)
 bones/2/rotation = Quaternion(-2.9802326e-08, 0, 0, 1)
 bones/20/rotation = Quaternion(1.8626451e-09, 0, 0, 1)
@@ -55,7 +55,7 @@ bones/214/rotation = Quaternion(-5.083189e-13, 1, -4.6566134e-10, 1.5317619e-11)
 bones/224/rotation = Quaternion(3.8586596e-11, 0.7071067, -0.7071068, -1.8007077e-11)
 bones/225/rotation = Quaternion(1.5434636e-11, 1, 5.9604645e-08, -1.5434636e-11)
 
-[node name="hair_4" parent="R_ShapeKeys/GeneralSkeleton" index="5" unique_id=156792985]
+[node name="hair_4" parent="R_ShapeKeys/GeneralSkeleton" index="5" unique_id=1529461778]
 surface_material_override/0 = SubResource("StandardMaterial3D_at6t3")
 surface_material_override/1 = SubResource("StandardMaterial3D_w6625")
 

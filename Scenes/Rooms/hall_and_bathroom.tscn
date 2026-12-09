@@ -279,6 +279,17 @@ light_energy = 10.0
 spot_range = 6.0
 spot_angle = 50.0
 
+[node name="NavigationObstacle3D_Corner1" type="NavigationObstacle3D" parent="Bathroom" unique_id=1313035774]
+height = 2.66
+vertices = PackedVector3Array(-3.8804765, 0, 5.883177, -2.7873845, 0, 5.883177, -3.9117074, 0, 4.84474)
+affect_navigation_mesh = true
+
+[node name="NavigationObstacle3D_Corner2" type="NavigationObstacle3D" parent="Bathroom" unique_id=576264551]
+transform = Transform3D(-4.3711392e-08, 0, 1.0000001, 0, 1, 0, -1.0000001, 0, -4.3711392e-08, -2.024735, 0, 1.9909898)
+height = 2.66
+vertices = PackedVector3Array(-3.8804765, 0, 5.883177, -2.7873845, 0, 5.883177, -3.9117074, 0, 4.84474)
+affect_navigation_mesh = true
+
 [node name="Bathroom2" type="Node3D" parent="." unique_id=1962762583]
 transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 0, 0, 0)
 
@@ -437,6 +448,18 @@ transform = Transform3D(1, 0, 0, 0, -4.371139e-08, 1, 0, -1, -4.371139e-08, 0, 3
 light_energy = 10.0
 spot_range = 6.0
 spot_angle = 50.0
+
+[node name="NavigationObstacle3D_Corner1" type="NavigationObstacle3D" parent="Bathroom2" unique_id=1902252687]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.80256444, 0, 0.74655443)
+height = 2.66
+vertices = PackedVector3Array(-3.8804765, 0, 5.883177, -1.4628032, 0, 5.8835373, -1.4608799, 0, 3.8691554, -3.8014112, 0, 2.7991612)
+affect_navigation_mesh = true
+
+[node name="NavigationObstacle3D_Corner2" type="NavigationObstacle3D" parent="Bathroom2" unique_id=836415561]
+transform = Transform3D(-4.371138e-08, 0, 1, 0, 1, 0, -1, 0, -4.371138e-08, -2.0222208, 0, 1.944142)
+height = 2.66
+vertices = PackedVector3Array(-3.8804765, 0, 5.883177, -2.7873845, 0, 5.883177, -3.9117074, 0, 4.84474)
+affect_navigation_mesh = true
 
 [node name="SpotLight3D2" type="SpotLight3D" parent="." unique_id=2110276013]
 transform = Transform3D(1, 0, 0, 0, -4.371139e-08, 1, 0, -1, -4.371139e-08, -5, 3.5, 7)

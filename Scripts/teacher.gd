@@ -2,6 +2,7 @@ extends CharacterBody3D
 
 @export var trigger_distance: float = 4.0
 @export var home: Node3D
+@export var student_return_point: Node3D
 @export var character_model: PackedScene
 
 const WALKING_SPEED := 40.0
@@ -59,11 +60,9 @@ func _ready() -> void:
 	return_to_home()
 	
 	target_update_timer = $TargetUpdateTimer
-	target_update_timer.timeout.connect(func():
-		print("timer")
-		_update_target())
+	target_update_timer.timeout.connect(_update_target)
 	
-	get_tree().create_timer(4).timeout.connect(start_chasing)
+	#get_tree().create_timer(4).timeout.connect(call_deferred.bind("start_chasing"))
 
 
 func return_to_home():
@@ -84,6 +83,12 @@ func stop_chasing() -> void:
 	target_update_timer.stop()
 	print(target_update_timer.is_stopped())
 	return_to_home()
+	
+
+func catch_student(player: PlayerController) -> void:
+	player.global_position = student_return_point.global_position
+	player.caught.emit()
+	stop_chasing()
 
 
 func _on_target_reached():
@@ -115,11 +120,15 @@ func _physics_process(delta: float) -> void:
 			if pointing_at is CharacterBody3D and pointing_at in nearby_players:
 				give_up_timer.stop()
 				print("I found you: %s" % pointing_at)
-				stop_chasing()
+				catch_student(pointing_at)
 			else:
 				if give_up_timer.is_stopped():
 					print("A student is nearby, but I can't see them.")
 					give_up_timer.start()
+		else:
+			if not give_up_timer.is_stopped():
+				give_up_timer.stop()
+				print("Student left my detection area, resetting my give up timer.")
 				
 	else:
 		var players = get_tree().get_nodes_in_group("chaseable_players")
