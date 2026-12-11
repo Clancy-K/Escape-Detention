@@ -1,6 +1,8 @@
 [gd_scene format=3 uid="uid://csjelqyxwv0d0"]
 
 [ext_resource type="Script" uid="uid://bmmlgwpr284ef" path="res://Scripts/teacher.gd" id="1_pnpsl"]
+[ext_resource type="AnimationLibrary" uid="uid://b2r53l0tmkbm8" path="res://Assets/SFX/CharacterSFX.res" id="2_5c3i4"]
+[ext_resource type="AudioStream" uid="uid://c5v2rgknp14lk" path="res://Assets/SFX/metal-gear-solid-alert-sfx.wav" id="3_jqvsc"]
 
 [sub_resource type="SceneReplicationConfig" id="SceneReplicationConfig_6fqrr"]
 
@@ -63,5 +65,18 @@ one_shot = true
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.7072616, 0)
 layers = 2
 mesh = SubResource("QuadMesh_jqvsc")
+
+[node name="SFXPlayer" type="AudioStreamPlayer3D" parent="." unique_id=304522064]
+attenuation_model = 2
+volume_db = -15.0
+
+[node name="SFXAnimations" type="AnimationPlayer" parent="." unique_id=1563780015]
+libraries/ = ExtResource("2_5c3i4")
+
+[node name="AlertPlayer" type="AudioStreamPlayer3D" parent="." unique_id=434751030]
+stream = ExtResource("3_jqvsc")
+attenuation_model = 3
+volume_db = 6.0
+max_db = 6.0
 
 [connection signal="timeout" from="GiveUpTimer" to="." method="_on_give_up_timer_timeout"]

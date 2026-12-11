@@ -5,6 +5,14 @@ extends CharacterBody3D
 @export var student_return_point: Node3D
 @export var character_model: PackedScene
 
+@export_group("Animation")
+@export var idle_animation: StringName = &"Idle"
+@export var walk_animation: StringName = &"Walk"
+@export var jog_animation: StringName = &"Jog_Fwd"
+@export var sprint_animation: StringName = &"Sprint"
+@export var sit_animation: StringName = &"Sit"
+@export var animation_blend := 0.2
+
 @export_group("Minimap")
 @export var idle_dot_material: ShaderMaterial = preload("res://Assets/Materials/minimap_dot_red.tres")
 @export var chasing_dot_material: ShaderMaterial = preload("res://Assets/Materials/minimap_dot_grey.tres")
@@ -12,14 +20,6 @@ extends CharacterBody3D
 const WALKING_SPEED := 40.0
 const CHASING_SPEED := 120.0
 const ROTATION_SPEED := 6.0
-
-const IDLE_ANIMATION: StringName = &"Idle"
-const WALK_ANIMATION: StringName = &"Walk"
-const JOG_ANIMATION: StringName = &"Jog_Fwd"
-const ANIMATION_BLEND := 0.2
-
-#const SPRINT_ANIMATION: StringName = &"Sprint"
-#const SIT_ANIMATION: StringName = &"Sit"
 
 var movement_speed: float = WALKING_SPEED
 
@@ -56,6 +56,14 @@ var _anim_player: AnimationPlayer = null
 var _current_animation: StringName = &""	
 var _animation_keys: Dictionary = {}
 
+@onready var sfx_animations: AnimationPlayer = $SFXAnimations
+@onready var sfx_alert: AudioStreamPlayer3D = $AlertPlayer
+
+const SFX_ANIM_RESET = &"RESET"
+const SFX_ANIM_WALK = &"Walk"
+const SFX_ANIM_JOG = &"Jog"
+const SFX_ANIM_SPRINT = &"Sprint"
+
 
 #const SPEED = 5.0
 #const JUMP_VELOCITY = 4.5
@@ -90,6 +98,7 @@ func start_chasing() -> void:
 	_update_target()
 	target_update_timer.start()
 	in_immunity = true
+	sfx_alert.play()
 	#immunity_timer.start()
 
 func stop_chasing() -> void:
@@ -110,7 +119,7 @@ func _on_target_reached():
 	if not chasing:
 		print("reached target")
 		stop_chasing()
-		_set_animation.rpc(IDLE_ANIMATION)
+		_set_animation.rpc(idle_animation)
 
 
 func _on_give_up_timer_timeout() -> void:
@@ -183,9 +192,9 @@ func _physics_process(delta: float) -> void:
 		basis = basis.slerp(target_basis, ROTATION_SPEED * delta)
 	
 	if direction.length_squared() > 0.01:
-		_set_animation.rpc(JOG_ANIMATION if chasing else WALK_ANIMATION)
+		_set_animation.rpc(jog_animation if chasing else walk_animation)
 	else:
-		_set_animation.rpc(IDLE_ANIMATION)
+		_set_animation.rpc(idle_animation)
 	
 	#look_at(next_path_position, Vector3.UP, true)
 	if navigation_agent.avoidance_enabled:
@@ -246,6 +255,19 @@ func _resolve_animation_key(animation: StringName) -> StringName:
 	return key
 
 
+
+func _set_walking_sfx(reference_animation: StringName) -> void:
+	match reference_animation:
+		idle_animation, sit_animation:
+			sfx_animations.play(SFX_ANIM_RESET)
+		walk_animation:
+			sfx_animations.play(SFX_ANIM_WALK)
+		jog_animation:
+			sfx_animations.play(SFX_ANIM_JOG)
+		sprint_animation:
+			sfx_animations.play(SFX_ANIM_SPRINT)
+
+
 @rpc("any_peer", "call_local", "unreliable")
 func _set_animation(animation: StringName) -> void:
 	if _anim_player == null or animation.is_empty() or animation == _current_animation:
@@ -254,4 +276,5 @@ func _set_animation(animation: StringName) -> void:
 	if key.is_empty():
 		return
 	_current_animation = animation
-	_anim_player.play(key, ANIMATION_BLEND)
+	_anim_player.play(key, animation_blend)
+	_set_walking_sfx(animation)

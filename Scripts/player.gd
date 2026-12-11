@@ -84,6 +84,13 @@ var _camera: Camera3D = null
 var _hidden_objects: Array[GeometryInstance3D] = []
 var _pulsing_shader: ShaderMaterial = preload("res://Assets/Materials/pulsing_3d_character.tres")
 
+@onready var sfx_animations: AnimationPlayer = $SFXAnimations
+
+const SFX_ANIM_RESET = &"RESET"
+const SFX_ANIM_WALK = &"Walk"
+const SFX_ANIM_JOG = &"Jog"
+const SFX_ANIM_SPRINT = &"Sprint"
+
 
 var is_frozen := false:
 	set(val):
@@ -557,6 +564,28 @@ func _set_interaction_target(target: Node3D) -> void:
 	interaction_target_changed.emit(target)
 
 
+#@export var idle_animation: StringName = &"Idle"
+#@export var walk_animation: StringName = &"Walk"
+#@export var jog_animation: StringName = &"Jog_Fwd"
+#@export var sprint_animation: StringName = &"Sprint"
+#@export var sit_animation: StringName = &"Sit"
+
+#const SFX_ANIM_RESET = &"RESET"
+#const SFX_ANIM_WALK = &"Walk"
+#const SFX_ANIM_JOG = &"Jog"
+#const SFX_ANIM_SPRINT = &"Sprint"
+
+func _set_walking_sfx(reference_animation: StringName) -> void:
+	match reference_animation:
+		idle_animation, sit_animation:
+			sfx_animations.play(SFX_ANIM_RESET)
+		walk_animation:
+			sfx_animations.play(SFX_ANIM_WALK)
+		jog_animation:
+			sfx_animations.play(SFX_ANIM_JOG)
+		sprint_animation:
+			sfx_animations.play(SFX_ANIM_SPRINT)
+
 @rpc("any_peer", "call_local", "unreliable")
 func _set_animation(animation: StringName) -> void:
 	if _anim_player == null or animation.is_empty() or animation == _current_animation:
@@ -566,6 +595,9 @@ func _set_animation(animation: StringName) -> void:
 		return
 	_current_animation = animation
 	_anim_player.play(key, animation_blend)
+	_set_walking_sfx(animation)
+	
+	
 
 
 func _resolve_animation_key(animation: StringName) -> StringName:

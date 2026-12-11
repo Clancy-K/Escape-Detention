@@ -4,6 +4,7 @@
 [ext_resource type="PackedScene" uid="uid://c7xshkfxp505y" path="res://UI/PauseMenu.tscn" id="2_6t5aa"]
 [ext_resource type="Script" uid="uid://bod4dpccr8c3f" path="res://Scripts/camera_rig.gd" id="2_cvnsp"]
 [ext_resource type="Material" uid="uid://hbeh3pspj6f8" path="res://Assets/Materials/minimap_dot_green.tres" id="3_vgqql"]
+[ext_resource type="AnimationLibrary" uid="uid://b2r53l0tmkbm8" path="res://Assets/SFX/CharacterSFX.res" id="5_fkybt"]
 
 [sub_resource type="CapsuleShape3D" id="CapsuleShape3D_f60y1"]
 radius = 0.35
@@ -77,3 +78,10 @@ cull_mask = 1048573
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.7072616, 0)
 layers = 2
 mesh = SubResource("QuadMesh_6t5aa")
+
+[node name="SFXPlayer" type="AudioStreamPlayer3D" parent="." unique_id=1710908803]
+attenuation_model = 2
+volume_db = -15.0
+
+[node name="SFXAnimations" type="AnimationPlayer" parent="." unique_id=1594037527]
+libraries/ = ExtResource("5_fkybt")
