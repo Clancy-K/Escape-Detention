@@ -9,7 +9,6 @@ albedo_color = Color(0.49895513, 0, 0.054929353, 1)
 [node name="Female_Teen_1" unique_id=2003905528 instance=ExtResource("1_3m0ms")]
 transform = Transform3D(0.7, 0, 0, 0, 0.7, 0, 0, 0, 0.7, 0, 0, 0)
 
-<<<<<<< Updated upstream
 [node name="GeneralSkeleton" parent="R_ShapeKeys" parent_id_path=PackedInt32Array(525577855) index="0" unique_id=1944212941]
 bones/2/position = Vector3(0, 0.8422558, -0.046031475)
 bones/2/rotation = Quaternion(2.682209e-07, 0, 0, 1)
@@ -63,9 +62,6 @@ bones/224/rotation = Quaternion(-3.0232599e-09, 0.70710546, -0.7071081, 3.229055
 bones/225/rotation = Quaternion(4.4117336e-08, 1, 5.9604645e-08, 1.9473367e-08)
 
 [node name="hair_1" parent="R_ShapeKeys/GeneralSkeleton" index="5" unique_id=1049790861]
-=======
-[node name="hair_1" parent="R_ShapeKeys/GeneralSkeleton" parent_id_path=PackedInt32Array(1444624954) index="4" unique_id=1546005624]
->>>>>>> Stashed changes
 surface_material_override/0 = SubResource("StandardMaterial3D_1ri0p")
 
 [node name="AnimationPlayer" type="AnimationPlayer" parent="R_ShapeKeys/GeneralSkeleton" parent_id_path=PackedInt32Array(1444624954) index="9" unique_id=1150565599]

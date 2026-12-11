@@ -1,12 +1,14 @@
 [gd_scene format=3 uid="uid://f8winuvflcn2"]
 
-<<<<<<< Updated upstream
 [ext_resource type="PackedScene" uid="uid://br2fcao3jctw3" path="res://Assets/3D/StylooClassroomAssetPack GLTF & FBX/walls/GLB/wallwindow_003.glb" id="1_g1eb0"]
 [ext_resource type="Texture2D" uid="uid://cohw4u506b1c6" path="res://Assets/3D/StylooClassroomAssetPack GLTF & FBX/walls/GLB/floorpattern_Plane_1.png" id="2_hlk3n"]
 [ext_resource type="Texture2D" uid="uid://dskbrp10ct0g" path="res://Assets/3D/StylooClassroomAssetPack GLTF & FBX/walls/GLB/floorpattern_Plane.png" id="3_7hh4p"]
 [ext_resource type="PackedScene" uid="uid://d51jpc0y6uyi" path="res://Assets/3D/StylooClassroomAssetPack GLTF & FBX/walls/GLB/window.glb" id="3_neupo"]
 [ext_resource type="PackedScene" uid="uid://c5mi1gb0pr3e4" path="res://Scenes/Props/walldoor.tscn" id="4_v7x1n"]
 [ext_resource type="PackedScene" uid="uid://bppt84va33oed" path="res://Assets/3D/StylooClassroomAssetPack GLTF & FBX/walls/GLB/wall_003.glb" id="5_bhb71"]
+[ext_resource type="PackedScene" uid="uid://bca81d5p7itdx" path="res://Assets/3D/StylooClassroomAssetPack GLTF & FBX/walls/GLB/floorpattern.glb" id="5_v7x1n"]
+[ext_resource type="Material" uid="uid://k6ipt4fi3w4h" path="res://Shaders/tiled_floor.tres" id="6_l044c"]
+[ext_resource type="Material" uid="uid://qfunary1cw68" path="res://Shaders/tiled_ceiling.tres" id="7_l044c"]
 
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_lh4tc"]
 resource_name = "Plane.002"
@@ -52,20 +54,10 @@ shadow_mesh = SubResource("ArrayMesh_vq70s")
 
 [sub_resource type="BoxShape3D" id="BoxShape3D_v7x1n"]
 size = Vector3(2, 0.05887842, 2)
-=======
-[ext_resource type="PackedScene" uid="uid://dm7rshxyprses" path="res://Assets/3D/StylooClassroomAssetPack GLTF & FBX/walls/GLB/wallwindow_003.glb" id="1_g1eb0"]
-[ext_resource type="PackedScene" uid="uid://cwik4o56h6p3" path="res://Assets/3D/StylooClassroomAssetPack GLTF & FBX/walls/GLB/window.glb" id="3_neupo"]
-[ext_resource type="PackedScene" uid="uid://c5mi1gb0pr3e4" path="res://Scenes/Props/walldoor.tscn" id="4_v7x1n"]
-[ext_resource type="PackedScene" uid="uid://ci43trdkhteoq" path="res://Assets/3D/StylooClassroomAssetPack GLTF & FBX/walls/GLB/wall_003.glb" id="5_bhb71"]
-[ext_resource type="PackedScene" uid="uid://bca81d5p7itdx" path="res://Assets/3D/StylooClassroomAssetPack GLTF & FBX/walls/GLB/floorpattern.glb" id="5_v7x1n"]
-[ext_resource type="Material" uid="uid://k6ipt4fi3w4h" path="res://Shaders/tiled_floor.tres" id="6_l044c"]
-[ext_resource type="Material" uid="uid://qfunary1cw68" path="res://Shaders/tiled_ceiling.tres" id="7_l044c"]
-
 [sub_resource type="PlaneMesh" id="PlaneMesh_v7x1n"]
 material = ExtResource("7_l044c")
 flip_faces = true
 size = Vector2(10, 8)
->>>>>>> Stashed changes
 
 [node name="ClassroomBase" type="Node3D" unique_id=749035590]
 
@@ -173,25 +165,8 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4, 1, 0)
 [node name="wall_0032" parent="Wall/wall_north" unique_id=1075014175 instance=ExtResource("5_bhb71")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1, 0)
 
-<<<<<<< Updated upstream
-[node name="wall_0033" parent="Border/Wall/wall_north" unique_id=1217840942 instance=ExtResource("5_bhb71")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -5, 0, 0)
-
-[node name="Floor" type="StaticBody3D" parent="Border" unique_id=364388620]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 2)
-
-[node name="floorpattern" type="MeshInstance3D" parent="Border/Floor" unique_id=277713747]
-transform = Transform3D(5, 0, 0, 0, 1, 0, 0, 0, 4, 0, 0, 0)
-mesh = SubResource("ArrayMesh_vo1ib")
-surface_material_override/0 = SubResource("StandardMaterial3D_lh4tc")
-
-[node name="CollisionShape3D" type="CollisionShape3D" parent="Border/Floor" unique_id=1564365611]
-transform = Transform3D(5, 0, 0, 0, 1, 0, 0, 0, 4, 0, -0.02943921, 0)
-shape = SubResource("BoxShape3D_v7x1n")
-=======
 [node name="wall_0033" parent="Wall/wall_north" unique_id=1217840942 instance=ExtResource("5_bhb71")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -4, 1, 0)
->>>>>>> Stashed changes
 
 [node name="Props" type="Node3D" parent="." unique_id=602823785]
 

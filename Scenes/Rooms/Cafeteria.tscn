@@ -12,26 +12,14 @@
 [ext_resource type="PackedScene" uid="uid://ca36b8mfohv5q" path="res://Assets/3D/StylooClassroomAssetPack GLTF & FBX/catferia/GLTF/CAFETERIAchair_002.glb" id="11_ol84i"]
 [ext_resource type="PackedScene" uid="uid://eqoqdvvcuho4" path="res://Assets/3D/StylooClassroomAssetPack GLTF & FBX/catferia/GLTF/CAFETERIAtable.glb" id="12_6t1h0"]
 [ext_resource type="PackedScene" uid="uid://dsivlsodkkvsq" path="res://Assets/3D/StylooClassroomAssetPack GLTF & FBX/catferia/GLTF/CAFETERIAvendingmachine.glb" id="13_cfgt7"]
-=======
-[ext_resource type="Texture2D" uid="uid://bhljowmy8w0fx" path="res://Assets/3D/StylooClassroomAssetPack GLTF & FBX/walls/GLB/floorpattern_Plane_1.png" id="3_3xgkn"]
-[ext_resource type="Texture2D" uid="uid://d21vkqoa1ow3s" path="res://Assets/3D/StylooClassroomAssetPack GLTF & FBX/walls/GLB/floorpattern_Plane.png" id="4_i4sdl"]
 [ext_resource type="Script" uid="uid://d2cx3yvcmx22o" path="res://Scripts/Props/goal_door.gd" id="5_ffli5"]
-[ext_resource type="PackedScene" uid="uid://dm7rshxyprses" path="res://Assets/3D/StylooClassroomAssetPack GLTF & FBX/walls/GLB/wallwindow_003.glb" id="5_kiuai"]
-[ext_resource type="PackedScene" uid="uid://cwik4o56h6p3" path="res://Assets/3D/StylooClassroomAssetPack GLTF & FBX/walls/GLB/window.glb" id="6_ip07j"]
-[ext_resource type="PackedScene" uid="uid://ci43trdkhteoq" path="res://Assets/3D/StylooClassroomAssetPack GLTF & FBX/walls/GLB/wall_003.glb" id="8_g2ukd"]
-[ext_resource type="PackedScene" uid="uid://ckhdq3b2a0vdu" path="res://Assets/3D/StylooClassroomAssetPack GLTF & FBX/catferia/GLTF/CAFETERIAchair.glb" id="9_ffli5"]
 [ext_resource type="PackedScene" uid="uid://tm5g2tbs4hi8" path="res://Scenes/Props/blue_chair_table.tscn" id="10_g2ukd"]
-[ext_resource type="PackedScene" uid="uid://csdd0g2o43sh1" path="res://Assets/3D/StylooClassroomAssetPack GLTF & FBX/catferia/GLTF/CAFETERIAchair_001.glb" id="10_n1nhk"]
 [ext_resource type="PackedScene" uid="uid://cv4vywgxlv3d7" path="res://Scenes/Props/red_chair_table.tscn" id="11_ffli5"]
-[ext_resource type="PackedScene" uid="uid://d16vsoqsy3fwk" path="res://Assets/3D/StylooClassroomAssetPack GLTF & FBX/catferia/GLTF/CAFETERIAchair_002.glb" id="11_ol84i"]
-[ext_resource type="PackedScene" uid="uid://rwf8dvkc3rwf" path="res://Assets/3D/StylooClassroomAssetPack GLTF & FBX/catferia/GLTF/CAFETERIAtable.glb" id="12_6t1h0"]
 [ext_resource type="PackedScene" uid="uid://dpv1c58efu0nk" path="res://Scenes/Props/yellow_chair_table.tscn" id="12_n1nhk"]
-[ext_resource type="PackedScene" uid="uid://dwlt0i6brtkok" path="res://Assets/3D/StylooClassroomAssetPack GLTF & FBX/catferia/GLTF/CAFETERIAvendingmachine.glb" id="13_cfgt7"]
 [ext_resource type="Material" uid="uid://k6ipt4fi3w4h" path="res://Shaders/tiled_floor.tres" id="15_ol84i"]
 
 [sub_resource type="BoxShape3D" id="BoxShape3D_h80wt"]
 size = Vector3(2, 1, 2)
->>>>>>> Stashed changes
 
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_lh4tc"]
 resource_name = "Plane.002"
@@ -948,10 +936,7 @@ transform = Transform3D(-3.715468e-08, 0, 0.85, 0, 0.85, 0, -0.85, 0, -3.715468e
 [node name="floorpattern" type="MeshInstance3D" parent="." unique_id=771732001]
 transform = Transform3D(8, 0, 0, 0, 1, 0, 0, 0, 10, 0, 0, 0)
 mesh = SubResource("ArrayMesh_vo1ib")
-<<<<<<< Updated upstream
-=======
 surface_material_override/0 = ExtResource("15_ol84i")
->>>>>>> Stashed changes
 
 [node name="StaticBody3D" type="StaticBody3D" parent="floorpattern" unique_id=1958157508]
 
