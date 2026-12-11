@@ -1,5 +1,6 @@
-[gd_scene format=4 uid="uid://cckrxhlvv6nw1"]
+[gd_scene format=3 uid="uid://cckrxhlvv6nw1"]
 
+<<<<<<< Updated upstream
 [ext_resource type="Texture2D" uid="uid://d38cupl4pgpat" path="res://Assets/textures/checkerboard-marble-floor-2k.jpg" id="1_ef0av"]
 [ext_resource type="Texture2D" uid="uid://dskbrp10ct0g" path="res://Assets/3D/StylooClassroomAssetPack GLTF & FBX/walls/GLB/floorpattern_Plane.png" id="2_ia1vd"]
 [ext_resource type="PackedScene" uid="uid://c5mi1gb0pr3e4" path="res://Scenes/Props/walldoor.tscn" id="4_flhm7"]
@@ -65,78 +66,89 @@ size = Vector3(2, 0.01, 2)
 transform = Transform3D(8, 0, 0, 0, 1, 0, 0, 0, 10, 0, 0, 0)
 mesh = SubResource("ArrayMesh_q1nr5")
 metadata/_edit_lock_ = true
+=======
+[ext_resource type="PackedScene" uid="uid://cv5yy1kfhttrl" path="res://Scenes/Rooms/womens_bathroom.tscn" id="1_yxgjd"]
+[ext_resource type="PackedScene" uid="uid://dm52pox1y6e5m" path="res://Scenes/Rooms/mens_bathroom.tscn" id="2_if7rc"]
+[ext_resource type="PackedScene" uid="uid://cj6ht1ue257bx" path="res://Scenes/Rooms/hall_light.tscn" id="3_skfmx"]
+[ext_resource type="PackedScene" uid="uid://daqjhfylbkfna" path="res://Scenes/Rooms/hall_fill.tscn" id="4_j7mgj"]
 
-[node name="StaticBody3D" type="StaticBody3D" parent="floorpattern" unique_id=2092047213]
+[node name="Hall_and_Bathroom" type="Node3D" unique_id=2013696888]
 
-[node name="CollisionShape3D" type="CollisionShape3D" parent="floorpattern/StaticBody3D" unique_id=1907652329]
-shape = SubResource("BoxShape3D_fc22x")
+[node name="Womens_Bathroom" parent="." unique_id=442828391 instance=ExtResource("1_yxgjd")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 3)
+>>>>>>> Stashed changes
 
-[node name="Bathroom" type="Node3D" parent="." unique_id=81631467]
+[node name="Mens_Bathroom" parent="." unique_id=244155220 instance=ExtResource("2_if7rc")]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 0, 0, -3)
 
-[node name="walldoor_0032" parent="Bathroom" unique_id=708141120 instance=ExtResource("4_flhm7")]
-transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, 4, 1, 3)
+[node name="WestHall" type="Node3D" parent="." unique_id=939069426]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -6, 0, 0)
 
-[node name="wall_0034" parent="Bathroom" unique_id=1303603917 instance=ExtResource("5_ef0av")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3, 1, 6)
+[node name="HallCluster" type="Node3D" parent="WestHall" unique_id=923466355]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 4)
 
-[node name="wall_0035" parent="Bathroom" unique_id=1085984286 instance=ExtResource("5_ef0av")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1, 1, 6)
+[node name="HallLight" parent="WestHall/HallCluster" unique_id=420027374 instance=ExtResource("3_skfmx")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1, 0, 1)
 
-[node name="wall_0036" parent="Bathroom" unique_id=637175264 instance=ExtResource("5_ef0av")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1, 1, 6)
+[node name="HallLight2" parent="WestHall/HallCluster" unique_id=878792801 instance=ExtResource("3_skfmx")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1, 0, -1)
 
-[node name="wall_0037" parent="Bathroom" unique_id=1136770916 instance=ExtResource("5_ef0av")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3, 1, 6)
+[node name="HallFill" parent="WestHall/HallCluster" unique_id=945288251 instance=ExtResource("4_j7mgj")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1, 0, -1)
 
-[node name="wall_0038" parent="Bathroom" unique_id=1544910482 instance=ExtResource("5_ef0av")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3, 1, 0)
+[node name="HallFill2" parent="WestHall/HallCluster" unique_id=770286282 instance=ExtResource("4_j7mgj")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1, 0, 1)
 
-[node name="wall_0039" parent="Bathroom" unique_id=1160340805 instance=ExtResource("5_ef0av")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1, 1, 0)
+[node name="HallCluster2" type="Node3D" parent="WestHall" unique_id=1573935967]
 
-[node name="wall_0040" parent="Bathroom" unique_id=450483172 instance=ExtResource("5_ef0av")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1, 1, 0)
+[node name="HallLight" parent="WestHall/HallCluster2" unique_id=2064900277 instance=ExtResource("3_skfmx")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1, 0, 1)
 
-[node name="wall_0041" parent="Bathroom" unique_id=2091674878 instance=ExtResource("5_ef0av")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3, 1, 0)
+[node name="HallLight2" parent="WestHall/HallCluster2" unique_id=929673023 instance=ExtResource("3_skfmx")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1, 0, -1)
 
-[node name="wall_0032" parent="Bathroom" unique_id=131309993 instance=ExtResource("5_ef0av")]
-transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, -4, 1, 1)
+[node name="HallFill" parent="WestHall/HallCluster2" unique_id=243869821 instance=ExtResource("4_j7mgj")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1, 0, -1)
 
-[node name="wall_0044" parent="Bathroom" unique_id=685154597 instance=ExtResource("5_ef0av")]
-transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 4, 1, 1)
+[node name="HallFill2" parent="WestHall/HallCluster2" unique_id=1939971980 instance=ExtResource("4_j7mgj")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1, 0, 1)
 
-[node name="wall_0033" parent="Bathroom" unique_id=1204886616 instance=ExtResource("5_ef0av")]
-transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, -4, 1, 3)
+[node name="HallCluster3" type="Node3D" parent="WestHall" unique_id=2130573315]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -4)
 
-[node name="wall_0042" parent="Bathroom" unique_id=135954321 instance=ExtResource("5_ef0av")]
-transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, -4, 1, 5)
+[node name="HallLight" parent="WestHall/HallCluster3" unique_id=1713119476 instance=ExtResource("3_skfmx")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1, 0, 1)
 
-[node name="wall_0043" parent="Bathroom" unique_id=706020947 instance=ExtResource("5_ef0av")]
-transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 4, 1, 5)
+[node name="HallLight2" parent="WestHall/HallCluster3" unique_id=937566987 instance=ExtResource("3_skfmx")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1, 0, -1)
 
-[node name="basictoilet" parent="Bathroom" unique_id=540199081 instance=ExtResource("6_57iky")]
-transform = Transform3D(0.7, 0, 0, 0, 0.7, 0, 0, 0, 0.7, -0.16, 0.426, 0.52)
+[node name="HallFill" parent="WestHall/HallCluster3" unique_id=1286706532 instance=ExtResource("4_j7mgj")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1, 0, -1)
 
-[node name="toiletpaperhandler2" parent="Bathroom/basictoilet" unique_id=484123550 instance=ExtResource("7_detuc")]
-transform = Transform3D(-6.244484e-08, 0, 1.4285715, 0, 1.4285715, 0, -1.4285715, 0, -6.244484e-08, 1.078844, 0.22458386, 0.42028105)
+[node name="HallFill2" parent="WestHall/HallCluster3" unique_id=1294397428 instance=ExtResource("4_j7mgj")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1, 0, 1)
 
-[node name="toiletpaper2" parent="Bathroom/basictoilet/toiletpaperhandler2" unique_id=423689255 instance=ExtResource("8_flhm7")]
-transform = Transform3D(-4.371139e-08, 1, 0, -1, -4.371139e-08, 0, 0, 0, 0.99999994, -0.13596821, 0.0015466213, -0.08146864)
+[node name="EastHall" type="Node3D" parent="." unique_id=515402198]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 6, 0, 0)
 
-[node name="toiletdoor2" parent="Bathroom/basictoilet" unique_id=1876564741 instance=ExtResource("7_grhpu")]
-transform = Transform3D(-0.71428573, 0, 1.0785415e-07, 0, 0.71428573, 0, -1.0785415e-07, 0, -0.71428573, -0.5714286, 0.7345975, 2.7014287)
-script = ExtResource("9_57iky")
+[node name="HallCluster" type="Node3D" parent="EastHall" unique_id=706277179]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 4)
 
-[node name="toiletpartition2" parent="Bathroom/basictoilet" unique_id=96254638 instance=ExtResource("8_e21ln")]
-transform = Transform3D(0.71428573, 0, 0, 0, 0.71428573, 0, 0, 0, 0.71428573, -0.8000001, 0.7345975, 2.7014287)
+[node name="HallLight" parent="EastHall/HallCluster" unique_id=122392101 instance=ExtResource("3_skfmx")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1, 0, 1)
 
-[node name="toiletpartition3" parent="Bathroom/basictoilet" unique_id=2046683022 instance=ExtResource("8_e21ln")]
-transform = Transform3D(0.71428573, 0, 0, 0, 0.71428573, 0, 0, 0, 0.71428573, 0.87142855, 0.7345975, 2.7014287)
+[node name="HallLight2" parent="EastHall/HallCluster" unique_id=1445565232 instance=ExtResource("3_skfmx")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1, 0, -1)
 
-[node name="toiletpartition_0012" parent="Bathroom/basictoilet" unique_id=150527009 instance=ExtResource("9_xe5nw")]
-transform = Transform3D(0.71428573, 0, 0, 0, 0.71428573, 0, 0, 0, 1.4285715, 1.1285715, 0.7345975, 1.0941019)
+[node name="HallFill" parent="EastHall/HallCluster" unique_id=1524018853 instance=ExtResource("4_j7mgj")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1, 0, -1)
 
+[node name="HallFill2" parent="EastHall/HallCluster" unique_id=339423135 instance=ExtResource("4_j7mgj")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1, 0, 1)
+
+[node name="HallCluster2" type="Node3D" parent="EastHall" unique_id=1848657551]
+
+<<<<<<< Updated upstream
 [node name="NavigationObstacle3D" type="NavigationObstacle3D" parent="Bathroom/basictoilet" unique_id=766254844]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.029360294, 0, 0.55863327)
 height = 2.66
@@ -145,26 +157,30 @@ affect_navigation_mesh = true
 
 [node name="basictoilet4" parent="Bathroom" unique_id=647895177 instance=ExtResource("6_57iky")]
 transform = Transform3D(0.7, 0, 0, 0, 0.7, 0, 0, 0, 0.7, 1.3842177, 0.426, 0.52)
+=======
+[node name="HallLight" parent="EastHall/HallCluster2" unique_id=1690058738 instance=ExtResource("3_skfmx")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1, 0, 1)
+>>>>>>> Stashed changes
 
-[node name="toiletpaperhandler2" parent="Bathroom/basictoilet4" unique_id=88460606 instance=ExtResource("7_detuc")]
-transform = Transform3D(-6.244484e-08, 0, 1.4285715, 0, 1.4285715, 0, -1.4285715, 0, -6.244484e-08, 1.078844, 0.22458386, 0.42028105)
+[node name="HallLight2" parent="EastHall/HallCluster2" unique_id=579904633 instance=ExtResource("3_skfmx")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1, 0, -1)
 
-[node name="toiletpaper2" parent="Bathroom/basictoilet4/toiletpaperhandler2" unique_id=1487405949 instance=ExtResource("8_flhm7")]
-transform = Transform3D(-4.371139e-08, 1, 0, -1, -4.371139e-08, 0, 0, 0, 0.99999994, -0.13596821, 0.0015466213, -0.08146864)
+[node name="HallFill" parent="EastHall/HallCluster2" unique_id=343491389 instance=ExtResource("4_j7mgj")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1, 0, -1)
 
-[node name="toiletpartition2" parent="Bathroom/basictoilet4" unique_id=349165181 instance=ExtResource("8_e21ln")]
-transform = Transform3D(0.71428573, 0, 0, 0, 0.71428573, 0, 0, 0, 0.71428573, -0.8000001, 0.7345975, 2.7014287)
+[node name="HallFill2" parent="EastHall/HallCluster2" unique_id=227729923 instance=ExtResource("4_j7mgj")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1, 0, 1)
 
-[node name="toiletpartition3" parent="Bathroom/basictoilet4" unique_id=701416991 instance=ExtResource("8_e21ln")]
-transform = Transform3D(0.71428573, 0, 0, 0, 0.71428573, 0, 0, 0, 0.71428573, 0.87142855, 0.7345975, 2.7014287)
+[node name="HallCluster3" type="Node3D" parent="EastHall" unique_id=142266159]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -4)
 
-[node name="toiletpartition_0012" parent="Bathroom/basictoilet4" unique_id=348454621 instance=ExtResource("9_xe5nw")]
-transform = Transform3D(0.71428573, 0, 0, 0, 0.71428573, 0, 0, 0, 1.4285715, 1.1285715, 0.7345975, 1.0941019)
+[node name="HallLight" parent="EastHall/HallCluster3" unique_id=1011829015 instance=ExtResource("3_skfmx")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1, 0, 1)
 
-[node name="toiletdoor2" parent="Bathroom/basictoilet4" unique_id=178317508 instance=ExtResource("7_grhpu")]
-transform = Transform3D(-0.71428573, 0, 1.0785415e-07, 0, 0.71428573, 0, -1.0785415e-07, 0, -0.71428573, -0.5714286, 0.7345975, 2.7014287)
-script = ExtResource("9_57iky")
+[node name="HallLight2" parent="EastHall/HallCluster3" unique_id=950454045 instance=ExtResource("3_skfmx")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1, 0, -1)
 
+<<<<<<< Updated upstream
 [node name="NavigationObstacle3D" type="NavigationObstacle3D" parent="Bathroom/basictoilet4" unique_id=1140423402]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.029360294, 0, 0.55863327)
 height = 2.66
@@ -173,26 +189,30 @@ affect_navigation_mesh = true
 
 [node name="basictoilet5" parent="Bathroom" unique_id=1894171787 instance=ExtResource("6_57iky")]
 transform = Transform3D(0.7, 0, 0, 0, 0.7, 0, 0, 0, 0.7, 2.9535303, 0.426, 0.52)
+=======
+[node name="HallFill" parent="EastHall/HallCluster3" unique_id=485185781 instance=ExtResource("4_j7mgj")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1, 0, -1)
+>>>>>>> Stashed changes
 
-[node name="toiletpaperhandler2" parent="Bathroom/basictoilet5" unique_id=2072873413 instance=ExtResource("7_detuc")]
-transform = Transform3D(-6.244484e-08, 0, 1.4285715, 0, 1.4285715, 0, -1.4285715, 0, -6.244484e-08, 1.078844, 0.22458386, 0.42028105)
+[node name="HallFill2" parent="EastHall/HallCluster3" unique_id=133144958 instance=ExtResource("4_j7mgj")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1, 0, 1)
 
-[node name="toiletpaper2" parent="Bathroom/basictoilet5/toiletpaperhandler2" unique_id=1195361098 instance=ExtResource("8_flhm7")]
-transform = Transform3D(-4.371139e-08, 1, 0, -1, -4.371139e-08, 0, 0, 0, 0.99999994, -0.13596821, 0.0015466213, -0.08146864)
+[node name="NorthHall" type="Node3D" parent="." unique_id=793064809]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -8)
 
-[node name="toiletpartition2" parent="Bathroom/basictoilet5" unique_id=1223789691 instance=ExtResource("8_e21ln")]
-transform = Transform3D(0.71428573, 0, 0, 0, 0.71428573, 0, 0, 0, 0.71428573, -0.8000001, 0.7345975, 2.7014287)
+[node name="HallCluster" type="Node3D" parent="NorthHall" unique_id=1721976874]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -6, 0, 0)
 
-[node name="toiletpartition3" parent="Bathroom/basictoilet5" unique_id=1386506046 instance=ExtResource("8_e21ln")]
-transform = Transform3D(0.71428573, 0, 0, 0, 0.71428573, 0, 0, 0, 0.71428573, 0.87142855, 0.7345975, 2.7014287)
+[node name="HallLight" parent="NorthHall/HallCluster" unique_id=1209109207 instance=ExtResource("3_skfmx")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1, 0, 1)
 
-[node name="toiletpartition_0012" parent="Bathroom/basictoilet5" unique_id=468658380 instance=ExtResource("9_xe5nw")]
-transform = Transform3D(0.71428573, 0, 0, 0, 0.71428573, 0, 0, 0, 1.4285715, 1.1285715, 0.7345975, 1.0941019)
+[node name="HallLight2" parent="NorthHall/HallCluster" unique_id=2034203113 instance=ExtResource("3_skfmx")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1, 0, -1)
 
-[node name="toiletdoor2" parent="Bathroom/basictoilet5" unique_id=472120094 instance=ExtResource("7_grhpu")]
-transform = Transform3D(-0.71428573, 0, 1.0785415e-07, 0, 0.71428573, 0, -1.0785415e-07, 0, -0.71428573, -0.5714286, 0.7345975, 2.7014287)
-script = ExtResource("9_57iky")
+[node name="HallFill" parent="NorthHall/HallCluster" unique_id=1553064713 instance=ExtResource("4_j7mgj")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1, 0, -1)
 
+<<<<<<< Updated upstream
 [node name="NavigationObstacle3D" type="NavigationObstacle3D" parent="Bathroom/basictoilet5" unique_id=397468121]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.029360294, 0, 0.55863327)
 height = 2.66
@@ -201,26 +221,30 @@ affect_navigation_mesh = true
 
 [node name="basictoilet2" parent="Bathroom" unique_id=2090414606 instance=ExtResource("6_57iky")]
 transform = Transform3D(0.7, 0, 0, 0, 0.7, 0, 0, 0, 0.7, -1.7, 0.426, 0.52)
+=======
+[node name="HallFill2" parent="NorthHall/HallCluster" unique_id=1404626956 instance=ExtResource("4_j7mgj")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1, 0, 1)
+>>>>>>> Stashed changes
 
-[node name="toiletpaperhandler2" parent="Bathroom/basictoilet2" unique_id=1940434785 instance=ExtResource("7_detuc")]
-transform = Transform3D(-6.244484e-08, 0, 1.4285715, 0, 1.4285715, 0, -1.4285715, 0, -6.244484e-08, 1.078844, 0.22458386, 0.42028105)
+[node name="HallCluster2" type="Node3D" parent="NorthHall" unique_id=1117532321]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2, 0, 0)
 
-[node name="toiletpaper2" parent="Bathroom/basictoilet2/toiletpaperhandler2" unique_id=1112184332 instance=ExtResource("8_flhm7")]
-transform = Transform3D(-4.371139e-08, 1, 0, -1, -4.371139e-08, 0, 0, 0, 0.99999994, -0.13596821, 0.0015466213, -0.08146864)
+[node name="HallLight" parent="NorthHall/HallCluster2" unique_id=343406780 instance=ExtResource("3_skfmx")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1, 0, 1)
 
-[node name="toiletpartition2" parent="Bathroom/basictoilet2" unique_id=1444957967 instance=ExtResource("8_e21ln")]
-transform = Transform3D(0.71428573, 0, 0, 0, 0.71428573, 0, 0, 0, 0.71428573, -0.8000001, 0.7345975, 2.7014287)
+[node name="HallLight2" parent="NorthHall/HallCluster2" unique_id=1728662165 instance=ExtResource("3_skfmx")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1, 0, -1)
 
-[node name="toiletpartition3" parent="Bathroom/basictoilet2" unique_id=1922879683 instance=ExtResource("8_e21ln")]
-transform = Transform3D(0.71428573, 0, 0, 0, 0.71428573, 0, 0, 0, 0.71428573, 0.87142855, 0.7345975, 2.7014287)
+[node name="HallFill" parent="NorthHall/HallCluster2" unique_id=2014907427 instance=ExtResource("4_j7mgj")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1, 0, -1)
 
-[node name="toiletpartition_0012" parent="Bathroom/basictoilet2" unique_id=647077987 instance=ExtResource("9_xe5nw")]
-transform = Transform3D(0.71428573, 0, 0, 0, 0.71428573, 0, 0, 0, 1.4285715, 1.1285715, 0.7345975, 1.0941019)
+[node name="HallFill2" parent="NorthHall/HallCluster2" unique_id=1052207522 instance=ExtResource("4_j7mgj")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1, 0, 1)
 
-[node name="toiletdoor2" parent="Bathroom/basictoilet2" unique_id=1438729456 instance=ExtResource("7_grhpu")]
-transform = Transform3D(-0.71428573, 0, 1.0785415e-07, 0, 0.71428573, 0, -1.0785415e-07, 0, -0.71428573, -0.5714286, 0.7345975, 2.7014287)
-script = ExtResource("9_57iky")
+[node name="HallCluster3" type="Node3D" parent="NorthHall" unique_id=1246193490]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2, 0, 0)
 
+<<<<<<< Updated upstream
 [node name="NavigationObstacle3D" type="NavigationObstacle3D" parent="Bathroom/basictoilet2" unique_id=399048877]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.029360294, 0, 0.55863327)
 height = 2.66
@@ -229,26 +253,30 @@ affect_navigation_mesh = true
 
 [node name="basictoilet3" parent="Bathroom" unique_id=1071079591 instance=ExtResource("6_57iky")]
 transform = Transform3D(0.7, 0, 0, 0, 0.7, 0, 0, 0, 0.7, -3.24, 0.426, 0.52)
+=======
+[node name="HallLight" parent="NorthHall/HallCluster3" unique_id=1391571900 instance=ExtResource("3_skfmx")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1, 0, 1)
+>>>>>>> Stashed changes
 
-[node name="toiletpaperhandler2" parent="Bathroom/basictoilet3" unique_id=521635236 instance=ExtResource("7_detuc")]
-transform = Transform3D(-6.244484e-08, 0, 1.4285715, 0, 1.4285715, 0, -1.4285715, 0, -6.244484e-08, 1.078844, 0.22458386, 0.42028105)
+[node name="HallLight2" parent="NorthHall/HallCluster3" unique_id=1109709363 instance=ExtResource("3_skfmx")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1, 0, -1)
 
-[node name="toiletpaper2" parent="Bathroom/basictoilet3/toiletpaperhandler2" unique_id=1679935684 instance=ExtResource("8_flhm7")]
-transform = Transform3D(-4.371139e-08, 1, 0, -1, -4.371139e-08, 0, 0, 0, 0.99999994, -0.13596821, 0.0015466213, -0.08146864)
+[node name="HallFill" parent="NorthHall/HallCluster3" unique_id=1427046395 instance=ExtResource("4_j7mgj")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1, 0, -1)
 
-[node name="toiletpartition2" parent="Bathroom/basictoilet3" unique_id=578526021 instance=ExtResource("8_e21ln")]
-transform = Transform3D(0.71428573, 0, 0, 0, 0.71428573, 0, 0, 0, 0.71428573, -0.8000001, 0.7345975, 2.7014287)
+[node name="HallFill2" parent="NorthHall/HallCluster3" unique_id=1726099219 instance=ExtResource("4_j7mgj")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1, 0, 1)
 
-[node name="toiletpartition3" parent="Bathroom/basictoilet3" unique_id=1735990119 instance=ExtResource("8_e21ln")]
-transform = Transform3D(0.71428573, 0, 0, 0, 0.71428573, 0, 0, 0, 0.71428573, 0.87142855, 0.7345975, 2.7014287)
+[node name="HallCluster4" type="Node3D" parent="NorthHall" unique_id=1778838072]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 6, 0, 0)
 
-[node name="toiletpartition_0012" parent="Bathroom/basictoilet3" unique_id=415402063 instance=ExtResource("9_xe5nw")]
-transform = Transform3D(0.71428573, 0, 0, 0, 0.71428573, 0, 0, 0, 1.4285715, 1.1285715, 0.7345975, 1.0941019)
+[node name="HallLight" parent="NorthHall/HallCluster4" unique_id=831335729 instance=ExtResource("3_skfmx")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1, 0, 1)
 
-[node name="toiletdoor2" parent="Bathroom/basictoilet3" unique_id=2036561194 instance=ExtResource("7_grhpu")]
-transform = Transform3D(-0.71428573, 0, 1.0785415e-07, 0, 0.71428573, 0, -1.0785415e-07, 0, -0.71428573, -0.5714286, 0.7345975, 2.7014287)
-script = ExtResource("9_57iky")
+[node name="HallLight2" parent="NorthHall/HallCluster4" unique_id=780503060 instance=ExtResource("3_skfmx")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1, 0, -1)
 
+<<<<<<< Updated upstream
 [node name="NavigationObstacle3D" type="NavigationObstacle3D" parent="Bathroom/basictoilet3" unique_id=1291346082]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.029360294, 0, 0.55863327)
 height = 2.66
@@ -257,28 +285,30 @@ affect_navigation_mesh = true
 
 [node name="toiletsink2" parent="Bathroom" unique_id=371305744 instance=ExtResource("12_ef0av")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1, 0.9, 5.561)
+=======
+[node name="HallFill" parent="NorthHall/HallCluster4" unique_id=473319326 instance=ExtResource("4_j7mgj")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1, 0, -1)
+>>>>>>> Stashed changes
 
-[node name="toiletpipeforsink2" parent="Bathroom/toiletsink2" unique_id=2047347640 instance=ExtResource("13_57iky")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.5047243, 0.36191618, 0.01819992)
+[node name="HallFill2" parent="NorthHall/HallCluster4" unique_id=1386993436 instance=ExtResource("4_j7mgj")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1, 0, 1)
 
-[node name="toiletpipeforsink3" parent="Bathroom/toiletsink2" unique_id=1299399602 instance=ExtResource("13_57iky")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.5089282, 0.36191618, 0.01819992)
+[node name="SouthHall" type="Node3D" parent="." unique_id=516055524]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 8)
 
-[node name="toiletsink3" parent="Bathroom" unique_id=541857337 instance=ExtResource("12_ef0av")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1, 0.9, 5.561)
+[node name="HallCluster" type="Node3D" parent="SouthHall" unique_id=1855062061]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -6, 0, 0)
 
-[node name="toiletpipeforsink2" parent="Bathroom/toiletsink3" unique_id=201759999 instance=ExtResource("13_57iky")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.5047243, 0.36191618, 0.01819992)
+[node name="HallLight" parent="SouthHall/HallCluster" unique_id=1373653905 instance=ExtResource("3_skfmx")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1, 0, 1)
 
-[node name="toiletpipeforsink3" parent="Bathroom/toiletsink3" unique_id=662837823 instance=ExtResource("13_57iky")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.5089282, 0.36191618, 0.01819992)
+[node name="HallLight2" parent="SouthHall/HallCluster" unique_id=587271796 instance=ExtResource("3_skfmx")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1, 0, -1)
 
-[node name="SpotLight3D2" type="SpotLight3D" parent="Bathroom" unique_id=1002811529]
-transform = Transform3D(1, 0, 0, 0, -4.371139e-08, 1, 0, -1, -4.371139e-08, 0, 3.5, 2.75)
-light_energy = 10.0
-spot_range = 6.0
-spot_angle = 50.0
+[node name="HallFill" parent="SouthHall/HallCluster" unique_id=76985099 instance=ExtResource("4_j7mgj")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1, 0, -1)
 
+<<<<<<< Updated upstream
 [node name="NavigationObstacle3D_Corner1" type="NavigationObstacle3D" parent="Bathroom" unique_id=1313035774]
 height = 2.66
 vertices = PackedVector3Array(-3.8804765, 0, 5.883177, -2.7873845, 0, 5.883177, -3.9117074, 0, 4.84474)
@@ -292,49 +322,54 @@ affect_navigation_mesh = true
 
 [node name="Bathroom2" type="Node3D" parent="." unique_id=1962762583]
 transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 0, 0, 0)
+=======
+[node name="HallFill2" parent="SouthHall/HallCluster" unique_id=661310484 instance=ExtResource("4_j7mgj")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1, 0, 1)
+>>>>>>> Stashed changes
 
-[node name="walldoor_0032" parent="Bathroom2" unique_id=626305605 instance=ExtResource("4_flhm7")]
-transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, 4, 1, 3)
+[node name="HallCluster2" type="Node3D" parent="SouthHall" unique_id=233401496]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2, 0, 0)
 
-[node name="wall_0034" parent="Bathroom2" unique_id=113908106 instance=ExtResource("5_ef0av")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3, 1, 6)
+[node name="HallLight" parent="SouthHall/HallCluster2" unique_id=569737035 instance=ExtResource("3_skfmx")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1, 0, 1)
 
-[node name="wall_0035" parent="Bathroom2" unique_id=1597916971 instance=ExtResource("5_ef0av")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1, 1, 6)
+[node name="HallLight2" parent="SouthHall/HallCluster2" unique_id=572120275 instance=ExtResource("3_skfmx")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1, 0, -1)
 
-[node name="wall_0036" parent="Bathroom2" unique_id=151533427 instance=ExtResource("5_ef0av")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1, 1, 6)
+[node name="HallFill" parent="SouthHall/HallCluster2" unique_id=775914477 instance=ExtResource("4_j7mgj")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1, 0, -1)
 
-[node name="wall_0037" parent="Bathroom2" unique_id=290654043 instance=ExtResource("5_ef0av")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3, 1, 6)
+[node name="HallFill2" parent="SouthHall/HallCluster2" unique_id=910533094 instance=ExtResource("4_j7mgj")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1, 0, 1)
 
-[node name="wall_0038" parent="Bathroom2" unique_id=379890729 instance=ExtResource("5_ef0av")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3, 1, 0)
+[node name="HallCluster3" type="Node3D" parent="SouthHall" unique_id=559015239]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2, 0, 0)
 
-[node name="wall_0039" parent="Bathroom2" unique_id=635637135 instance=ExtResource("5_ef0av")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1, 1, 0)
+[node name="HallLight" parent="SouthHall/HallCluster3" unique_id=1810253197 instance=ExtResource("3_skfmx")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1, 0, 1)
 
-[node name="wall_0040" parent="Bathroom2" unique_id=690732327 instance=ExtResource("5_ef0av")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1, 1, 0)
+[node name="HallLight2" parent="SouthHall/HallCluster3" unique_id=604852103 instance=ExtResource("3_skfmx")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1, 0, -1)
 
-[node name="wall_0041" parent="Bathroom2" unique_id=1366489611 instance=ExtResource("5_ef0av")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3, 1, 0)
+[node name="HallFill" parent="SouthHall/HallCluster3" unique_id=1373542138 instance=ExtResource("4_j7mgj")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1, 0, -1)
 
-[node name="wall_0032" parent="Bathroom2" unique_id=590704938 instance=ExtResource("5_ef0av")]
-transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, -4, 1, 1)
+[node name="HallFill2" parent="SouthHall/HallCluster3" unique_id=264821305 instance=ExtResource("4_j7mgj")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1, 0, 1)
 
-[node name="wall_0044" parent="Bathroom2" unique_id=448020942 instance=ExtResource("5_ef0av")]
-transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 4, 1, 1)
+[node name="HallCluster4" type="Node3D" parent="SouthHall" unique_id=780676243]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 6, 0, 0)
 
-[node name="wall_0033" parent="Bathroom2" unique_id=1474685370 instance=ExtResource("5_ef0av")]
-transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, -4, 1, 3)
+[node name="HallLight" parent="SouthHall/HallCluster4" unique_id=783676483 instance=ExtResource("3_skfmx")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1, 0, 1)
 
-[node name="wall_0042" parent="Bathroom2" unique_id=888652960 instance=ExtResource("5_ef0av")]
-transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, -4, 1, 5)
+[node name="HallLight2" parent="SouthHall/HallCluster4" unique_id=732282916 instance=ExtResource("3_skfmx")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1, 0, -1)
 
-[node name="wall_0043" parent="Bathroom2" unique_id=243327675 instance=ExtResource("5_ef0av")]
-transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 4, 1, 5)
+[node name="HallFill" parent="SouthHall/HallCluster4" unique_id=1723999909 instance=ExtResource("4_j7mgj")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1, 0, -1)
 
+<<<<<<< Updated upstream
 [node name="basictoilet" parent="Bathroom2" unique_id=1482945397 instance=ExtResource("6_57iky")]
 transform = Transform3D(0.7, 0, 0, 0, 0.7, 0, 0, 0, 0.7, -0.16, 0.426, 0.52)
 
@@ -484,3 +519,7 @@ transform = Transform3D(1, 0, 0, 0, -4.371139e-08, 1, 0, -1, -4.371139e-08, -5, 
 light_energy = 10.0
 spot_range = 6.0
 spot_angle = 50.0
+=======
+[node name="HallFill2" parent="SouthHall/HallCluster4" unique_id=1110280670 instance=ExtResource("4_j7mgj")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1, 0, 1)
+>>>>>>> Stashed changes

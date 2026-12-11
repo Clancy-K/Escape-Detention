@@ -1,0 +1,89 @@
+[gd_scene format=3 uid="uid://b2t7qmor0uql6"]
+
+[ext_resource type="Script" uid="uid://ducper66fgcr" path="res://Scripts/UI/credits.gd" id="1_h87vg"]
+[ext_resource type="PackedScene" uid="uid://did5bw88jrnlc" path="res://Scenes/UI/main_menu.tscn" id="2_q4iv0"]
+
+[sub_resource type="LabelSettings" id="LabelSettings_h80wt"]
+font_size = 64
+outline_color = Color(0.3854925, 0.38549247, 0.38549247, 1)
+
+[sub_resource type="LabelSettings" id="LabelSettings_h87vg"]
+font_size = 50
+outline_color = Color(0.3854925, 0.38549247, 0.38549247, 1)
+
+[node name="Credits" type="Control" unique_id=1362839889]
+propagate_maximum_size = true
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_h87vg")
+end_scene = ExtResource("2_q4iv0")
+
+[node name="ColorRect" type="ColorRect" parent="." unique_id=637985059]
+custom_minimum_size = Vector2(1600, 900)
+layout_mode = 0
+offset_right = 1600.0
+offset_bottom = 900.0
+color = Color(0, 0, 0, 1)
+
+[node name="Clip" type="Control" parent="." unique_id=432198650]
+clip_contents = true
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 40.0
+offset_top = 40.0
+offset_right = -40.0
+offset_bottom = -40.0
+
+[node name="Content" type="VBoxContainer" parent="Clip" unique_id=395792693]
+layout_mode = 1
+anchors_preset = -1
+anchor_right = 1.0
+
+[node name="Title" type="Label" parent="Clip/Content" unique_id=1287582153]
+layout_mode = 2
+text = "Escape Detention
+"
+label_settings = SubResource("LabelSettings_h80wt")
+horizontal_alignment = 1
+
+[node name="Programing" type="Label" parent="Clip/Content" unique_id=811491346]
+layout_mode = 2
+text = "Programming
+Noah Roberts
+"
+label_settings = SubResource("LabelSettings_h87vg")
+horizontal_alignment = 1
+
+[node name="Design" type="Label" parent="Clip/Content" unique_id=1481553341]
+layout_mode = 2
+text = "Design
+Clancy Kingsley
+"
+label_settings = SubResource("LabelSettings_h87vg")
+horizontal_alignment = 1
+
+[node name="Assets" type="Label" parent="Clip/Content" unique_id=1564940731]
+layout_mode = 2
+text = "Assets
+
+Character Models
+ThreeDee
+
+Level
+Styloo
+
+Textures
+Styloo
+Clancy Kingsley
+
+Sound FXs
+pixabay.com
+myinstants.com"
+label_settings = SubResource("LabelSettings_h87vg")
+horizontal_alignment = 1

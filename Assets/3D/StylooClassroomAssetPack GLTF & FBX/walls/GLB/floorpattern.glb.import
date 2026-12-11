@@ -43,7 +43,13 @@ _subresources={
 "nodes": {
 "PATH:floorpattern": {
 "generate/physics": true,
+<<<<<<< Updated upstream
 "physics/shape_type": 1
+=======
+"physics/physics_material_override": null,
+"physics/shape_type": 3,
+"primitive/size": Vector3(2, 0.01, 2)
+>>>>>>> Stashed changes
 }
 }
 }

@@ -2,190 +2,392 @@
 
 [ext_resource type="PackedScene" uid="uid://c5mi1gb0pr3e4" path="res://Scenes/Props/walldoor.tscn" id="1_my58o"]
 [ext_resource type="PackedScene" uid="uid://ci43trdkhteoq" path="res://Assets/3D/StylooClassroomAssetPack GLTF & FBX/walls/GLB/wall_003.glb" id="2_uxmgv"]
-[ext_resource type="PackedScene" uid="uid://nosdcrnjcw34" path="res://Assets/3D/StylooClassroomAssetPack GLTF & FBX/toilet/GLTF/toiletbasictoilet.glb" id="3_c028b"]
-[ext_resource type="PackedScene" uid="uid://bklfhfv6k42vd" path="res://Assets/3D/StylooClassroomAssetPack GLTF & FBX/toilet/GLTF/toiletpaperhandler.glb" id="4_2cbq2"]
-[ext_resource type="PackedScene" uid="uid://i32p4iolc3q0" path="res://Assets/3D/StylooClassroomAssetPack GLTF & FBX/toilet/GLTF/toiletpaper.glb" id="5_dbbms"]
-[ext_resource type="PackedScene" uid="uid://b1uxppimotw0i" path="res://Assets/3D/StylooClassroomAssetPack GLTF & FBX/toilet/GLTF/toiletdoor.glb" id="6_tqfuc"]
-[ext_resource type="Script" uid="uid://yoe2kv5jtfbg" path="res://Scripts/Door2.gd" id="7_usgql"]
-[ext_resource type="PackedScene" uid="uid://dkr28klntogw6" path="res://Assets/3D/StylooClassroomAssetPack GLTF & FBX/toilet/GLTF/toiletpartition.glb" id="8_xb5vl"]
-[ext_resource type="PackedScene" uid="uid://drlll46x7eypt" path="res://Assets/3D/StylooClassroomAssetPack GLTF & FBX/toilet/GLTF/toiletpartition_001.glb" id="9_pfmh0"]
-[ext_resource type="PackedScene" uid="uid://b60btxgi1un1k" path="res://Assets/3D/StylooClassroomAssetPack GLTF & FBX/toilet/GLTF/toiletsink.glb" id="10_pvc64"]
-[ext_resource type="PackedScene" uid="uid://n2dp47utsfqr" path="res://Assets/3D/StylooClassroomAssetPack GLTF & FBX/toilet/GLTF/toiletpipeforsink.glb" id="11_xnvco"]
+[ext_resource type="PackedScene" uid="uid://nosdcrnjcw34" path="res://Assets/3D/StylooClassroomAssetPack GLTF & FBX/principal office/GLTF/GLTF/toiletbasictoilet.glb" id="3_c028b"]
+[ext_resource type="PackedScene" uid="uid://bklfhfv6k42vd" path="res://Assets/3D/StylooClassroomAssetPack GLTF & FBX/principal office/GLTF/GLTF/toiletpaperhandler.glb" id="4_2cbq2"]
+[ext_resource type="PackedScene" uid="uid://i32p4iolc3q0" path="res://Assets/3D/StylooClassroomAssetPack GLTF & FBX/principal office/GLTF/GLTF/toiletpaper.glb" id="5_dbbms"]
+[ext_resource type="PackedScene" uid="uid://b1uxppimotw0i" path="res://Assets/3D/StylooClassroomAssetPack GLTF & FBX/principal office/GLTF/GLTF/toiletdoor.glb" id="6_tqfuc"]
+[ext_resource type="Script" uid="uid://yoe2kv5jtfbg" path="res://Scripts/Props/Door2.gd" id="7_usgql"]
+[ext_resource type="PackedScene" uid="uid://dkr28klntogw6" path="res://Assets/3D/StylooClassroomAssetPack GLTF & FBX/principal office/GLTF/GLTF/toiletpartition.glb" id="8_xb5vl"]
+[ext_resource type="PackedScene" uid="uid://drlll46x7eypt" path="res://Assets/3D/StylooClassroomAssetPack GLTF & FBX/principal office/GLTF/GLTF/toiletpartition_001.glb" id="9_pfmh0"]
+[ext_resource type="PackedScene" uid="uid://b60btxgi1un1k" path="res://Assets/3D/StylooClassroomAssetPack GLTF & FBX/principal office/GLTF/GLTF/toiletsink.glb" id="10_pvc64"]
+[ext_resource type="PackedScene" uid="uid://n2dp47utsfqr" path="res://Assets/3D/StylooClassroomAssetPack GLTF & FBX/principal office/GLTF/GLTF/toiletpipeforsink.glb" id="11_xnvco"]
+[ext_resource type="PackedScene" uid="uid://bca81d5p7itdx" path="res://Assets/3D/StylooClassroomAssetPack GLTF & FBX/walls/GLB/floorpattern.glb" id="12_c028b"]
+[ext_resource type="Material" uid="uid://k6ipt4fi3w4h" path="res://Shaders/tiled_floor.tres" id="13_2cbq2"]
+
+[sub_resource type="Shader" id="Shader_c028b"]
+code = "shader_type spatial;
+render_mode cull_back, diffuse_burley, specular_schlick_ggx;
+
+group_uniforms Ceiling_Grid;
+/** Primary acoustic ceiling tile color. */
+uniform vec4 tile_color_a : source_color = vec4(0.87, 0.86, 0.83, 1.0);
+/** Secondary acoustic tile color for subtle per-tile variation. */
+uniform vec4 tile_color_b : source_color = vec4(0.81, 0.80, 0.77, 1.0);
+/** Color of the suspended T-bar metal grid. */
+uniform vec4 tbar_color : source_color = vec4(0.76, 0.76, 0.74, 1.0);
+/** Use [b]World[/b] for seamless across rooms/halls, or [b]Local[/b] to anchor grid per room mesh. */
+uniform int grid_space : hint_enum(\"World\", \"Local\") = 0;
+/** Shift the entire tile grid in meters ([code]X[/code] = X axis, [code]Y[/code] = Z axis). */
+uniform vec2 tile_offset_m = vec2(0.0, 0.0);
+/**
+ * Ceiling tile size in world units (meters).
+ * [code]X[/code] = world X axis, [code]Y[/code] = world Z axis.
+ */
+uniform vec2 tile_size = vec2(1.0, 1.0);
+/** Width of the T-bar grid runner in meters. */
+uniform float tbar_width_m = 0.025;
+/** Base roughness of acoustic tiles (0 = glossy, 1 = matte). */
+uniform float tile_roughness : hint_range(0.0, 1.0) = 0.92;
+/** Roughness of the metal T-bar grid. */
+uniform float tbar_roughness : hint_range(0.0, 1.0) = 0.42;
+/** Metallic factor of the T-bar grid. */
+uniform float tbar_metallic : hint_range(0.0, 1.0) = 0.65;
+
+group_uniforms Acoustic_Texture;
+/** Choose [b]Smooth[/b] for natural acoustic mottling or [b]Blocky[/b] for grid grain. */
+uniform int grain_mode : hint_enum(\"Smooth\", \"Blocky\") = 0;
+/** Strength of the acoustic surface grain. */
+uniform float noise_strength : hint_range(0.0, 0.2) = 0.035;
+/** Scale of the acoustic grain. Higher values make finer texture. */
+uniform float noise_frequency = 75.0;
+
+group_uniforms Light_Fixtures;
+/** Enable or disable emissive ceiling light panels. */
+uniform bool lights_enabled = true;
+/** Fixture repeat spacing measured in [b]tiles[/b]. */
+uniform vec2 light_spacing_tiles = vec2(4.0, 4.0);
+/** Fixture starting offset measured in [b]tiles[/b]. */
+uniform vec2 light_offset_tiles = vec2(1.0, 1.0);
+/** Number of tiles each fixture spans ([code]X[/code] = X tiles, [code]Y[/code] = Z tiles). */
+uniform ivec2 light_span_tiles = ivec2(2, 2);
+/** Fraction of each fixture tile filled by the glowing diffuser (0.1 to 0.96). */
+uniform vec2 light_lens_fill = vec2(0.88, 0.88);
+/** Color of the ceiling light diffuser. */
+uniform vec4 light_color : source_color = vec4(1.0, 0.97, 0.89, 1.0);
+/** Emissive brightness of the light panels. */
+uniform float light_energy : hint_range(0.0, 16.0) = 3.2;
+group_uniforms;
+
+varying vec3 world_pos;
+varying vec3 local_pos;
+
+float hash21(vec2 p) {
+	p = fract(p * vec2(123.34, 456.21));
+	p += dot(p, p + 45.32);
+	return fract(p.x * p.y);
+}
+
+float value_noise(vec2 p) {
+	vec2 i = floor(p);
+	vec2 f = fract(p);
+	vec2 u = f * f * (3.0 - 2.0 * f);
+	float a = hash21(i);
+	float b = hash21(i + vec2(1.0, 0.0));
+	float c = hash21(i + vec2(0.0, 1.0));
+	float d = hash21(i + vec2(1.0, 1.0));
+	return mix(mix(a, b, u.x), mix(c, d, u.x), u.y);
+}
+
+void vertex() {
+	local_pos = VERTEX;
+	world_pos = (MODEL_MATRIX * vec4(VERTEX, 1.0)).xyz;
+}
+
+void fragment() {
+	vec2 coord_xz = (grid_space == 0) ? world_pos.xz : local_pos.xz;
+	vec2 shifted_xz = coord_xz - tile_offset_m;
+
+	vec2 uv = shifted_xz / tile_size;
+	vec2 cell = floor(uv);
+	vec2 f = fract(uv);
+
+	// Distance to nearest tile edge in normalized tile fraction
+	vec2 half_bar = (vec2(tbar_width_m) * 0.5) / tile_size;
+	vec2 edge_dist = min(f, 1.0 - f);
+	vec2 aa = max(fwidth(edge_dist), vec2(0.005));
+
+	// T-bar mask (1.0 on the T-bar runner, 0.0 on recessed tiles)
+	vec2 bar_axis = 1.0 - smoothstep(half_bar - aa * 0.5, half_bar + aa * 0.5, edge_dist);
+	float tbar = max(bar_axis.x, bar_axis.y);
+
+	// Subtle lip shadow right next to the T-bar so tiles look recessed
+	vec2 lip_axis = (1.0 - smoothstep(half_bar * 2.2, half_bar * 2.2 + aa * 2.0, edge_dist)) * (1.0 - bar_axis);
+	float recess_shade = max(lip_axis.x, lip_axis.y) * 0.14;
+
+	// Per-tile subtle variation
+	float tile_rnd = hash21(cell);
+	vec3 tile_col = mix(tile_color_a.rgb, tile_color_b.rgb, step(0.5, tile_rnd));
+	tile_col *= 1.0 - recess_shade;
+
+	// Acoustic grain (slight stretch on one axis mimics mineral fiber mottling)
+	vec2 grain_coord = shifted_xz * vec2(noise_frequency, noise_frequency * 1.25);
+	float n = (grain_mode == 0)
+		? value_noise(grain_coord)
+		: hash21(floor(grain_coord));
+	tile_col += (n - 0.5) * noise_strength;
+
+	// Light fixture diffuser mask aligned to tile grid
+	float light_mask = 0.0;
+	if (lights_enabled) {
+		vec2 span = max(vec2(light_span_tiles), vec2(1.0));
+		vec2 local_cell = mod(cell - light_offset_tiles, light_spacing_tiles);
+		float in_fixture = step(0.0, local_cell.x) * step(local_cell.x, span.x - 0.001)
+		                 * step(0.0, local_cell.y) * step(local_cell.y, span.y - 0.001);
+
+		vec2 half_lens = clamp(light_lens_fill * 0.5, vec2(0.05), vec2(0.48));
+		vec2 d = abs(f - 0.5);
+		float lx = 1.0 - smoothstep(half_lens.x - 0.02, half_lens.x, d.x);
+		float ly = 1.0 - smoothstep(half_lens.y - 0.02, half_lens.y, d.y);
+
+		light_mask = in_fixture * lx * ly * (1.0 - tbar);
+	}
+
+	vec3 col = mix(tile_col, tbar_color.rgb, tbar);
+	col = mix(col, light_color.rgb, light_mask);
+
+	ALBEDO = col;
+	ROUGHNESS = mix(mix(tile_roughness, tbar_roughness, tbar), 0.25, light_mask);
+	METALLIC = mix(tbar_metallic * tbar, 0.0, light_mask);
+	EMISSION = light_color.rgb * light_mask * light_energy;
+}"
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_2cbq2"]
+render_priority = 0
+shader = SubResource("Shader_c028b")
+shader_parameter/tile_color_a = Color(0.87, 0.86, 0.83, 1)
+shader_parameter/tile_color_b = Color(0.81, 0.8, 0.77, 1)
+shader_parameter/tbar_color = Color(0.76, 0.76, 0.74, 1)
+shader_parameter/grid_space = 1
+shader_parameter/tile_offset_m = Vector2(0, 0)
+shader_parameter/tile_size = Vector2(1, 1)
+shader_parameter/tbar_width_m = 0.025
+shader_parameter/tile_roughness = 0.92
+shader_parameter/tbar_roughness = 0.42
+shader_parameter/tbar_metallic = 0.65
+shader_parameter/grain_mode = 0
+shader_parameter/noise_strength = 0.035
+shader_parameter/noise_frequency = 75.0
+shader_parameter/lights_enabled = true
+shader_parameter/light_spacing_tiles = Vector2(3, 3)
+shader_parameter/light_offset_tiles = Vector2(1, 1)
+shader_parameter/light_span_tiles = Vector2i(1, 1)
+shader_parameter/light_lens_fill = Vector2(0.96, 0.96)
+shader_parameter/light_color = Color(1, 0.97, 0.88, 1)
+shader_parameter/light_energy = 3.0
+
+[sub_resource type="PlaneMesh" id="PlaneMesh_dbbms"]
+material = SubResource("ShaderMaterial_2cbq2")
+flip_faces = true
+size = Vector2(8, 6)
 
 [node name="Womens_Bathroom" type="Node3D" unique_id=442828391]
 
-[node name="walldoor_0032" parent="." unique_id=708141120 instance=ExtResource("1_my58o")]
-transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, 4, 1, 3)
+[node name="Walls" type="Node3D" parent="." unique_id=1506523138]
 
-[node name="wall_0034" parent="." unique_id=2122173673 instance=ExtResource("2_uxmgv")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3, 1, 6)
+[node name="wall_0044" parent="Walls" unique_id=1970651398 instance=ExtResource("2_uxmgv")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 4, 1, -2)
 
-[node name="wall_0035" parent="." unique_id=1726383368 instance=ExtResource("2_uxmgv")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1, 1, 6)
+[node name="walldoor_0032" parent="Walls" unique_id=708141120 instance=ExtResource("1_my58o")]
+transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, 4, 1, 0)
 
-[node name="wall_0036" parent="." unique_id=42430131 instance=ExtResource("2_uxmgv")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1, 1, 6)
+[node name="wall_0043" parent="Walls" unique_id=190916434 instance=ExtResource("2_uxmgv")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 4, 1, 2)
 
-[node name="wall_0037" parent="." unique_id=237204169 instance=ExtResource("2_uxmgv")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3, 1, 6)
+[node name="wall_0034" parent="Walls" unique_id=2122173673 instance=ExtResource("2_uxmgv")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3, 1, 3)
 
-[node name="wall_0038" parent="." unique_id=1610382979 instance=ExtResource("2_uxmgv")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3, 1, 0)
+[node name="wall_0035" parent="Walls" unique_id=1726383368 instance=ExtResource("2_uxmgv")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1, 1, 3)
 
-[node name="wall_0039" parent="." unique_id=1410266635 instance=ExtResource("2_uxmgv")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1, 1, 0)
+[node name="wall_0036" parent="Walls" unique_id=42430131 instance=ExtResource("2_uxmgv")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1, 1, 3)
 
-[node name="wall_0040" parent="." unique_id=1660596412 instance=ExtResource("2_uxmgv")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1, 1, 0)
+[node name="wall_0037" parent="Walls" unique_id=237204169 instance=ExtResource("2_uxmgv")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3, 1, 3)
 
-[node name="wall_0041" parent="." unique_id=679984461 instance=ExtResource("2_uxmgv")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3, 1, 0)
+[node name="wall_0038" parent="Walls" unique_id=1610382979 instance=ExtResource("2_uxmgv")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3, 1, -3)
 
-[node name="wall_0032" parent="." unique_id=92332844 instance=ExtResource("2_uxmgv")]
-transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, -4, 1, 1)
+[node name="wall_0039" parent="Walls" unique_id=1410266635 instance=ExtResource("2_uxmgv")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1, 1, -3)
 
-[node name="wall_0044" parent="." unique_id=1970651398 instance=ExtResource("2_uxmgv")]
-transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 4, 1, 1)
+[node name="wall_0040" parent="Walls" unique_id=1660596412 instance=ExtResource("2_uxmgv")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1, 1, -3)
 
-[node name="wall_0033" parent="." unique_id=232521235 instance=ExtResource("2_uxmgv")]
-transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, -4, 1, 3)
+[node name="wall_0041" parent="Walls" unique_id=679984461 instance=ExtResource("2_uxmgv")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3, 1, -3)
 
-[node name="wall_0042" parent="." unique_id=272662309 instance=ExtResource("2_uxmgv")]
-transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, -4, 1, 5)
+[node name="wall_0032" parent="Walls" unique_id=92332844 instance=ExtResource("2_uxmgv")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, -4, 1, -2)
 
-[node name="wall_0043" parent="." unique_id=190916434 instance=ExtResource("2_uxmgv")]
-transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 4, 1, 5)
+[node name="wall_0033" parent="Walls" unique_id=232521235 instance=ExtResource("2_uxmgv")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, -4, 1, 0)
 
-[node name="basictoilet" parent="." unique_id=1557134340 instance=ExtResource("3_c028b")]
-transform = Transform3D(0.7, 0, 0, 0, 0.7, 0, 0, 0, 0.7, -0.16, 0.426, 0.52)
+[node name="wall_0042" parent="Walls" unique_id=272662309 instance=ExtResource("2_uxmgv")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, -4, 1, 2)
 
-[node name="toiletpaperhandler2" parent="basictoilet" unique_id=508484890 instance=ExtResource("4_2cbq2")]
+[node name="Props" type="Node3D" parent="." unique_id=1287163954]
+
+[node name="basictoilet1" parent="Props" unique_id=1906328957 instance=ExtResource("3_c028b")]
+transform = Transform3D(0.7, 0, 0, 0, 0.7, 0, 0, 0, 0.7, -3.24, 0.426, -2.48)
+
+[node name="toiletpaperhandler2" parent="Props/basictoilet1" unique_id=1212497394 instance=ExtResource("4_2cbq2")]
 transform = Transform3D(-6.244484e-08, 0, 1.4285715, 0, 1.4285715, 0, -1.4285715, 0, -6.244484e-08, 1.078844, 0.22458386, 0.42028105)
 
-[node name="toiletpaper2" parent="basictoilet/toiletpaperhandler2" unique_id=1114327742 instance=ExtResource("5_dbbms")]
+[node name="toiletpaper2" parent="Props/basictoilet1/toiletpaperhandler2" unique_id=463304275 instance=ExtResource("5_dbbms")]
 transform = Transform3D(-4.371139e-08, 1, 0, -1, -4.371139e-08, 0, 0, 0, 0.99999994, -0.13596821, 0.0015466213, -0.08146864)
 
-[node name="toiletdoor2" parent="basictoilet" unique_id=178317508 instance=ExtResource("6_tqfuc")]
+[node name="toiletpartition2" parent="Props/basictoilet1" unique_id=1966202361 instance=ExtResource("8_xb5vl")]
+transform = Transform3D(0.71428573, 0, 0, 0, 0.71428573, 0, 0, 0, 0.71428573, -0.8000001, 0.7345975, 2.7014287)
+
+[node name="toiletpartition3" parent="Props/basictoilet1" unique_id=427140259 instance=ExtResource("8_xb5vl")]
+transform = Transform3D(0.71428573, 0, 0, 0, 0.71428573, 0, 0, 0, 0.71428573, 0.87142855, 0.7345975, 2.7014287)
+
+[node name="toiletpartition_0012" parent="Props/basictoilet1" unique_id=559979007 instance=ExtResource("9_pfmh0")]
+transform = Transform3D(0.71428573, 0, 0, 0, 0.71428573, 0, 0, 0, 1.4285715, 1.1285715, 0.7345975, 1.0941019)
+
+[node name="toiletdoor2" parent="Props/basictoilet1" unique_id=2092209631 instance=ExtResource("6_tqfuc")]
 transform = Transform3D(-0.71428573, 0, 1.0785415e-07, 0, 0.71428573, 0, -1.0785415e-07, 0, -0.71428573, -0.5714286, 0.7345975, 2.7014287)
 script = ExtResource("7_usgql")
 
-[node name="toiletpartition2" parent="basictoilet" unique_id=1315227722 instance=ExtResource("8_xb5vl")]
-transform = Transform3D(0.71428573, 0, 0, 0, 0.71428573, 0, 0, 0, 0.71428573, -0.8000001, 0.7345975, 2.7014287)
+[node name="basictoilet2" parent="Props" unique_id=615736916 instance=ExtResource("3_c028b")]
+transform = Transform3D(0.7, 0, 0, 0, 0.7, 0, 0, 0, 0.7, -1.7, 0.426, -2.48)
 
-[node name="toiletpartition3" parent="basictoilet" unique_id=291625982 instance=ExtResource("8_xb5vl")]
-transform = Transform3D(0.71428573, 0, 0, 0, 0.71428573, 0, 0, 0, 0.71428573, 0.87142855, 0.7345975, 2.7014287)
-
-[node name="toiletpartition_0012" parent="basictoilet" unique_id=507039406 instance=ExtResource("9_pfmh0")]
-transform = Transform3D(0.71428573, 0, 0, 0, 0.71428573, 0, 0, 0, 1.4285715, 1.1285715, 0.7345975, 1.0941019)
-
-[node name="basictoilet4" parent="." unique_id=347986088 instance=ExtResource("3_c028b")]
-transform = Transform3D(0.7, 0, 0, 0, 0.7, 0, 0, 0, 0.7, 1.3842177, 0.426, 0.52)
-
-[node name="toiletpaperhandler2" parent="basictoilet4" unique_id=60949887 instance=ExtResource("4_2cbq2")]
+[node name="toiletpaperhandler2" parent="Props/basictoilet2" unique_id=278566686 instance=ExtResource("4_2cbq2")]
 transform = Transform3D(-6.244484e-08, 0, 1.4285715, 0, 1.4285715, 0, -1.4285715, 0, -6.244484e-08, 1.078844, 0.22458386, 0.42028105)
 
-[node name="toiletpaper2" parent="basictoilet4/toiletpaperhandler2" unique_id=146085834 instance=ExtResource("5_dbbms")]
+[node name="toiletpaper2" parent="Props/basictoilet2/toiletpaperhandler2" unique_id=40879801 instance=ExtResource("5_dbbms")]
 transform = Transform3D(-4.371139e-08, 1, 0, -1, -4.371139e-08, 0, 0, 0, 0.99999994, -0.13596821, 0.0015466213, -0.08146864)
 
-[node name="toiletpartition2" parent="basictoilet4" unique_id=952423098 instance=ExtResource("8_xb5vl")]
+[node name="toiletpartition2" parent="Props/basictoilet2" unique_id=950794456 instance=ExtResource("8_xb5vl")]
 transform = Transform3D(0.71428573, 0, 0, 0, 0.71428573, 0, 0, 0, 0.71428573, -0.8000001, 0.7345975, 2.7014287)
 
-[node name="toiletpartition3" parent="basictoilet4" unique_id=287101903 instance=ExtResource("8_xb5vl")]
+[node name="toiletpartition3" parent="Props/basictoilet2" unique_id=1271390602 instance=ExtResource("8_xb5vl")]
 transform = Transform3D(0.71428573, 0, 0, 0, 0.71428573, 0, 0, 0, 0.71428573, 0.87142855, 0.7345975, 2.7014287)
 
-[node name="toiletpartition_0012" parent="basictoilet4" unique_id=708935792 instance=ExtResource("9_pfmh0")]
+[node name="toiletpartition_0012" parent="Props/basictoilet2" unique_id=930846917 instance=ExtResource("9_pfmh0")]
 transform = Transform3D(0.71428573, 0, 0, 0, 0.71428573, 0, 0, 0, 1.4285715, 1.1285715, 0.7345975, 1.0941019)
 
-[node name="toiletdoor2" parent="basictoilet4" unique_id=1731349335 instance=ExtResource("6_tqfuc")]
+[node name="toiletdoor2" parent="Props/basictoilet2" unique_id=483109549 instance=ExtResource("6_tqfuc")]
 transform = Transform3D(-0.71428573, 0, 1.0785415e-07, 0, 0.71428573, 0, -1.0785415e-07, 0, -0.71428573, -0.5714286, 0.7345975, 2.7014287)
 script = ExtResource("7_usgql")
 
-[node name="basictoilet5" parent="." unique_id=2014833884 instance=ExtResource("3_c028b")]
-transform = Transform3D(0.7, 0, 0, 0, 0.7, 0, 0, 0, 0.7, 2.9535303, 0.426, 0.52)
+[node name="basictoilet3" parent="Props" unique_id=1557134340 instance=ExtResource("3_c028b")]
+transform = Transform3D(0.7, 0, 0, 0, 0.7, 0, 0, 0, 0.7, -0.16, 0.426, -2.48)
 
-[node name="toiletpaperhandler2" parent="basictoilet5" unique_id=1036819048 instance=ExtResource("4_2cbq2")]
+[node name="toiletpaperhandler2" parent="Props/basictoilet3" unique_id=508484890 instance=ExtResource("4_2cbq2")]
 transform = Transform3D(-6.244484e-08, 0, 1.4285715, 0, 1.4285715, 0, -1.4285715, 0, -6.244484e-08, 1.078844, 0.22458386, 0.42028105)
 
-[node name="toiletpaper2" parent="basictoilet5/toiletpaperhandler2" unique_id=1693145461 instance=ExtResource("5_dbbms")]
+[node name="toiletpaper2" parent="Props/basictoilet3/toiletpaperhandler2" unique_id=1114327742 instance=ExtResource("5_dbbms")]
 transform = Transform3D(-4.371139e-08, 1, 0, -1, -4.371139e-08, 0, 0, 0, 0.99999994, -0.13596821, 0.0015466213, -0.08146864)
 
-[node name="toiletpartition2" parent="basictoilet5" unique_id=2102722745 instance=ExtResource("8_xb5vl")]
-transform = Transform3D(0.71428573, 0, 0, 0, 0.71428573, 0, 0, 0, 0.71428573, -0.8000001, 0.7345975, 2.7014287)
-
-[node name="toiletpartition3" parent="basictoilet5" unique_id=1612126362 instance=ExtResource("8_xb5vl")]
-transform = Transform3D(0.71428573, 0, 0, 0, 0.71428573, 0, 0, 0, 0.71428573, 0.87142855, 0.7345975, 2.7014287)
-
-[node name="toiletpartition_0012" parent="basictoilet5" unique_id=186046796 instance=ExtResource("9_pfmh0")]
-transform = Transform3D(0.71428573, 0, 0, 0, 0.71428573, 0, 0, 0, 1.4285715, 1.1285715, 0.7345975, 1.0941019)
-
-[node name="toiletdoor2" parent="basictoilet5" unique_id=2058536619 instance=ExtResource("6_tqfuc")]
+[node name="toiletdoor2" parent="Props/basictoilet3" unique_id=178317508 instance=ExtResource("6_tqfuc")]
 transform = Transform3D(-0.71428573, 0, 1.0785415e-07, 0, 0.71428573, 0, -1.0785415e-07, 0, -0.71428573, -0.5714286, 0.7345975, 2.7014287)
 script = ExtResource("7_usgql")
 
-[node name="basictoilet2" parent="." unique_id=615736916 instance=ExtResource("3_c028b")]
-transform = Transform3D(0.7, 0, 0, 0, 0.7, 0, 0, 0, 0.7, -1.7, 0.426, 0.52)
-
-[node name="toiletpaperhandler2" parent="basictoilet2" unique_id=278566686 instance=ExtResource("4_2cbq2")]
-transform = Transform3D(-6.244484e-08, 0, 1.4285715, 0, 1.4285715, 0, -1.4285715, 0, -6.244484e-08, 1.078844, 0.22458386, 0.42028105)
-
-[node name="toiletpaper2" parent="basictoilet2/toiletpaperhandler2" unique_id=40879801 instance=ExtResource("5_dbbms")]
-transform = Transform3D(-4.371139e-08, 1, 0, -1, -4.371139e-08, 0, 0, 0, 0.99999994, -0.13596821, 0.0015466213, -0.08146864)
-
-[node name="toiletpartition2" parent="basictoilet2" unique_id=950794456 instance=ExtResource("8_xb5vl")]
+[node name="toiletpartition2" parent="Props/basictoilet3" unique_id=1315227722 instance=ExtResource("8_xb5vl")]
 transform = Transform3D(0.71428573, 0, 0, 0, 0.71428573, 0, 0, 0, 0.71428573, -0.8000001, 0.7345975, 2.7014287)
 
-[node name="toiletpartition3" parent="basictoilet2" unique_id=1271390602 instance=ExtResource("8_xb5vl")]
+[node name="toiletpartition3" parent="Props/basictoilet3" unique_id=291625982 instance=ExtResource("8_xb5vl")]
 transform = Transform3D(0.71428573, 0, 0, 0, 0.71428573, 0, 0, 0, 0.71428573, 0.87142855, 0.7345975, 2.7014287)
 
-[node name="toiletpartition_0012" parent="basictoilet2" unique_id=930846917 instance=ExtResource("9_pfmh0")]
+[node name="toiletpartition_0012" parent="Props/basictoilet3" unique_id=507039406 instance=ExtResource("9_pfmh0")]
 transform = Transform3D(0.71428573, 0, 0, 0, 0.71428573, 0, 0, 0, 1.4285715, 1.1285715, 0.7345975, 1.0941019)
 
-[node name="toiletdoor2" parent="basictoilet2" unique_id=483109549 instance=ExtResource("6_tqfuc")]
+[node name="basictoilet4" parent="Props" unique_id=347986088 instance=ExtResource("3_c028b")]
+transform = Transform3D(0.7, 0, 0, 0, 0.7, 0, 0, 0, 0.7, 1.3842177, 0.426, -2.48)
+
+[node name="toiletpaperhandler2" parent="Props/basictoilet4" unique_id=60949887 instance=ExtResource("4_2cbq2")]
+transform = Transform3D(-6.244484e-08, 0, 1.4285715, 0, 1.4285715, 0, -1.4285715, 0, -6.244484e-08, 1.078844, 0.22458386, 0.42028105)
+
+[node name="toiletpaper2" parent="Props/basictoilet4/toiletpaperhandler2" unique_id=146085834 instance=ExtResource("5_dbbms")]
+transform = Transform3D(-4.371139e-08, 1, 0, -1, -4.371139e-08, 0, 0, 0, 0.99999994, -0.13596821, 0.0015466213, -0.08146864)
+
+[node name="toiletpartition2" parent="Props/basictoilet4" unique_id=952423098 instance=ExtResource("8_xb5vl")]
+transform = Transform3D(0.71428573, 0, 0, 0, 0.71428573, 0, 0, 0, 0.71428573, -0.8000001, 0.7345975, 2.7014287)
+
+[node name="toiletpartition3" parent="Props/basictoilet4" unique_id=287101903 instance=ExtResource("8_xb5vl")]
+transform = Transform3D(0.71428573, 0, 0, 0, 0.71428573, 0, 0, 0, 0.71428573, 0.87142855, 0.7345975, 2.7014287)
+
+[node name="toiletpartition_0012" parent="Props/basictoilet4" unique_id=708935792 instance=ExtResource("9_pfmh0")]
+transform = Transform3D(0.71428573, 0, 0, 0, 0.71428573, 0, 0, 0, 1.4285715, 1.1285715, 0.7345975, 1.0941019)
+
+[node name="toiletdoor2" parent="Props/basictoilet4" unique_id=1731349335 instance=ExtResource("6_tqfuc")]
 transform = Transform3D(-0.71428573, 0, 1.0785415e-07, 0, 0.71428573, 0, -1.0785415e-07, 0, -0.71428573, -0.5714286, 0.7345975, 2.7014287)
 script = ExtResource("7_usgql")
 
-[node name="basictoilet3" parent="." unique_id=1906328957 instance=ExtResource("3_c028b")]
-transform = Transform3D(0.7, 0, 0, 0, 0.7, 0, 0, 0, 0.7, -3.24, 0.426, 0.52)
+[node name="basictoilet5" parent="Props" unique_id=2014833884 instance=ExtResource("3_c028b")]
+transform = Transform3D(0.7, 0, 0, 0, 0.7, 0, 0, 0, 0.7, 2.9535303, 0.426, -2.48)
 
-[node name="toiletpaperhandler2" parent="basictoilet3" unique_id=1212497394 instance=ExtResource("4_2cbq2")]
+[node name="toiletpaperhandler2" parent="Props/basictoilet5" unique_id=1036819048 instance=ExtResource("4_2cbq2")]
 transform = Transform3D(-6.244484e-08, 0, 1.4285715, 0, 1.4285715, 0, -1.4285715, 0, -6.244484e-08, 1.078844, 0.22458386, 0.42028105)
 
-[node name="toiletpaper2" parent="basictoilet3/toiletpaperhandler2" unique_id=463304275 instance=ExtResource("5_dbbms")]
+[node name="toiletpaper2" parent="Props/basictoilet5/toiletpaperhandler2" unique_id=1693145461 instance=ExtResource("5_dbbms")]
 transform = Transform3D(-4.371139e-08, 1, 0, -1, -4.371139e-08, 0, 0, 0, 0.99999994, -0.13596821, 0.0015466213, -0.08146864)
 
-[node name="toiletpartition2" parent="basictoilet3" unique_id=1966202361 instance=ExtResource("8_xb5vl")]
+[node name="toiletpartition2" parent="Props/basictoilet5" unique_id=2102722745 instance=ExtResource("8_xb5vl")]
 transform = Transform3D(0.71428573, 0, 0, 0, 0.71428573, 0, 0, 0, 0.71428573, -0.8000001, 0.7345975, 2.7014287)
 
-[node name="toiletpartition3" parent="basictoilet3" unique_id=427140259 instance=ExtResource("8_xb5vl")]
+[node name="toiletpartition3" parent="Props/basictoilet5" unique_id=1612126362 instance=ExtResource("8_xb5vl")]
 transform = Transform3D(0.71428573, 0, 0, 0, 0.71428573, 0, 0, 0, 0.71428573, 0.87142855, 0.7345975, 2.7014287)
 
-[node name="toiletpartition_0012" parent="basictoilet3" unique_id=559979007 instance=ExtResource("9_pfmh0")]
+[node name="toiletpartition_0012" parent="Props/basictoilet5" unique_id=186046796 instance=ExtResource("9_pfmh0")]
 transform = Transform3D(0.71428573, 0, 0, 0, 0.71428573, 0, 0, 0, 1.4285715, 1.1285715, 0.7345975, 1.0941019)
 
-[node name="toiletdoor2" parent="basictoilet3" unique_id=2092209631 instance=ExtResource("6_tqfuc")]
+[node name="toiletdoor2" parent="Props/basictoilet5" unique_id=2058536619 instance=ExtResource("6_tqfuc")]
 transform = Transform3D(-0.71428573, 0, 1.0785415e-07, 0, 0.71428573, 0, -1.0785415e-07, 0, -0.71428573, -0.5714286, 0.7345975, 2.7014287)
 script = ExtResource("7_usgql")
 
-[node name="toiletsink2" parent="." unique_id=1437070090 instance=ExtResource("10_pvc64")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1, 0.9, 5.561)
+[node name="toiletsink1" parent="Props" unique_id=1393385911 instance=ExtResource("10_pvc64")]
+transform = Transform3D(0.8, 0, 0, 0, 0.8, 0, 0, 0, 0.8, -1, 0.6, 2.625)
 
-[node name="toiletpipeforsink2" parent="toiletsink2" unique_id=1579375988 instance=ExtResource("11_xnvco")]
+[node name="toiletpipeforsink2" parent="Props/toiletsink1" unique_id=457443394 instance=ExtResource("11_xnvco")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.5047243, 0.36191618, 0.01819992)
 
-[node name="toiletpipeforsink3" parent="toiletsink2" unique_id=873732217 instance=ExtResource("11_xnvco")]
+[node name="toiletpipeforsink3" parent="Props/toiletsink1" unique_id=1443737904 instance=ExtResource("11_xnvco")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.5089282, 0.36191618, 0.01819992)
 
-[node name="toiletsink3" parent="." unique_id=1393385911 instance=ExtResource("10_pvc64")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1, 0.9, 5.561)
+[node name="toiletsink2" parent="Props" unique_id=1437070090 instance=ExtResource("10_pvc64")]
+transform = Transform3D(0.8, 0, 0, 0, 0.8, 0, 0, 0, 0.8, 1, 0.6, 2.625)
 
-[node name="toiletpipeforsink2" parent="toiletsink3" unique_id=457443394 instance=ExtResource("11_xnvco")]
+[node name="toiletpipeforsink2" parent="Props/toiletsink2" unique_id=1579375988 instance=ExtResource("11_xnvco")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.5047243, 0.36191618, 0.01819992)
 
-[node name="toiletpipeforsink3" parent="toiletsink3" unique_id=1443737904 instance=ExtResource("11_xnvco")]
+[node name="toiletpipeforsink3" parent="Props/toiletsink2" unique_id=873732217 instance=ExtResource("11_xnvco")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.5089282, 0.36191618, 0.01819992)
 
-[node name="SpotLight3D2" type="SpotLight3D" parent="." unique_id=1552638188]
-transform = Transform3D(1, 0, 0, 0, -4.371139e-08, 1, 0, -1, -4.371139e-08, 0, 3.5, 2.75)
-light_energy = 10.0
-spot_range = 6.0
-spot_angle = 50.0
+[node name="Floor" parent="." unique_id=726887330 instance=ExtResource("12_c028b")]
+transform = Transform3D(-4, 0, 4.5298742e-07, 0, 1, 0, -6.039832e-07, 0, -3, 0, 0, 0)
+
+[node name="floorpattern" parent="Floor" index="0" unique_id=1230454856]
+material_override = ExtResource("13_2cbq2")
+
+[node name="Ceiling" type="MeshInstance3D" parent="." unique_id=421706486]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.00036621094, 2, 0.0015563965)
+mesh = SubResource("PlaneMesh_dbbms")
+
+[node name="Ceiling Light 1" type="AreaLight3D" parent="Ceiling" unique_id=191341227]
+transform = Transform3D(1, 0, 0, 0, -4.371139e-08, 1, 0, -1, -4.371139e-08, 1.5, -0.02, 1.5)
+light_color = Color(1.353256, 1.3354962, 1.2865107, 1)
+light_energy = 2.0
+area_range = 2.5
+
+[node name="Ceiling Light 2" type="AreaLight3D" parent="Ceiling" unique_id=52557764]
+transform = Transform3D(1, 0, 0, 0, -4.371139e-08, 1, 0, -1, -4.371139e-08, 1.5, -0.02, -1.5)
+light_color = Color(1.353256, 1.3354962, 1.2865107, 1)
+light_energy = 2.0
+area_range = 2.5
+
+[node name="Ceiling Light 3" type="AreaLight3D" parent="Ceiling" unique_id=724023701]
+transform = Transform3D(1, 0, 0, 0, -4.371139e-08, 1, 0, -1, -4.371139e-08, -1.5, -0.02, 1.5)
+light_color = Color(1.353256, 1.3354962, 1.2865107, 1)
+light_energy = 2.0
+area_range = 2.5
+
+[node name="Ceiling Light 4" type="AreaLight3D" parent="Ceiling" unique_id=804354531]
+transform = Transform3D(1, 0, 0, 0, -4.371139e-08, 1, 0, -1, -4.371139e-08, -1.5, -0.02, -1.5)
+light_color = Color(1.353256, 1.3354962, 1.2865107, 1)
+light_energy = 2.0
+area_range = 2.5
+
+[editable path="Floor"]

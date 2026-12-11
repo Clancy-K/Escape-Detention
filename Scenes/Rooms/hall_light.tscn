@@ -1,0 +1,392 @@
+[gd_scene format=3 uid="uid://cj6ht1ue257bx"]
+
+[ext_resource type="PackedScene" uid="uid://bca81d5p7itdx" path="res://Assets/3D/StylooClassroomAssetPack GLTF & FBX/walls/GLB/floorpattern.glb" id="1_hxmnd"]
+
+[sub_resource type="Shader" id="Shader_3gdwv"]
+code = "shader_type spatial;
+render_mode cull_back, diffuse_burley, specular_schlick_ggx;
+
+group_uniforms Ceiling_Grid;
+/** Primary acoustic ceiling tile color. */
+uniform vec4 tile_color_a : source_color = vec4(0.87, 0.86, 0.83, 1.0);
+/** Secondary acoustic tile color for subtle per-tile variation. */
+uniform vec4 tile_color_b : source_color = vec4(0.81, 0.80, 0.77, 1.0);
+/** Color of the suspended T-bar metal grid. */
+uniform vec4 tbar_color : source_color = vec4(0.76, 0.76, 0.74, 1.0);
+/** Use [b]World[/b] for seamless across rooms/halls, or [b]Local[/b] to anchor grid per room mesh. */
+uniform int grid_space : hint_enum(\"World\", \"Local\") = 0;
+/** Shift the entire tile grid in meters ([code]X[/code] = X axis, [code]Y[/code] = Z axis). */
+uniform vec2 tile_offset_m = vec2(0.0, 0.0);
+/**
+ * Ceiling tile size in world units (meters).
+ * [code]X[/code] = world X axis, [code]Y[/code] = world Z axis.
+ */
+uniform vec2 tile_size = vec2(1.0, 1.0);
+/** Width of the T-bar grid runner in meters. */
+uniform float tbar_width_m = 0.025;
+/** Base roughness of acoustic tiles (0 = glossy, 1 = matte). */
+uniform float tile_roughness : hint_range(0.0, 1.0) = 0.92;
+/** Roughness of the metal T-bar grid. */
+uniform float tbar_roughness : hint_range(0.0, 1.0) = 0.42;
+/** Metallic factor of the T-bar grid. */
+uniform float tbar_metallic : hint_range(0.0, 1.0) = 0.65;
+
+group_uniforms Acoustic_Texture;
+/** Choose [b]Smooth[/b] for natural acoustic mottling or [b]Blocky[/b] for grid grain. */
+uniform int grain_mode : hint_enum(\"Smooth\", \"Blocky\") = 0;
+/** Strength of the acoustic surface grain. */
+uniform float noise_strength : hint_range(0.0, 0.2) = 0.035;
+/** Scale of the acoustic grain. Higher values make finer texture. */
+uniform float noise_frequency = 75.0;
+
+group_uniforms Light_Fixtures;
+/** Enable or disable emissive ceiling light panels. */
+uniform bool lights_enabled = true;
+/** Fixture repeat spacing measured in [b]tiles[/b]. */
+uniform vec2 light_spacing_tiles = vec2(4.0, 4.0);
+/** Fixture starting offset measured in [b]tiles[/b]. */
+uniform vec2 light_offset_tiles = vec2(1.0, 1.0);
+/** Number of tiles each fixture spans ([code]X[/code] = X tiles, [code]Y[/code] = Z tiles). */
+uniform ivec2 light_span_tiles = ivec2(2, 2);
+/** Fraction of each fixture tile filled by the glowing diffuser (0.1 to 0.96). */
+uniform vec2 light_lens_fill = vec2(0.88, 0.88);
+/** Color of the ceiling light diffuser. */
+uniform vec4 light_color : source_color = vec4(1.0, 0.97, 0.89, 1.0);
+/** Emissive brightness of the light panels. */
+uniform float light_energy : hint_range(0.0, 16.0) = 3.2;
+group_uniforms;
+
+varying vec3 world_pos;
+varying vec3 local_pos;
+
+float hash21(vec2 p) {
+	p = fract(p * vec2(123.34, 456.21));
+	p += dot(p, p + 45.32);
+	return fract(p.x * p.y);
+}
+
+float value_noise(vec2 p) {
+	vec2 i = floor(p);
+	vec2 f = fract(p);
+	vec2 u = f * f * (3.0 - 2.0 * f);
+	float a = hash21(i);
+	float b = hash21(i + vec2(1.0, 0.0));
+	float c = hash21(i + vec2(0.0, 1.0));
+	float d = hash21(i + vec2(1.0, 1.0));
+	return mix(mix(a, b, u.x), mix(c, d, u.x), u.y);
+}
+
+void vertex() {
+	local_pos = VERTEX;
+	world_pos = (MODEL_MATRIX * vec4(VERTEX, 1.0)).xyz;
+}
+
+void fragment() {
+	vec2 coord_xz = (grid_space == 0) ? world_pos.xz : local_pos.xz;
+	vec2 shifted_xz = coord_xz - tile_offset_m;
+
+	vec2 uv = shifted_xz / tile_size;
+	vec2 cell = floor(uv);
+	vec2 f = fract(uv);
+
+	// Distance to nearest tile edge in normalized tile fraction
+	vec2 half_bar = (vec2(tbar_width_m) * 0.5) / tile_size;
+	vec2 edge_dist = min(f, 1.0 - f);
+	vec2 aa = max(fwidth(edge_dist), vec2(0.005));
+
+	// T-bar mask (1.0 on the T-bar runner, 0.0 on recessed tiles)
+	vec2 bar_axis = 1.0 - smoothstep(half_bar - aa * 0.5, half_bar + aa * 0.5, edge_dist);
+	float tbar = max(bar_axis.x, bar_axis.y);
+
+	// Subtle lip shadow right next to the T-bar so tiles look recessed
+	vec2 lip_axis = (1.0 - smoothstep(half_bar * 2.2, half_bar * 2.2 + aa * 2.0, edge_dist)) * (1.0 - bar_axis);
+	float recess_shade = max(lip_axis.x, lip_axis.y) * 0.14;
+
+	// Per-tile subtle variation
+	float tile_rnd = hash21(cell);
+	vec3 tile_col = mix(tile_color_a.rgb, tile_color_b.rgb, step(0.5, tile_rnd));
+	tile_col *= 1.0 - recess_shade;
+
+	// Acoustic grain (slight stretch on one axis mimics mineral fiber mottling)
+	vec2 grain_coord = shifted_xz * vec2(noise_frequency, noise_frequency * 1.25);
+	float n = (grain_mode == 0)
+		? value_noise(grain_coord)
+		: hash21(floor(grain_coord));
+	tile_col += (n - 0.5) * noise_strength;
+
+	// Light fixture diffuser mask aligned to tile grid
+	float light_mask = 0.0;
+	if (lights_enabled) {
+		vec2 span = max(vec2(light_span_tiles), vec2(1.0));
+		vec2 local_cell = mod(cell - light_offset_tiles, light_spacing_tiles);
+		float in_fixture = step(0.0, local_cell.x) * step(local_cell.x, span.x - 0.001)
+		                 * step(0.0, local_cell.y) * step(local_cell.y, span.y - 0.001);
+
+		vec2 half_lens = clamp(light_lens_fill * 0.5, vec2(0.05), vec2(0.48));
+		vec2 d = abs(f - 0.5);
+		float lx = 1.0 - smoothstep(half_lens.x - 0.02, half_lens.x, d.x);
+		float ly = 1.0 - smoothstep(half_lens.y - 0.02, half_lens.y, d.y);
+
+		light_mask = in_fixture * lx * ly * (1.0 - tbar);
+	}
+
+	vec3 col = mix(tile_col, tbar_color.rgb, tbar);
+	col = mix(col, light_color.rgb, light_mask);
+
+	ALBEDO = col;
+	ROUGHNESS = mix(mix(tile_roughness, tbar_roughness, tbar), 0.25, light_mask);
+	METALLIC = mix(tbar_metallic * tbar, 0.0, light_mask);
+	EMISSION = light_color.rgb * light_mask * light_energy;
+}"
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_0mdb3"]
+render_priority = 0
+shader = SubResource("Shader_3gdwv")
+shader_parameter/tile_color_a = Color(0.87, 0.86, 0.83, 1)
+shader_parameter/tile_color_b = Color(0.81, 0.8, 0.77, 1)
+shader_parameter/tbar_color = Color(0.76, 0.76, 0.74, 1)
+shader_parameter/grid_space = 0
+shader_parameter/tile_offset_m = Vector2(0.5, 0.5)
+shader_parameter/tile_size = Vector2(1, 1)
+shader_parameter/tbar_width_m = 0.025
+shader_parameter/tile_roughness = 0.92
+shader_parameter/tbar_roughness = 0.42
+shader_parameter/tbar_metallic = 0.65
+shader_parameter/grain_mode = 0
+shader_parameter/noise_strength = 0.035
+shader_parameter/noise_frequency = 75.0
+shader_parameter/lights_enabled = true
+shader_parameter/light_spacing_tiles = Vector2(2, 2)
+shader_parameter/light_offset_tiles = Vector2(1, 1)
+shader_parameter/light_span_tiles = Vector2i(1, 1)
+shader_parameter/light_lens_fill = Vector2(0.96, 0.96)
+shader_parameter/light_color = Color(1, 0.97, 0.88, 1)
+shader_parameter/light_energy = 3.0
+
+[sub_resource type="PlaneMesh" id="PlaneMesh_ana5x"]
+material = SubResource("ShaderMaterial_0mdb3")
+flip_faces = true
+
+[sub_resource type="Shader" id="Shader_hxmnd"]
+code = "shader_type spatial;
+render_mode cull_back, diffuse_burley, specular_schlick_ggx;
+
+group_uniforms Checkerboard;
+/** Base color for the lighter checkerboard tiles. */
+uniform vec4 tile_color_a : source_color = vec4(0.85, 0.83, 0.78, 1.0);
+/** Base color for the darker checkerboard tiles. */
+uniform vec4 tile_color_b : source_color = vec4(0.25, 0.23, 0.20, 1.0);
+/** Color of the grout lines between tiles. */
+uniform vec4 grout_color : source_color = vec4(0.36, 0.34, 0.32, 1.0);
+/**
+ * Physical tile dimensions in [b]meters[/b].
+ * [code]X[/code] = world X axis, [code]Y[/code] = world Z axis.
+ */
+uniform vec2 tile_size = vec2(0.5, 0.5);
+/** Width of the grout lines in meters. */
+uniform float grout_width_m = 0.002;
+/** Surface roughness of the tiles (grout is always 1.0). */
+uniform float roughness_value : hint_range(0.0, 1.0) = 0.65;
+
+group_uniforms Clear_Coat;
+/** Strength of the clear coat reflection layer on tiles (0 = none, 1 = full). */
+uniform float clearcoat_value : hint_range(0.0, 1.0) = 0.45;
+/** Smoothness/roughness of the clear coat layer (0 = mirror-sharp, 1 = diffuse). */
+uniform float clearcoat_roughness : hint_range(0.0, 1.0) = 0.12;
+
+group_uniforms Tile_Variation;
+/** Choose [b]Smooth[/b] for interpolated grain or [b]Blocky[/b] for un-interpolated grid cells. */
+uniform int grain_mode : hint_enum(\"Smooth\", \"Blocky\") = 0;
+/** Intensity of the surface grain. */
+uniform float noise_strength : hint_range(0.0, 0.2) = 0.025;
+/** Scale of the surface grain. Higher values produce finer grain. */
+uniform float noise_frequency = 140.0;
+/** Subtle brightness variation applied per individual tile. */
+uniform float tile_brightness_jitter : hint_range(0.0, 0.3) = 0.03;
+
+group_uniforms Speckles.Palette;
+/** Speckle slot 1 — medium flecks on [b]both[/b] tiles (default: deep charcoal). */
+uniform vec4 speckle_color_1 : source_color = vec4(0.14, 0.13, 0.12, 1.0);
+/** Speckle slot 2 — large flecks on [b]dark[/b] tiles (default: warm ivory). */
+uniform vec4 speckle_color_2 : source_color = vec4(0.88, 0.86, 0.80, 1.0);
+/** Speckle slot 3 — small flecks on [b]dark[/b] tiles, large on [b]light[/b] (default: muted terracotta). */
+uniform vec4 speckle_color_3 : source_color = vec4(0.56, 0.36, 0.28, 1.0);
+/** Speckle slot 4 — small flecks on [b]dark[/b] tiles (default: cool slate gray). */
+uniform vec4 speckle_color_4 : source_color = vec4(0.45, 0.47, 0.49, 1.0);
+/** Speckle slot 5 — small flecks on [b]light[/b] tiles (default: warm tan/ochre). */
+uniform vec4 speckle_color_5 : source_color = vec4(0.75, 0.68, 0.54, 1.0);
+/** Speckle slot 6 — small flecks on [b]light[/b] tiles (default: warm taupe). */
+uniform vec4 speckle_color_6 : source_color = vec4(0.62, 0.59, 0.54, 1.0);
+
+group_uniforms Speckles.Frequencies;
+/** Noise scale for small speckles. Higher values create smaller spots. */
+uniform float speckle_freq_small = 110.0;
+/** Noise scale for medium speckles. Higher values create smaller spots. */
+uniform float speckle_freq_medium = 50.0;
+/** Noise scale for large speckles. Higher values create smaller spots. */
+uniform float speckle_freq_large = 20.0;
+
+group_uniforms Speckles.Dark_Tile_Thresholds;
+/** Coverage of medium [code]speckle_color_1[/code] flecks on dark tiles (0 = none, 1 = full). */
+uniform float dark_speckle_1_threshold : hint_range(0.0, 1.0) = 0.16;
+/** Coverage of large [code]speckle_color_2[/code] flecks on dark tiles (0 = none, 1 = full). */
+uniform float dark_speckle_2_threshold : hint_range(0.0, 1.0) = 0.06;
+/** Coverage of small [code]speckle_color_3[/code] flecks on dark tiles (0 = none, 1 = full). */
+uniform float dark_speckle_3_threshold : hint_range(0.0, 1.0) = 0.14;
+/** Coverage of small [code]speckle_color_4[/code] flecks on dark tiles (0 = none, 1 = full). */
+uniform float dark_speckle_4_threshold : hint_range(0.0, 1.0) = 0.12;
+
+group_uniforms Speckles.Light_Tile_Thresholds;
+/** Coverage of medium [code]speckle_color_1[/code] flecks on light tiles (0 = none, 1 = full). */
+uniform float light_speckle_1_threshold : hint_range(0.0, 1.0) = 0.10;
+/** Coverage of large [code]speckle_color_3[/code] flecks on light tiles (0 = none, 1 = full). */
+uniform float light_speckle_3_threshold : hint_range(0.0, 1.0) = 0.05;
+/** Coverage of small [code]speckle_color_5[/code] flecks on light tiles (0 = none, 1 = full). */
+uniform float light_speckle_5_threshold : hint_range(0.0, 1.0) = 0.12;
+/** Coverage of small [code]speckle_color_6[/code] flecks on light tiles (0 = none, 1 = full). */
+uniform float light_speckle_6_threshold : hint_range(0.0, 1.0) = 0.10;
+group_uniforms;
+
+varying vec3 world_pos;
+
+float hash21(vec2 p) {
+	p = fract(p * vec2(123.34, 456.21));
+	p += dot(p, p + 45.32);
+	return fract(p.x * p.y);
+}
+
+// Smooth value noise: interpolates between hashed lattice points,
+// so spots come out as blobs instead of single pixels.
+float value_noise(vec2 p) {
+	vec2 i = floor(p);
+	vec2 f = fract(p);
+	vec2 u = f * f * (3.0 - 2.0 * f); // smoothstep
+	float a = hash21(i);
+	float b = hash21(i + vec2(1.0, 0.0));
+	float c = hash21(i + vec2(0.0, 1.0));
+	float d = hash21(i + vec2(1.0, 1.0));
+	return mix(mix(a, b, u.x), mix(c, d, u.x), u.y);
+}
+
+void vertex() {
+	world_pos = (MODEL_MATRIX * vec4(VERTEX, 1.0)).xyz;
+}
+
+void fragment() {
+	vec2 uv = world_pos.xz / tile_size;
+	vec2 cell = floor(uv);
+	vec2 f = fract(uv);
+
+	// --- Grout ---
+	vec2 grout_frac = vec2(grout_width_m) / tile_size;
+	vec2 edge = min(f, 1.0 - f);
+	vec2 aa = max(fwidth(edge), vec2(0.01) / tile_size);
+	vec2 grout_axis = 1.0 - smoothstep(grout_frac, grout_frac + aa, edge);
+	float grout = max(grout_axis.x, grout_axis.y);
+
+	// --- Checkerboard base ---
+	float checker = mod(cell.x + cell.y, 2.0);
+	vec3 tile_col = mix(tile_color_a.rgb, tile_color_b.rgb, checker);
+
+	// --- Per-tile brightness jitter ---
+	float tile_hash = hash21(cell);
+	tile_col *= 1.0 + (tile_hash - 0.5) * tile_brightness_jitter;
+
+	// --- Surface grain (Smooth vs Blocky) ---
+	float n = (grain_mode == 0)
+		? value_noise(world_pos.xz * noise_frequency)
+		: hash21(floor(world_pos.xz * noise_frequency));
+	tile_col += (n - 0.5) * noise_strength;
+
+	// --- Speckles ---
+	// Sample three noise fields at different scales
+	float s_small  = value_noise(world_pos.xz * speckle_freq_small);
+	float s_medium = value_noise(world_pos.xz * speckle_freq_medium);
+	float s_large  = value_noise(world_pos.xz * speckle_freq_large);
+
+	// Each color uses a noise field + threshold.
+	// \"1.0 - threshold\" means: only the top X% of noise values trigger the color.
+	if (checker > 0.5) {
+		// Dark tiles
+		float mask_1 = step(1.0 - dark_speckle_1_threshold, s_medium);
+		float mask_3 = step(1.0 - dark_speckle_3_threshold, s_small);
+		float mask_4 = step(1.0 - dark_speckle_4_threshold, s_small);
+		float mask_2 = step(1.0 - dark_speckle_2_threshold, s_large);
+
+		tile_col = mix(tile_col, speckle_color_1.rgb, mask_1);
+		tile_col = mix(tile_col, speckle_color_3.rgb, mask_3);
+		tile_col = mix(tile_col, speckle_color_4.rgb, mask_4);
+		tile_col = mix(tile_col, speckle_color_2.rgb, mask_2);
+	} else {
+		// Light tiles
+		float mask_1 = step(1.0 - light_speckle_1_threshold, s_medium);
+		float mask_5 = step(1.0 - light_speckle_5_threshold, s_small);
+		float mask_6 = step(1.0 - light_speckle_6_threshold, s_small);
+		float mask_3 = step(1.0 - light_speckle_3_threshold, s_large);
+
+		tile_col = mix(tile_col, speckle_color_1.rgb, mask_1);
+		tile_col = mix(tile_col, speckle_color_5.rgb, mask_5);
+		tile_col = mix(tile_col, speckle_color_6.rgb, mask_6);
+		tile_col = mix(tile_col, speckle_color_3.rgb, mask_3);
+	}
+
+	// --- Combine with grout ---
+	vec3 final_color = mix(tile_col, grout_color.rgb, grout);
+
+	ALBEDO = final_color;
+	ROUGHNESS = mix(roughness_value, 1.0, grout);
+	METALLIC = 0.0;
+	CLEARCOAT = clearcoat_value * (1.0 - grout);
+	CLEARCOAT_ROUGHNESS = clearcoat_roughness;
+}"
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_g2bne"]
+render_priority = 0
+shader = SubResource("Shader_hxmnd")
+shader_parameter/tile_color_a = Color(0.85, 0.83, 0.78, 1)
+shader_parameter/tile_color_b = Color(0.25, 0.23, 0.2, 1)
+shader_parameter/grout_color = Color(0.36, 0.34, 0.32, 1)
+shader_parameter/tile_size = Vector2(0.5, 0.5)
+shader_parameter/grout_width_m = 0.002
+shader_parameter/roughness_value = 0.65
+shader_parameter/clearcoat_value = 0.45
+shader_parameter/clearcoat_roughness = 0.12
+shader_parameter/grain_mode = 0
+shader_parameter/noise_strength = 0.025
+shader_parameter/noise_frequency = 140.0
+shader_parameter/tile_brightness_jitter = 0.03
+shader_parameter/speckle_color_1 = Color(0.14, 0.13, 0.12, 1)
+shader_parameter/speckle_color_2 = Color(0.88, 0.86, 0.8, 1)
+shader_parameter/speckle_color_3 = Color(0.56, 0.36, 0.28, 1)
+shader_parameter/speckle_color_4 = Color(0.45, 0.47, 0.49, 1)
+shader_parameter/speckle_color_5 = Color(0.75, 0.68, 0.54, 1)
+shader_parameter/speckle_color_6 = Color(0.62, 0.59, 0.54, 1)
+shader_parameter/speckle_freq_small = 110.0
+shader_parameter/speckle_freq_medium = 50.0
+shader_parameter/speckle_freq_large = 20.0
+shader_parameter/dark_speckle_1_threshold = 0.16
+shader_parameter/dark_speckle_2_threshold = 0.06
+shader_parameter/dark_speckle_3_threshold = 0.14
+shader_parameter/dark_speckle_4_threshold = 0.12
+shader_parameter/light_speckle_1_threshold = 0.1
+shader_parameter/light_speckle_3_threshold = 0.05
+shader_parameter/light_speckle_5_threshold = 0.12
+shader_parameter/light_speckle_6_threshold = 0.1
+
+[node name="HallLight" type="Node3D" unique_id=420027374]
+
+[node name="Ceiling" type="MeshInstance3D" parent="." unique_id=1036143475]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 2, 0)
+mesh = SubResource("PlaneMesh_ana5x")
+
+[node name="AreaLight3D" type="AreaLight3D" parent="Ceiling" unique_id=472465799]
+transform = Transform3D(1, 0, 0, 0, -4.371139e-08, 1, 0, -1, -4.371139e-08, 0, -0.01, 0)
+light_energy = 2.0
+area_range = 3.0
+
+[node name="floorpattern2" parent="." unique_id=70267739 instance=ExtResource("1_hxmnd")]
+
+[node name="floorpattern" parent="floorpattern2" index="0" unique_id=1002303483]
+surface_material_override/0 = SubResource("ShaderMaterial_g2bne")
+
+[editable path="floorpattern2"]

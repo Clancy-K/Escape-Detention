@@ -1,0 +1,12 @@
+[gd_scene format=3 uid="uid://bqxqf4rigg7l8"]
+
+[ext_resource type="PackedScene" uid="uid://dm52pox1y6e5m" path="res://Scenes/Rooms/mens_bathroom.tscn" id="1_mqpy6"]
+[ext_resource type="PackedScene" uid="uid://cv5yy1kfhttrl" path="res://Scenes/Rooms/womens_bathroom.tscn" id="2_ykw2r"]
+
+[node name="BathroomPair" type="Node3D" unique_id=1792001597]
+
+[node name="Mens_Bathroom" parent="." unique_id=244155220 instance=ExtResource("1_mqpy6")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -3)
+
+[node name="Womens_Bathroom" parent="." unique_id=442828391 instance=ExtResource("2_ykw2r")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 3)

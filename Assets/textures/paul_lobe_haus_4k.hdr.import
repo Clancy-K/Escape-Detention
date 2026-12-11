@@ -2,16 +2,29 @@
 
 importer="texture"
 type="CompressedTexture2D"
+<<<<<<< Updated upstream
 uid="uid://bed7o6q1x6xhs"
 path="res://.godot/imported/paul_lobe_haus_4k.hdr-d9cc6da11239a97f5ace901fa7d7f72c.ctex"
 metadata={
 "vram_texture": false
+=======
+uid="uid://dkjmoq51uvyn2"
+path.bptc="res://.godot/imported/paul_lobe_haus_4k.hdr-d9cc6da11239a97f5ace901fa7d7f72c.bptc.ctex"
+path.astc="res://.godot/imported/paul_lobe_haus_4k.hdr-d9cc6da11239a97f5ace901fa7d7f72c.astc.ctex"
+metadata={
+"imported_formats": ["s3tc_bptc", "etc2_astc"],
+"vram_texture": true
+>>>>>>> Stashed changes
 }
 
 [deps]
 
 source_file="res://Assets/textures/paul_lobe_haus_4k.hdr"
+<<<<<<< Updated upstream
 dest_files=["res://.godot/imported/paul_lobe_haus_4k.hdr-d9cc6da11239a97f5ace901fa7d7f72c.ctex"]
+=======
+dest_files=["res://.godot/imported/paul_lobe_haus_4k.hdr-d9cc6da11239a97f5ace901fa7d7f72c.bptc.ctex", "res://.godot/imported/paul_lobe_haus_4k.hdr-d9cc6da11239a97f5ace901fa7d7f72c.astc.ctex"]
+>>>>>>> Stashed changes
 
 [params]
 

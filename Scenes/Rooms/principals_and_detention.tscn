@@ -1,5 +1,6 @@
-[gd_scene format=4 uid="uid://pkcnmj4rkip7"]
+[gd_scene format=3 uid="uid://pkcnmj4rkip7"]
 
+<<<<<<< Updated upstream
 [ext_resource type="PackedScene" uid="uid://c5mi1gb0pr3e4" path="res://Scenes/Props/walldoor.tscn" id="1_cgjq6"]
 [ext_resource type="Texture2D" uid="uid://cohw4u506b1c6" path="res://Assets/3D/StylooClassroomAssetPack GLTF & FBX/walls/GLB/floorpattern_Plane_1.png" id="2_l2c5f"]
 [ext_resource type="Texture2D" uid="uid://dskbrp10ct0g" path="res://Assets/3D/StylooClassroomAssetPack GLTF & FBX/walls/GLB/floorpattern_Plane.png" id="3_j084f"]
@@ -62,51 +63,56 @@ shadow_mesh = SubResource("ArrayMesh_vyt5m")
 
 [sub_resource type="BoxShape3D" id="BoxShape3D_tlwmm"]
 size = Vector3(2, 0.01, 2)
+=======
+[ext_resource type="PackedScene" uid="uid://buaxxm7s864m6" path="res://Scenes/Rooms/detention_room.tscn" id="1_cgjq6"]
+[ext_resource type="PackedScene" uid="uid://id82m720gcww" path="res://Scenes/Rooms/wide_hall_side_lights.tscn" id="3_l2c5f"]
+[ext_resource type="PackedScene" uid="uid://d2n0576c873tp" path="res://Scenes/Rooms/wide_hall_no_light.tscn" id="4_j084f"]
+[ext_resource type="PackedScene" uid="uid://b50ieol2oynhb" path="res://Scenes/Rooms/principal_office.tscn" id="4_l2c5f"]
+[ext_resource type="PackedScene" uid="uid://d4kya0rkc5mlf" path="res://Scenes/Rooms/wide_hall_center_light.tscn" id="5_x5vxe"]
+[ext_resource type="PackedScene" uid="uid://dm7rshxyprses" path="res://Assets/3D/StylooClassroomAssetPack GLTF & FBX/walls/GLB/wallwindow_003.glb" id="6_x5vxe"]
+[ext_resource type="PackedScene" uid="uid://cwik4o56h6p3" path="res://Assets/3D/StylooClassroomAssetPack GLTF & FBX/walls/GLB/window.glb" id="7_vyt5m"]
+>>>>>>> Stashed changes
 
 [sub_resource type="BoxShape3D" id="BoxShape3D_x4oa5"]
 size = Vector3(6, 2, 10)
 
 [node name="Principals_and_detention" type="Node3D" unique_id=1521594237]
 
-[node name="floorpattern" type="MeshInstance3D" parent="." unique_id=876132884]
-transform = Transform3D(3, 0, 0, 0, 1, 0, 0, 0, 5, 0, 0, 0)
-mesh = SubResource("ArrayMesh_nv1o5")
+[node name="Detention_room" parent="." unique_id=116928572 instance=ExtResource("1_cgjq6")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 6, 0, 0)
 
-[node name="StaticBody3D" type="StaticBody3D" parent="floorpattern" unique_id=1426308442]
+[node name="Principal_Office" parent="." unique_id=1494589060 instance=ExtResource("4_l2c5f")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -6, 0, 0)
 
-[node name="CollisionShape3D" type="CollisionShape3D" parent="floorpattern/StaticBody3D" unique_id=1866901890]
-shape = SubResource("BoxShape3D_tlwmm")
+[node name="Hall" type="Node3D" parent="." unique_id=1732307511]
 
-[node name="Detention" parent="." unique_id=708141120 instance=ExtResource("1_cgjq6")]
-transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 3, 1, -2)
+[node name="WideHallSideLights" parent="Hall" unique_id=1232816048 instance=ExtResource("3_l2c5f")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -4)
 
-[node name="SpotLight3D3" type="SpotLight3D" parent="Detention" unique_id=1520849322]
-transform = Transform3D(-4.371139e-08, 1, 4.371139e-08, 0, -4.371139e-08, 1, 1, 4.371139e-08, 1.9106855e-15, -1.5000001, 3, 3)
-light_energy = 10.0
-spot_range = 6.0
-spot_angle = 50.0
+[node name="WideHallCenterLight" parent="Hall" unique_id=1601735408 instance=ExtResource("4_j084f")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -2)
 
-[node name="desk_chair_out" parent="Detention" unique_id=923416311 instance=ExtResource("18_vy0xe")]
-transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, -5, -0.971, 2)
+[node name="WideHallCenterLight2" parent="Hall" unique_id=1103627082 instance=ExtResource("5_x5vxe")]
 
-[node name="desk_chair_out2" parent="Detention" unique_id=1773093325 instance=ExtResource("18_vy0xe")]
-transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, -5, -0.971, 4)
+[node name="WideHallCenterLight3" parent="Hall" unique_id=2086727091 instance=ExtResource("4_j084f")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 2)
 
-[node name="desk_chair_out3" parent="Detention" unique_id=822509963 instance=ExtResource("18_vy0xe")]
-transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, -2.0000002, -0.971, 4)
+[node name="WideHallSideLights2" parent="Hall" unique_id=293438663 instance=ExtResource("3_l2c5f")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 4)
 
-[node name="desk_chair_out4" parent="Detention" unique_id=686870370 instance=ExtResource("18_vy0xe")]
-transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, -2, -0.971, 2)
+[node name="wallwindow_0032" parent="Hall" unique_id=995971739 instance=ExtResource("6_x5vxe")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2, 1, 5)
 
-[node name="floorpattern2" type="MeshInstance3D" parent="Detention" unique_id=1923853268]
-transform = Transform3D(-1.3113416e-07, 0, -5, 0, 1, 0, 3, 0, -2.1855695e-07, -2.0000002, -1, 3)
-mesh = SubResource("ArrayMesh_nv1o5")
+[node name="window2" parent="Hall/wallwindow_0032" unique_id=584691701 instance=ExtResource("7_vyt5m")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.26, 0.35, 0)
 
-[node name="StaticBody3D" type="StaticBody3D" parent="Detention/floorpattern2" unique_id=1918424292]
+[node name="window3" parent="Hall/wallwindow_0032" unique_id=2114416875 instance=ExtResource("7_vyt5m")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.26, 0.35, 0)
 
-[node name="CollisionShape3D" type="CollisionShape3D" parent="Detention/floorpattern2/StaticBody3D" unique_id=797684999]
-shape = SubResource("BoxShape3D_tlwmm")
+[node name="wallwindow_0033" parent="Hall" unique_id=1773530086 instance=ExtResource("6_x5vxe")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1, 5)
 
+<<<<<<< Updated upstream
 [node name="wall_0032" parent="Detention" unique_id=1303603917 instance=ExtResource("5_l2c5f")]
 transform = Transform3D(-1, 0, 8.742278e-08, 0, 1, 0, -8.742278e-08, 0, -1, -4, 0, 0)
 
@@ -353,3 +359,19 @@ spot_angle = 50.0
 
 [connection signal="body_entered" from="Detention/ActualDetentionRoom" to="Detention/ActualDetentionRoom" method="_on_body_entered"]
 [connection signal="body_exited" from="Detention/ActualDetentionRoom" to="Detention/ActualDetentionRoom" method="_on_body_exited"]
+=======
+[node name="window2" parent="Hall/wallwindow_0033" unique_id=188838244 instance=ExtResource("7_vyt5m")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.26, 0.35, 0)
+
+[node name="window3" parent="Hall/wallwindow_0033" unique_id=993205934 instance=ExtResource("7_vyt5m")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.26, 0.35, 0)
+
+[node name="wallwindow_0034" parent="Hall" unique_id=421327904 instance=ExtResource("6_x5vxe")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2, 1, 5)
+
+[node name="window2" parent="Hall/wallwindow_0034" unique_id=745826719 instance=ExtResource("7_vyt5m")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.26, 0.35, 0)
+
+[node name="window3" parent="Hall/wallwindow_0034" unique_id=1352794203 instance=ExtResource("7_vyt5m")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.26, 0.35, 0)
+>>>>>>> Stashed changes

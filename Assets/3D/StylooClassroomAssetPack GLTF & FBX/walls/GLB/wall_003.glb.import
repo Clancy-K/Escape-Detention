@@ -40,10 +40,21 @@ materials/extract=0
 materials/extract_format=0
 materials/extract_path=""
 _subresources={
+<<<<<<< Updated upstream
+=======
+"materials": {
+"wall3t": {
+"use_external/enabled": false,
+"use_external/fallback_path": "res://Shaders/wall_cutout.tres",
+"use_external/path": "uid://dcvuws377wq50"
+}
+},
+>>>>>>> Stashed changes
 "nodes": {
 "PATH:wall_003": {
 "generate/physics": true,
-"physics/shape_type": 1
+"physics/shape_type": 3,
+"primitive/size": Vector3(2, 2, 0.075)
 }
 }
 }

@@ -1,0 +1,14 @@
+[gd_scene format=3 uid="uid://d4kya0rkc5mlf"]
+
+[ext_resource type="PackedScene" uid="uid://cj6ht1ue257bx" path="res://Scenes/Rooms/hall_light.tscn" id="1_lg6cm"]
+[ext_resource type="PackedScene" uid="uid://daqjhfylbkfna" path="res://Scenes/Rooms/hall_fill.tscn" id="2_sc4dc"]
+
+[node name="WideHallCenterLight" type="Node3D" unique_id=1601735408]
+
+[node name="HallCenter" parent="." unique_id=420027374 instance=ExtResource("1_lg6cm")]
+
+[node name="HallFill" parent="." unique_id=945288251 instance=ExtResource("2_sc4dc")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2, 0, 0)
+
+[node name="HallFill2" parent="." unique_id=1398837293 instance=ExtResource("2_sc4dc")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2, 0, 0)

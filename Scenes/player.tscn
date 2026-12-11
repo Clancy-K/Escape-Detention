@@ -1,10 +1,15 @@
 [gd_scene format=3 uid="uid://dxu7de4tgowrn"]
 
 [ext_resource type="Script" uid="uid://bh50h25uaews4" path="res://Scripts/player.gd" id="1_cvnsp"]
+<<<<<<< Updated upstream
 [ext_resource type="PackedScene" uid="uid://c7xshkfxp505y" path="res://UI/PauseMenu.tscn" id="2_6t5aa"]
 [ext_resource type="Script" uid="uid://bod4dpccr8c3f" path="res://Scripts/camera_rig.gd" id="2_cvnsp"]
 [ext_resource type="Material" uid="uid://hbeh3pspj6f8" path="res://Assets/Materials/minimap_dot_green.tres" id="3_vgqql"]
 [ext_resource type="AnimationLibrary" uid="uid://b2r53l0tmkbm8" path="res://Assets/SFX/CharacterSFX.res" id="5_fkybt"]
+=======
+[ext_resource type="PackedScene" uid="uid://c7xshkfxp505y" path="res://Scenes/UI/PauseMenu.tscn" id="2_6t5aa"]
+[ext_resource type="Script" uid="uid://col2u11ne3wqm" path="res://Scripts/Props/camera_rig_bk.gd" id="3_6t5aa"]
+>>>>>>> Stashed changes
 
 [sub_resource type="CapsuleShape3D" id="CapsuleShape3D_f60y1"]
 radius = 0.35
@@ -32,6 +37,7 @@ properties/4/replication_mode = 2
 
 [sub_resource type="SeparationRayShape3D" id="SeparationRayShape3D_fkybt"]
 
+<<<<<<< Updated upstream
 [sub_resource type="QuadMesh" id="QuadMesh_6t5aa"]
 lightmap_size_hint = Vector2i(9, 9)
 material = ExtResource("3_vgqql")
@@ -41,6 +47,10 @@ orientation = 1
 [node name="Player" type="CharacterBody3D" unique_id=1927745350 groups=["players"]]
 collision_layer = 7
 collision_mask = 5
+=======
+[node name="Player" type="CharacterBody3D" unique_id=1927745350]
+collision_layer = 2
+>>>>>>> Stashed changes
 script = ExtResource("1_cvnsp")
 pause_menu_scene = ExtResource("2_6t5aa")
 
@@ -62,16 +72,16 @@ replication_config = SubResource("SceneReplicationConfig_6t5aa")
 
 [node name="CameraRig" type="Node3D" parent="." unique_id=508667377 node_paths=PackedStringArray("target")]
 top_level = true
-script = ExtResource("2_cvnsp")
+script = ExtResource("3_6t5aa")
 target = NodePath("..")
 
 [node name="SpringArm3D" type="SpringArm3D" parent="CameraRig" unique_id=1389026722]
-collision_mask = 7
 shape = SubResource("SeparationRayShape3D_fkybt")
 spring_length = 1.5
 margin = 0.2
 
 [node name="Camera3D" type="Camera3D" parent="CameraRig/SpringArm3D" unique_id=1909771539]
+<<<<<<< Updated upstream
 cull_mask = 1048573
 
 [node name="MinimapDot" type="MeshInstance3D" parent="." unique_id=78131993]
@@ -85,3 +95,6 @@ bus = &"Steps"
 
 [node name="SFXAnimations" type="AnimationPlayer" parent="." unique_id=1594037527]
 libraries/ = ExtResource("5_fkybt")
+=======
+current = true
+>>>>>>> Stashed changes
