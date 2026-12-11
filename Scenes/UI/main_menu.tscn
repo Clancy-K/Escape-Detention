@@ -1,31 +1,21 @@
 [gd_scene format=3 uid="uid://did5bw88jrnlc"]
 
-<<<<<<< Updated upstream:UI/main_menu.tscn
-[ext_resource type="Script" uid="uid://bysvqfy6denjn" path="res://UI/menu_camera.gd" id="1_2mudq"]
+[ext_resource type="Script" uid="uid://bysvqfy6denjn" path="res://Scripts/UI/menu_camera.gd" id="1_2mudq"]
 [ext_resource type="PackedScene" uid="uid://pkcnmj4rkip7" path="res://Scenes/Rooms/principals_and_detention.tscn" id="2_cafmx"]
-[ext_resource type="Script" uid="uid://cjuot26shckd7" path="res://UI/menu_layer.gd" id="2_k0a0m"]
-[ext_resource type="PackedScene" uid="uid://dwdd3mixt1wpd" path="res://UI/settings_menu.tscn" id="3_2mudq"]
-[ext_resource type="Script" uid="uid://cu8iw8l40674k" path="res://UI/host_menu.gd" id="3_cafmx"]
+[ext_resource type="Script" uid="uid://cjuot26shckd7" path="res://Scripts/UI/menu_layer.gd" id="2_k0a0m"]
+[ext_resource type="PackedScene" uid="uid://dwdd3mixt1wpd" path="res://Scenes/UI/settings_menu.tscn" id="3_2mudq"]
+[ext_resource type="Script" uid="uid://cu8iw8l40674k" path="res://Scripts/UI/host_menu.gd" id="3_cafmx"]
 [ext_resource type="PackedScene" uid="uid://d2ifc3j433vh1" path="res://Scenes/Characters_3D/female_teen_1.tscn" id="3_tcix6"]
 [ext_resource type="Script" uid="uid://jkffk3qv3sba" path="res://Scripts/character_idle.gd" id="4_mmlvu"]
-=======
 [ext_resource type="PackedScene" uid="uid://buaxxm7s864m6" path="res://Scenes/Rooms/detention_room.tscn" id="1_k33u3"]
-[ext_resource type="Script" uid="uid://bysvqfy6denjn" path="res://Scripts/UI/menu_camera.gd" id="2_k33u3"]
-[ext_resource type="PackedScene" uid="uid://d2ifc3j433vh1" path="res://Scenes/Characters_3D/female_teen_1.tscn" id="3_tcix6"]
 [ext_resource type="Script" uid="uid://balw62j7eemk" path="res://Scripts/UI/selectable_character.gd" id="4_jewm6"]
-[ext_resource type="AnimationLibrary" uid="uid://cfxrt6m0ehuob" path="res://Assets/Animations/Gangnam Style.fbx" id="5_ru8vt"]
->>>>>>> Stashed changes:Scenes/UI/main_menu.tscn
-[ext_resource type="PackedScene" uid="uid://pyuli6ctgi7q" path="res://Scenes/Characters_3D/female_teen_2.tscn" id="6_bpm4f"]
-[ext_resource type="PackedScene" uid="uid://8vwgvyp1w6qb" path="res://Scenes/Characters_3D/male_teen_nerdy.tscn" id="7_7137b"]
-[ext_resource type="AnimationLibrary" uid="uid://wgjvua5r2b1r" path="res://Assets/Animations/Twist Dance.fbx" id="7_ypsd1"]
-[ext_resource type="PackedScene" uid="uid://b7bmnx7pqufa8" path="res://Scenes/Characters_3D/male_teen_white.tscn" id="8_voib7"]
-<<<<<<< Updated upstream:UI/main_menu.tscn
-=======
 [ext_resource type="Script" uid="uid://dj5rmxr0yos08" path="res://Scripts/UI/character_select.gd" id="9_lrjdf"]
-[ext_resource type="AnimationLibrary" uid="uid://dm6lafqxgphe6" path="res://Assets/Animations/Hip Hop Dancing.fbx" id="9_t2nhh"]
 [ext_resource type="Script" uid="uid://dlecj64ngy6s" path="res://Scripts/UI/selection_camera.gd" id="10_wqme5"]
 [ext_resource type="Script" uid="uid://jvjxft4qbu24" path="res://Scripts/UI/confirm_window.gd" id="11_jewm6"]
->>>>>>> Stashed changes:Scenes/UI/main_menu.tscn
+[ext_resource type="PackedScene" uid="uid://pyuli6ctgi7q" path="res://Scenes/Characters_3D/female_teen_2.tscn" id="6_bpm4f"]
+[ext_resource type="PackedScene" uid="uid://8vwgvyp1w6qb" path="res://Scenes/Characters_3D/male_teen_nerdy.tscn" id="7_7137b"]
+[ext_resource type="AnimationLibrary" uid="uid://bqlifcxbwdbd1" path="res://Assets/Animations/Twist Dance.fbx" id="7_ypsd1"]
+[ext_resource type="PackedScene" uid="uid://b7bmnx7pqufa8" path="res://Scenes/Characters_3D/male_teen_white.tscn" id="8_voib7"]
 
 [sub_resource type="ProceduralSkyMaterial" id="ProceduralSkyMaterial_6wh5v"]
 sky_top_color = Color(0.6313726, 0.74509805, 1, 1)
@@ -53,7 +43,7 @@ environment = SubResource("Environment_h80wt")
 transform = Transform3D(-1, 4.371139e-08, -7.5710346e-08, 0, 0.8660254, 0.5, 8.742278e-08, 0.5, -0.8660254, 0, 2, -2)
 current = true
 fov = 45.0
-script = ExtResource("2_k33u3")
+script = ExtResource("1_2mudq")
 radius = -5.0
 swing_angle = 15.0
 
@@ -124,7 +114,6 @@ layout_mode = 2
 offset_transform_position = Vector2(0, 25)
 text = "Exit Game"
 
-<<<<<<< Updated upstream:UI/main_menu.tscn
 [node name="HostMenu" type="Control" parent="MenuLayer" unique_id=2134792524]
 visible = false
 layout_mode = 3
@@ -264,40 +253,14 @@ custom_maximum_size = Vector2(-1, 280)
 layout_mode = 2
 
 [node name="Principals_and_detention" parent="." unique_id=1521594237 instance=ExtResource("2_cafmx")]
-=======
-[node name="ConfirmLabel" type="Label" parent="MenuLayer/Menu/VBoxContainer" unique_id=467359538]
-layout_mode = 2
-text = "Confirm this character?"
-horizontal_alignment = 1
->>>>>>> Stashed changes:Scenes/UI/main_menu.tscn
 
 [node name="HBoxContainer" type="HBoxContainer" parent="MenuLayer/Menu/VBoxContainer" unique_id=1430049958]
 layout_mode = 2
 alignment = 1
 
-<<<<<<< Updated upstream:UI/main_menu.tscn
 [node name="GeneralSkeleton" parent="Female_Teen_1/R_ShapeKeys" parent_id_path=PackedInt32Array(2003905528, 525577855) index="0" unique_id=1944212941]
 bones/2/position = Vector3(0.0025670761, 0.49756137, -0.30457795)
 bones/18/rotation = Quaternion(-1.071021e-08, 8.380437e-17, -1.29754605e-14, 1)
-=======
-[node name="YesButton" type="Button" parent="MenuLayer/Menu/VBoxContainer/HBoxContainer" unique_id=1733781224]
-layout_mode = 2
-text = "Yes"
-
-[node name="NoButton" type="Button" parent="MenuLayer/Menu/VBoxContainer/HBoxContainer" unique_id=1205276261]
-layout_mode = 2
-text = "No"
-
-[node name="Female_Teen_1" parent="." unique_id=2003905528 groups=["selectable_characters"] instance=ExtResource("3_tcix6")]
-transform = Transform3D(-0.7, 0, -6.119594e-08, 0, 0.7, 0, 6.119594e-08, 0, -0.7, 1, -0.03, 0.35)
-script = ExtResource("4_jewm6")
-is_female = true
-
-[node name="GeneralSkeleton" parent="Female_Teen_1/R_ShapeKeys" parent_id_path=PackedInt32Array(2003905528, 706932800) index="0" unique_id=1370667887]
-bones/2/position = Vector3(0.0025670761, 0.49756137, -0.30457795)
-bones/2/rotation = Quaternion(2.682209e-07, 0, 0, 1)
-bones/18/rotation = Quaternion(0.0374658, -0.05939838, 0.0040426482, 0.99752283)
->>>>>>> Stashed changes:Scenes/UI/main_menu.tscn
 bones/19/rotation = Quaternion(0.093180835, 0.000119570046, 0.00023891364, 0.99564916)
 bones/20/rotation = Quaternion(0.093181096, 0.00034228075, 0.0002318154, 0.99564916)
 bones/23/rotation = Quaternion(0.48748106, 0.52661544, 0.52638143, -0.4560275)
@@ -347,25 +310,11 @@ bones/214/rotation = Quaternion(0.03222787, 0.76883984, -0.6374222, 0.03923926)
 bones/224/rotation = Quaternion(0.062766604, 0.74271846, -0.6635231, -0.06455036)
 bones/225/rotation = Quaternion(3.791776e-09, 1, 5.9604645e-08, 2.0224519e-08)
 
-<<<<<<< Updated upstream:UI/main_menu.tscn
 [node name="Female_Teen_2" parent="." unique_id=706364612 instance=ExtResource("6_bpm4f")]
 transform = Transform3D(-0.77, 0, -6.731554e-08, 0, 0.77, 0, 6.731554e-08, 0, -0.77, 7, -0.03, 3.13)
 script = ExtResource("4_mmlvu")
 
 [node name="GeneralSkeleton" parent="Female_Teen_2/R_ShapeKeys" parent_id_path=PackedInt32Array(706364612, 1712579569) index="0" unique_id=425371054]
-=======
-[node name="AnimationPlayer" parent="Female_Teen_1/R_ShapeKeys/GeneralSkeleton" index="9" unique_id=1150565599]
-"libraries/Gangnam Style" = ExtResource("5_ru8vt")
-"libraries/Hip Hop Dancing" = ExtResource("9_t2nhh")
-"libraries/Twist Dance" = ExtResource("7_ypsd1")
-
-[node name="Female_Teen_2" parent="." unique_id=706364612 groups=["selectable_characters"] instance=ExtResource("6_bpm4f")]
-transform = Transform3D(-0.77, 0, -6.731554e-08, 0, 0.77, 0, 6.731554e-08, 0, -0.77, 1, -0.05, 3.35)
-script = ExtResource("4_jewm6")
-is_female = true
-
-[node name="GeneralSkeleton" parent="Female_Teen_2/R_ShapeKeys" parent_id_path=PackedInt32Array(706364612, 573253953) index="0" unique_id=1325071276]
->>>>>>> Stashed changes:Scenes/UI/main_menu.tscn
 bones/2/position = Vector3(0.0025670761, 0.49756137, -0.30457795)
 bones/19/rotation = Quaternion(0.093180835, 0.000119570046, 0.00023891364, 0.99564916)
 bones/20/rotation = Quaternion(0.093181096, 0.00034228075, 0.0002318154, 0.99564916)
@@ -420,11 +369,7 @@ bones/225/rotation = Quaternion(3.791776e-09, 1, 5.9604645e-08, 2.0224519e-08)
 transform = Transform3D(-0.74, 0, -6.4692856e-08, 0, 0.74, 0, 6.4692856e-08, 0, -0.74, -1, -0.08, 0.35)
 script = ExtResource("4_jewm6")
 
-<<<<<<< Updated upstream:UI/main_menu.tscn
 [node name="GeneralSkeleton" parent="Male Teen Nerdy/R_ShapeKeys" parent_id_path=PackedInt32Array(415321715, 2090346216) index="0" unique_id=1362939462]
-=======
-[node name="GeneralSkeleton" parent="Male Teen Nerdy/R_ShapeKeys" parent_id_path=PackedInt32Array(415321715, 571593440) index="0" unique_id=847919517]
->>>>>>> Stashed changes:Scenes/UI/main_menu.tscn
 bones/2/position = Vector3(0.0027945386, 0.5416491, -0.3315659)
 bones/17/rotation = Quaternion(0.093180835, 0.000119570046, 0.00023891364, 0.99564916)
 bones/18/rotation = Quaternion(0.093181096, 0.00034228075, 0.0002318154, 0.99564916)
@@ -479,11 +424,7 @@ bones/205/rotation = Quaternion(3.791776e-09, 1, 5.9604645e-08, 2.0224519e-08)
 transform = Transform3D(-0.7600001, 0, 6.644132e-08, 0, 0.7600001, 0, -6.644132e-08, 0, -0.7600001, -1, -0.08, 3.35)
 script = ExtResource("4_jewm6")
 
-<<<<<<< Updated upstream:UI/main_menu.tscn
 [node name="GeneralSkeleton" parent="Male Teen White/R_ShapeKeys" parent_id_path=PackedInt32Array(2057843144, 1245642173) index="0" unique_id=1808946482]
-=======
-[node name="GeneralSkeleton" parent="Male Teen White/R_ShapeKeys" parent_id_path=PackedInt32Array(2057843144, 2128049243) index="0" unique_id=921462887]
->>>>>>> Stashed changes:Scenes/UI/main_menu.tscn
 bones/2/position = Vector3(0.0027945386, 0.5416491, -0.3315659)
 bones/2/rotation = Quaternion(2.682209e-07, 0, 0, 1)
 bones/16/rotation = Quaternion(-0.026573833, 0.025120975, 0.0009116011, 0.9993308)
