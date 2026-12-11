@@ -12,6 +12,8 @@
 [ext_resource type="PackedScene" uid="uid://ca8hfx3pu81w7" path="res://Scenes/player_spawner.tscn" id="10_uppob"]
 [ext_resource type="PackedScene" uid="uid://csjelqyxwv0d0" path="res://Scenes/Characters_3D/Teacher.tscn" id="11_teqqc"]
 [ext_resource type="PackedScene" uid="uid://crbacstqe327c" path="res://Scenes/Characters_3D/humanz_female_teacher.tscn" id="12_a250a"]
+[ext_resource type="Script" uid="uid://cn83ab0wf31sq" path="res://Scenes/minimap.gd" id="13_a250a"]
+[ext_resource type="Texture2D" uid="uid://dsqaxdebhlcvx" path="res://Assets/textures/minimap-frame.png" id="14_m4eou"]
 
 [sub_resource type="ProceduralSkyMaterial" id="ProceduralSkyMaterial_jt518"]
 sky_top_color = Color(0.6313726, 0.74509805, 1, 1)
@@ -87,3 +89,39 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 7.0257325, 0, 11.375719)
 
 [node name="Point_StudentReturnToDetention" type="Node3D" parent="NavigationRegion3D" unique_id=1079587304]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5.8005853, 0, 13.140597)
+
+[node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=2060738121]
+
+[node name="PanelContainer" type="PanelContainer" parent="CanvasLayer" unique_id=1742870701]
+anchors_preset = 1
+anchor_left = 1.0
+anchor_right = 1.0
+offset_left = -288.0
+offset_top = 32.0
+offset_right = -32.0
+offset_bottom = 288.0
+grow_horizontal = 0
+size_flags_horizontal = 3
+size_flags_vertical = 3
+
+[node name="SubViewportContainer" type="SubViewportContainer" parent="CanvasLayer/PanelContainer" unique_id=710451622]
+light_mask = 0
+layout_mode = 2
+stretch = true
+
+[node name="Minimap" type="SubViewport" parent="CanvasLayer/PanelContainer/SubViewportContainer" unique_id=2004037564 node_paths=PackedStringArray("overhead_camera")]
+handle_input_locally = false
+size = Vector2i(256, 256)
+render_target_update_mode = 4
+script = ExtResource("13_a250a")
+overhead_camera = NodePath("Camera3D")
+
+[node name="Camera3D" type="Camera3D" parent="CanvasLayer/PanelContainer/SubViewportContainer/Minimap" unique_id=68216916]
+transform = Transform3D(1, 0, 0, 0, -4.371139e-08, 1, 0, -1, -4.371139e-08, 0, 16.5, 0)
+projection = 1
+fov = 55.0
+size = 11.842
+
+[node name="TextureRect" type="TextureRect" parent="CanvasLayer/PanelContainer" unique_id=1382522930]
+layout_mode = 2
+texture = ExtResource("14_m4eou")

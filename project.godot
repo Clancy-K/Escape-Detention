@@ -39,6 +39,8 @@ enabled=PackedStringArray()
 
 teachers=""
 player="All instantiated players"
+chaseable_players=""
+local_player=""
 
 [input]
 
@@ -130,6 +132,8 @@ Sprint={
 
 [layer_names]
 
+3d_render/layer_1="Main"
+3d_render/layer_2="Minimap"
 3d_physics/layer_1="Normal things"
 3d_physics/layer_2="Players"
 3d_physics/layer_3="Doors"
