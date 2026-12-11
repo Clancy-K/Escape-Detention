@@ -1,7 +1,6 @@
 [gd_scene format=4 uid="uid://bgp3s1sm3jsbo"]
 
 [ext_resource type="PackedScene" uid="uid://c5mi1gb0pr3e4" path="res://Scenes/Props/walldoor.tscn" id="2_skf5d"]
-<<<<<<< Updated upstream
 [ext_resource type="Texture2D" uid="uid://cohw4u506b1c6" path="res://Assets/3D/StylooClassroomAssetPack GLTF & FBX/walls/GLB/floorpattern_Plane_1.png" id="3_3xgkn"]
 [ext_resource type="Texture2D" uid="uid://dskbrp10ct0g" path="res://Assets/3D/StylooClassroomAssetPack GLTF & FBX/walls/GLB/floorpattern_Plane.png" id="4_i4sdl"]
 [ext_resource type="PackedScene" uid="uid://br2fcao3jctw3" path="res://Assets/3D/StylooClassroomAssetPack GLTF & FBX/walls/GLB/wallwindow_003.glb" id="5_kiuai"]

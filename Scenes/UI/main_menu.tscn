@@ -1,15 +1,20 @@
 [gd_scene format=3 uid="uid://did5bw88jrnlc"]
 
-[ext_resource type="Script" uid="uid://bysvqfy6denjn" path="res://UI/menu_camera.gd" id="1_2mudq"]
+[ext_resource type="Script" uid="uid://bysvqfy6denjn" path="res://Scripts/UI/menu_camera.gd" id="1_2mudq"]
 [ext_resource type="PackedScene" uid="uid://pkcnmj4rkip7" path="res://Scenes/Rooms/principals_and_detention.tscn" id="2_cafmx"]
-[ext_resource type="Script" uid="uid://cjuot26shckd7" path="res://UI/menu_layer.gd" id="2_k0a0m"]
-[ext_resource type="PackedScene" uid="uid://dwdd3mixt1wpd" path="res://UI/settings_menu.tscn" id="3_2mudq"]
-[ext_resource type="Script" uid="uid://cu8iw8l40674k" path="res://UI/host_menu.gd" id="3_cafmx"]
+[ext_resource type="Script" uid="uid://cjuot26shckd7" path="res://Scripts/UI/menu_layer.gd" id="2_k0a0m"]
+[ext_resource type="PackedScene" uid="uid://dwdd3mixt1wpd" path="res://Scenes/UI/settings_menu.tscn" id="3_2mudq"]
+[ext_resource type="Script" uid="uid://cu8iw8l40674k" path="res://Scripts/UI/host_menu.gd" id="3_cafmx"]
 [ext_resource type="PackedScene" uid="uid://d2ifc3j433vh1" path="res://Scenes/Characters_3D/female_teen_1.tscn" id="3_tcix6"]
 [ext_resource type="Script" uid="uid://jkffk3qv3sba" path="res://Scripts/character_idle.gd" id="4_mmlvu"]
+[ext_resource type="PackedScene" uid="uid://buaxxm7s864m6" path="res://Scenes/Rooms/detention_room.tscn" id="1_k33u3"]
+[ext_resource type="Script" uid="uid://balw62j7eemk" path="res://Scripts/UI/selectable_character.gd" id="4_jewm6"]
+[ext_resource type="Script" uid="uid://dj5rmxr0yos08" path="res://Scripts/UI/character_select.gd" id="9_lrjdf"]
+[ext_resource type="Script" uid="uid://dlecj64ngy6s" path="res://Scripts/UI/selection_camera.gd" id="10_wqme5"]
+[ext_resource type="Script" uid="uid://jvjxft4qbu24" path="res://Scripts/UI/confirm_window.gd" id="11_jewm6"]
 [ext_resource type="PackedScene" uid="uid://pyuli6ctgi7q" path="res://Scenes/Characters_3D/female_teen_2.tscn" id="6_bpm4f"]
 [ext_resource type="PackedScene" uid="uid://8vwgvyp1w6qb" path="res://Scenes/Characters_3D/male_teen_nerdy.tscn" id="7_7137b"]
-[ext_resource type="AnimationLibrary" uid="uid://wgjvua5r2b1r" path="res://Assets/Animations/Twist Dance.fbx" id="7_ypsd1"]
+[ext_resource type="AnimationLibrary" uid="uid://bqlifcxbwdbd1" path="res://Assets/Animations/Twist Dance.fbx" id="7_ypsd1"]
 [ext_resource type="PackedScene" uid="uid://b7bmnx7pqufa8" path="res://Scenes/Characters_3D/male_teen_white.tscn" id="8_voib7"]
 
 [sub_resource type="ProceduralSkyMaterial" id="ProceduralSkyMaterial_6wh5v"]
@@ -38,7 +43,7 @@ environment = SubResource("Environment_h80wt")
 transform = Transform3D(-1, 4.371139e-08, -7.5710346e-08, 0, 0.8660254, 0.5, 8.742278e-08, 0.5, -0.8660254, 0, 2, -2)
 current = true
 fov = 45.0
-script = ExtResource("2_k33u3")
+script = ExtResource("1_2mudq")
 radius = -5.0
 swing_angle = 15.0
 

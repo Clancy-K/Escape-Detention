@@ -9,11 +9,15 @@
 [ext_resource type="PackedScene" uid="uid://cehx41rxrunc1" path="res://Assets/3D/StylooClassroomAssetPack GLTF & FBX/toilet/GLTF/toiletdoor.glb" id="7_grhpu"]
 [ext_resource type="PackedScene" uid="uid://cdbirmn3ckv1q" path="res://Assets/3D/StylooClassroomAssetPack GLTF & FBX/toilet/GLTF/toiletpartition.glb" id="8_e21ln"]
 [ext_resource type="PackedScene" uid="uid://dkhhhm8a6e6b7" path="res://Assets/3D/StylooClassroomAssetPack GLTF & FBX/toilet/GLTF/toiletpaper.glb" id="8_flhm7"]
-[ext_resource type="Script" uid="uid://yoe2kv5jtfbg" path="res://Scripts/Door2.gd" id="9_57iky"]
+[ext_resource type="Script" uid="uid://yoe2kv5jtfbg" path="res://Scripts/Props/Door2.gd" id="9_57iky"]
 [ext_resource type="PackedScene" uid="uid://b8aar6rdstl72" path="res://Assets/3D/StylooClassroomAssetPack GLTF & FBX/toilet/GLTF/toiletpartition_001.glb" id="9_xe5nw"]
 [ext_resource type="PackedScene" uid="uid://1qtw5ua74y0k" path="res://Assets/3D/StylooClassroomAssetPack GLTF & FBX/toilet/GLTF/toiletsink.glb" id="12_ef0av"]
 [ext_resource type="PackedScene" uid="uid://c0r0l4k854f8q" path="res://Assets/3D/StylooClassroomAssetPack GLTF & FBX/toilet/GLTF/toiletpipeforsink.glb" id="13_57iky"]
 [ext_resource type="PackedScene" uid="uid://n8efumex67mf" path="res://Assets/3D/StylooClassroomAssetPack GLTF & FBX/toilet/GLTF/toileturinal.glb" id="14_57iky"]
+[ext_resource type="PackedScene" uid="uid://cv5yy1kfhttrl" path="res://Scenes/Rooms/womens_bathroom.tscn" id="1_yxgjd"]
+[ext_resource type="PackedScene" uid="uid://dm52pox1y6e5m" path="res://Scenes/Rooms/mens_bathroom.tscn" id="2_if7rc"]
+[ext_resource type="PackedScene" uid="uid://cj6ht1ue257bx" path="res://Scenes/Rooms/hall_light.tscn" id="3_skfmx"]
+[ext_resource type="PackedScene" uid="uid://daqjhfylbkfna" path="res://Scenes/Rooms/hall_fill.tscn" id="4_j7mgj"]
 
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_lh4tc"]
 resource_name = "Plane.002"

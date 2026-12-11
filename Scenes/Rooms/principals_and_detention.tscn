@@ -18,6 +18,11 @@
 [ext_resource type="PackedScene" uid="uid://by5wbvnhll5nu" path="res://Assets/3D/StylooClassroomAssetPack GLTF & FBX/ArtRoom/glb/paintingreference_003.glb" id="16_mbcpn"]
 [ext_resource type="PackedScene" uid="uid://cwfdwwolar8tw" path="res://Assets/3D/StylooClassroomAssetPack GLTF & FBX/ArtRoom/glb/statue.glb" id="17_eawce"]
 [ext_resource type="PackedScene" uid="uid://85df5uqh1acr" path="res://Scenes/Props/desk_chair_out.tscn" id="18_vy0xe"]
+[ext_resource type="PackedScene" uid="uid://buaxxm7s864m6" path="res://Scenes/Rooms/detention_room.tscn" id="19_cgjq6"]
+[ext_resource type="PackedScene" uid="uid://id82m720gcww" path="res://Scenes/Rooms/wide_hall_side_lights.tscn" id="3_l2c5f"]
+[ext_resource type="PackedScene" uid="uid://d2n0576c873tp" path="res://Scenes/Rooms/wide_hall_no_light.tscn" id="4_j084f"]
+[ext_resource type="PackedScene" uid="uid://b50ieol2oynhb" path="res://Scenes/Rooms/principal_office.tscn" id="4_l2c5f"]
+[ext_resource type="PackedScene" uid="uid://d4kya0rkc5mlf" path="res://Scenes/Rooms/wide_hall_center_light.tscn" id="5_x5vxe"]
 
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_lh4tc"]
 resource_name = "Plane.002"
@@ -68,7 +73,7 @@ size = Vector3(6, 2, 10)
 
 [node name="Principals_and_detention" type="Node3D" unique_id=1521594237]
 
-[node name="Detention_room" parent="." unique_id=116928572 instance=ExtResource("1_cgjq6")]
+[node name="Detention_room" parent="." unique_id=116928572 instance=ExtResource("19_cgjq6")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 6, 0, 0)
 
 [node name="Principal_Office" parent="." unique_id=1494589060 instance=ExtResource("4_l2c5f")]
@@ -205,7 +210,7 @@ shape = SubResource("BoxShape3D_x4oa5")
 debug_color = Color(0.64893514, 0.8553165, 1.0541391e-06, 0.65882355)
 debug_fill = false
 
-[node name="Principals_Office" parent="." unique_id=1761355365 instance=ExtResource("1_cgjq6")]
+[node name="Principals_Office" parent="." unique_id=1761355365 instance=ExtResource("4_l2c5f")]
 transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, -3, 1, -2)
 
 [node name="floorpattern2" type="MeshInstance3D" parent="Principals_Office" unique_id=1140744218]
