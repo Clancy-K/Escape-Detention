@@ -4,15 +4,16 @@ importer="texture"
 type="CompressedTexture2D"
 uid="uid://cbrf8ql22lquh"
 path.s3tc="res://.godot/imported/floorpattern_001_planchelowpoly_color.png-d46966d6956dc824f6b8b5efc1f86799.s3tc.ctex"
+path.etc2="res://.godot/imported/floorpattern_001_planchelowpoly_color.png-d46966d6956dc824f6b8b5efc1f86799.etc2.ctex"
 metadata={
-"imported_formats": ["s3tc_bptc"],
+"imported_formats": ["s3tc_bptc", "etc2_astc"],
 "vram_texture": true
 }
 
 [deps]
 
 source_file="res://Assets/3D/StylooClassroomAssetPack GLTF & FBX/walls/GLB/floorpattern_001_planchelowpoly_color.png"
-dest_files=["res://.godot/imported/floorpattern_001_planchelowpoly_color.png-d46966d6956dc824f6b8b5efc1f86799.s3tc.ctex"]
+dest_files=["res://.godot/imported/floorpattern_001_planchelowpoly_color.png-d46966d6956dc824f6b8b5efc1f86799.s3tc.ctex", "res://.godot/imported/floorpattern_001_planchelowpoly_color.png-d46966d6956dc824f6b8b5efc1f86799.etc2.ctex"]
 
 [params]
 

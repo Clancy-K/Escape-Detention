@@ -4,15 +4,16 @@ importer="texture"
 type="CompressedTexture2D"
 uid="uid://c1e3dhkm5cnf2"
 path.s3tc="res://.godot/imported/Male Teen_TexturesCom_Fabric_Wool4_1K_normal.png-c544fbc71dfc5ed33f88eb883b1e52ec.s3tc.ctex"
+path.etc2="res://.godot/imported/Male Teen_TexturesCom_Fabric_Wool4_1K_normal.png-c544fbc71dfc5ed33f88eb883b1e52ec.etc2.ctex"
 metadata={
-"imported_formats": ["s3tc_bptc"],
+"imported_formats": ["s3tc_bptc", "etc2_astc"],
 "vram_texture": true
 }
 
 [deps]
 
 source_file="res://Assets/3D/Models/Humanz - Male/Male Teen_TexturesCom_Fabric_Wool4_1K_normal.png"
-dest_files=["res://.godot/imported/Male Teen_TexturesCom_Fabric_Wool4_1K_normal.png-c544fbc71dfc5ed33f88eb883b1e52ec.s3tc.ctex"]
+dest_files=["res://.godot/imported/Male Teen_TexturesCom_Fabric_Wool4_1K_normal.png-c544fbc71dfc5ed33f88eb883b1e52ec.s3tc.ctex", "res://.godot/imported/Male Teen_TexturesCom_Fabric_Wool4_1K_normal.png-c544fbc71dfc5ed33f88eb883b1e52ec.etc2.ctex"]
 
 [params]
 

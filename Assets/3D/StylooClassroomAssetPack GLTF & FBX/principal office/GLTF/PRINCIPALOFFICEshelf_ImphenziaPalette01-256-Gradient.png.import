@@ -4,15 +4,16 @@ importer="texture"
 type="CompressedTexture2D"
 uid="uid://bsxc652j3oyct"
 path.s3tc="res://.godot/imported/PRINCIPALOFFICEshelf_ImphenziaPalette01-256-Gradient.png-cc3c544bd664f41a27c2d8cf2a63d367.s3tc.ctex"
+path.etc2="res://.godot/imported/PRINCIPALOFFICEshelf_ImphenziaPalette01-256-Gradient.png-cc3c544bd664f41a27c2d8cf2a63d367.etc2.ctex"
 metadata={
-"imported_formats": ["s3tc_bptc"],
+"imported_formats": ["s3tc_bptc", "etc2_astc"],
 "vram_texture": true
 }
 
 [deps]
 
 source_file="res://Assets/3D/StylooClassroomAssetPack GLTF & FBX/principal office/GLTF/PRINCIPALOFFICEshelf_ImphenziaPalette01-256-Gradient.png"
-dest_files=["res://.godot/imported/PRINCIPALOFFICEshelf_ImphenziaPalette01-256-Gradient.png-cc3c544bd664f41a27c2d8cf2a63d367.s3tc.ctex"]
+dest_files=["res://.godot/imported/PRINCIPALOFFICEshelf_ImphenziaPalette01-256-Gradient.png-cc3c544bd664f41a27c2d8cf2a63d367.s3tc.ctex", "res://.godot/imported/PRINCIPALOFFICEshelf_ImphenziaPalette01-256-Gradient.png-cc3c544bd664f41a27c2d8cf2a63d367.etc2.ctex"]
 
 [params]
 

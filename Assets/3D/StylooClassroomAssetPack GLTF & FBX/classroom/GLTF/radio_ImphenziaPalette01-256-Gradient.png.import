@@ -4,15 +4,16 @@ importer="texture"
 type="CompressedTexture2D"
 uid="uid://qbrpam8wycxn"
 path.s3tc="res://.godot/imported/radio_ImphenziaPalette01-256-Gradient.png-170697863a5c4f4e9f32589a88ebd7ff.s3tc.ctex"
+path.etc2="res://.godot/imported/radio_ImphenziaPalette01-256-Gradient.png-170697863a5c4f4e9f32589a88ebd7ff.etc2.ctex"
 metadata={
-"imported_formats": ["s3tc_bptc"],
+"imported_formats": ["s3tc_bptc", "etc2_astc"],
 "vram_texture": true
 }
 
 [deps]
 
 source_file="res://Assets/3D/StylooClassroomAssetPack GLTF & FBX/classroom/GLTF/radio_ImphenziaPalette01-256-Gradient.png"
-dest_files=["res://.godot/imported/radio_ImphenziaPalette01-256-Gradient.png-170697863a5c4f4e9f32589a88ebd7ff.s3tc.ctex"]
+dest_files=["res://.godot/imported/radio_ImphenziaPalette01-256-Gradient.png-170697863a5c4f4e9f32589a88ebd7ff.s3tc.ctex", "res://.godot/imported/radio_ImphenziaPalette01-256-Gradient.png-170697863a5c4f4e9f32589a88ebd7ff.etc2.ctex"]
 
 [params]
 

@@ -4,15 +4,16 @@ importer="texture"
 type="CompressedTexture2D"
 uid="uid://bm2kw2qrhow5g"
 path.s3tc="res://.godot/imported/window_window_color.png-89ee845cd9a7291f61366458dfa7d723.s3tc.ctex"
+path.etc2="res://.godot/imported/window_window_color.png-89ee845cd9a7291f61366458dfa7d723.etc2.ctex"
 metadata={
-"imported_formats": ["s3tc_bptc"],
+"imported_formats": ["s3tc_bptc", "etc2_astc"],
 "vram_texture": true
 }
 
 [deps]
 
 source_file="res://Assets/3D/StylooClassroomAssetPack GLTF & FBX/walls/GLB/window_window_color.png"
-dest_files=["res://.godot/imported/window_window_color.png-89ee845cd9a7291f61366458dfa7d723.s3tc.ctex"]
+dest_files=["res://.godot/imported/window_window_color.png-89ee845cd9a7291f61366458dfa7d723.s3tc.ctex", "res://.godot/imported/window_window_color.png-89ee845cd9a7291f61366458dfa7d723.etc2.ctex"]
 
 [params]
 

@@ -4,15 +4,16 @@ importer="texture"
 type="CompressedTexture2D"
 uid="uid://bmodc8g7irink"
 path.s3tc="res://.godot/imported/checkerboard-marble-floor-2k.jpg-de6474a43ef8957b497278d9acf5f9dd.s3tc.ctex"
+path.etc2="res://.godot/imported/checkerboard-marble-floor-2k.jpg-de6474a43ef8957b497278d9acf5f9dd.etc2.ctex"
 metadata={
-"imported_formats": ["s3tc_bptc"],
+"imported_formats": ["s3tc_bptc", "etc2_astc"],
 "vram_texture": true
 }
 
 [deps]
 
 source_file="res://Assets/3D/StylooClassroomAssetPack GLTF & FBX/walls/GLB/checkerboard-marble-floor-2k.jpg"
-dest_files=["res://.godot/imported/checkerboard-marble-floor-2k.jpg-de6474a43ef8957b497278d9acf5f9dd.s3tc.ctex"]
+dest_files=["res://.godot/imported/checkerboard-marble-floor-2k.jpg-de6474a43ef8957b497278d9acf5f9dd.s3tc.ctex", "res://.godot/imported/checkerboard-marble-floor-2k.jpg-de6474a43ef8957b497278d9acf5f9dd.etc2.ctex"]
 
 [params]
 

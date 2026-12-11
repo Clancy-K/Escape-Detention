@@ -4,15 +4,16 @@ importer="texture"
 type="CompressedTexture2D"
 uid="uid://bep2auj63nfed"
 path.s3tc="res://.godot/imported/Female_Teen_1_T-shirt_roughness.png-3bdbb8d08ffd48ef5c0a95a8f9408715.s3tc.ctex"
+path.etc2="res://.godot/imported/Female_Teen_1_T-shirt_roughness.png-3bdbb8d08ffd48ef5c0a95a8f9408715.etc2.ctex"
 metadata={
-"imported_formats": ["s3tc_bptc"],
+"imported_formats": ["s3tc_bptc", "etc2_astc"],
 "vram_texture": true
 }
 
 [deps]
 
 source_file="res://Assets/3D/Models/Humanz - Female/Female_Teen_1_T-shirt_roughness.png"
-dest_files=["res://.godot/imported/Female_Teen_1_T-shirt_roughness.png-3bdbb8d08ffd48ef5c0a95a8f9408715.s3tc.ctex"]
+dest_files=["res://.godot/imported/Female_Teen_1_T-shirt_roughness.png-3bdbb8d08ffd48ef5c0a95a8f9408715.s3tc.ctex", "res://.godot/imported/Female_Teen_1_T-shirt_roughness.png-3bdbb8d08ffd48ef5c0a95a8f9408715.etc2.ctex"]
 
 [params]
 

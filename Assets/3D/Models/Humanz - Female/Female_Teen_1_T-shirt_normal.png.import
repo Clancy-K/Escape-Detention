@@ -4,15 +4,16 @@ importer="texture"
 type="CompressedTexture2D"
 uid="uid://5aekr3j6lafk"
 path.s3tc="res://.godot/imported/Female_Teen_1_T-shirt_normal.png-c668d3eb2d8115c0855f29f472563bfb.s3tc.ctex"
+path.etc2="res://.godot/imported/Female_Teen_1_T-shirt_normal.png-c668d3eb2d8115c0855f29f472563bfb.etc2.ctex"
 metadata={
-"imported_formats": ["s3tc_bptc"],
+"imported_formats": ["s3tc_bptc", "etc2_astc"],
 "vram_texture": true
 }
 
 [deps]
 
 source_file="res://Assets/3D/Models/Humanz - Female/Female_Teen_1_T-shirt_normal.png"
-dest_files=["res://.godot/imported/Female_Teen_1_T-shirt_normal.png-c668d3eb2d8115c0855f29f472563bfb.s3tc.ctex"]
+dest_files=["res://.godot/imported/Female_Teen_1_T-shirt_normal.png-c668d3eb2d8115c0855f29f472563bfb.s3tc.ctex", "res://.godot/imported/Female_Teen_1_T-shirt_normal.png-c668d3eb2d8115c0855f29f472563bfb.etc2.ctex"]
 
 [params]
 

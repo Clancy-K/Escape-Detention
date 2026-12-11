@@ -4,15 +4,16 @@ importer="texture"
 type="CompressedTexture2D"
 uid="uid://b1vvkev3d7o3"
 path.s3tc="res://.godot/imported/door_doorfinal_normal.png-63f95717a2c5ca2b72114366b145c67c.s3tc.ctex"
+path.etc2="res://.godot/imported/door_doorfinal_normal.png-63f95717a2c5ca2b72114366b145c67c.etc2.ctex"
 metadata={
-"imported_formats": ["s3tc_bptc"],
+"imported_formats": ["s3tc_bptc", "etc2_astc"],
 "vram_texture": true
 }
 
 [deps]
 
 source_file="res://Assets/3D/StylooClassroomAssetPack GLTF & FBX/walls/GLB/door_doorfinal_normal.png"
-dest_files=["res://.godot/imported/door_doorfinal_normal.png-63f95717a2c5ca2b72114366b145c67c.s3tc.ctex"]
+dest_files=["res://.godot/imported/door_doorfinal_normal.png-63f95717a2c5ca2b72114366b145c67c.s3tc.ctex", "res://.godot/imported/door_doorfinal_normal.png-63f95717a2c5ca2b72114366b145c67c.etc2.ctex"]
 
 [params]
 

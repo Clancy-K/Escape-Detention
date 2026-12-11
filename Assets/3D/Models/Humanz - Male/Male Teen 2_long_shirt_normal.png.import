@@ -4,15 +4,16 @@ importer="texture"
 type="CompressedTexture2D"
 uid="uid://b4swk5qviup3e"
 path.s3tc="res://.godot/imported/Male Teen 2_long_shirt_normal.png-30c0fd74e084414c2072705f3f17faf8.s3tc.ctex"
+path.etc2="res://.godot/imported/Male Teen 2_long_shirt_normal.png-30c0fd74e084414c2072705f3f17faf8.etc2.ctex"
 metadata={
-"imported_formats": ["s3tc_bptc"],
+"imported_formats": ["s3tc_bptc", "etc2_astc"],
 "vram_texture": true
 }
 
 [deps]
 
 source_file="res://Assets/3D/Models/Humanz - Male/Male Teen 2_long_shirt_normal.png"
-dest_files=["res://.godot/imported/Male Teen 2_long_shirt_normal.png-30c0fd74e084414c2072705f3f17faf8.s3tc.ctex"]
+dest_files=["res://.godot/imported/Male Teen 2_long_shirt_normal.png-30c0fd74e084414c2072705f3f17faf8.s3tc.ctex", "res://.godot/imported/Male Teen 2_long_shirt_normal.png-30c0fd74e084414c2072705f3f17faf8.etc2.ctex"]
 
 [params]
 

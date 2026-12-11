@@ -4,15 +4,16 @@ importer="texture"
 type="CompressedTexture2D"
 uid="uid://3xm1bg3gdigj"
 path.s3tc="res://.godot/imported/toiletsoap_001_ImphenziaPalette01-256-Gradient.png-218dbd57ebb68a47b4b949fb4f8111a5.s3tc.ctex"
+path.etc2="res://.godot/imported/toiletsoap_001_ImphenziaPalette01-256-Gradient.png-218dbd57ebb68a47b4b949fb4f8111a5.etc2.ctex"
 metadata={
-"imported_formats": ["s3tc_bptc"],
+"imported_formats": ["s3tc_bptc", "etc2_astc"],
 "vram_texture": true
 }
 
 [deps]
 
 source_file="res://Assets/3D/StylooClassroomAssetPack GLTF & FBX/toilet/GLTF/toiletsoap_001_ImphenziaPalette01-256-Gradient.png"
-dest_files=["res://.godot/imported/toiletsoap_001_ImphenziaPalette01-256-Gradient.png-218dbd57ebb68a47b4b949fb4f8111a5.s3tc.ctex"]
+dest_files=["res://.godot/imported/toiletsoap_001_ImphenziaPalette01-256-Gradient.png-218dbd57ebb68a47b4b949fb4f8111a5.s3tc.ctex", "res://.godot/imported/toiletsoap_001_ImphenziaPalette01-256-Gradient.png-218dbd57ebb68a47b4b949fb4f8111a5.etc2.ctex"]
 
 [params]
 

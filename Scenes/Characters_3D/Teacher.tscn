@@ -68,7 +68,7 @@ mesh = SubResource("QuadMesh_jqvsc")
 
 [node name="SFXPlayer" type="AudioStreamPlayer3D" parent="." unique_id=304522064]
 attenuation_model = 2
-volume_db = -15.0
+bus = &"Steps"
 
 [node name="SFXAnimations" type="AnimationPlayer" parent="." unique_id=1563780015]
 libraries/ = ExtResource("2_5c3i4")
@@ -76,7 +76,6 @@ libraries/ = ExtResource("2_5c3i4")
 [node name="AlertPlayer" type="AudioStreamPlayer3D" parent="." unique_id=434751030]
 stream = ExtResource("3_jqvsc")
 attenuation_model = 3
-volume_db = 6.0
-max_db = 6.0
+bus = &"Alert"
 
 [connection signal="timeout" from="GiveUpTimer" to="." method="_on_give_up_timer_timeout"]

@@ -4,3 +4,6 @@
 **.DS_Store
 # *.import
 # **/*.import
+
+# Ignore exports
+Export/

@@ -4,15 +4,16 @@ importer="texture"
 type="CompressedTexture2D"
 uid="uid://8uup756exibo"
 path.s3tc="res://.godot/imported/Female_Teen_1_TexturesCom_Fabric_Flannel4_1K_normal.png-906257103841beffea68ec55da9f9fb2.s3tc.ctex"
+path.etc2="res://.godot/imported/Female_Teen_1_TexturesCom_Fabric_Flannel4_1K_normal.png-906257103841beffea68ec55da9f9fb2.etc2.ctex"
 metadata={
-"imported_formats": ["s3tc_bptc"],
+"imported_formats": ["s3tc_bptc", "etc2_astc"],
 "vram_texture": true
 }
 
 [deps]
 
 source_file="res://Assets/3D/Models/Humanz - Female/Female_Teen_1_TexturesCom_Fabric_Flannel4_1K_normal.png"
-dest_files=["res://.godot/imported/Female_Teen_1_TexturesCom_Fabric_Flannel4_1K_normal.png-906257103841beffea68ec55da9f9fb2.s3tc.ctex"]
+dest_files=["res://.godot/imported/Female_Teen_1_TexturesCom_Fabric_Flannel4_1K_normal.png-906257103841beffea68ec55da9f9fb2.s3tc.ctex", "res://.godot/imported/Female_Teen_1_TexturesCom_Fabric_Flannel4_1K_normal.png-906257103841beffea68ec55da9f9fb2.etc2.ctex"]
 
 [params]
 

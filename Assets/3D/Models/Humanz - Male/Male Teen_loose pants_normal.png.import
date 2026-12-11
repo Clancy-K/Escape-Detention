@@ -4,15 +4,16 @@ importer="texture"
 type="CompressedTexture2D"
 uid="uid://bi4u7ga86xkia"
 path.s3tc="res://.godot/imported/Male Teen_loose pants_normal.png-9f86017f2d18894a7def0d021fc7f229.s3tc.ctex"
+path.etc2="res://.godot/imported/Male Teen_loose pants_normal.png-9f86017f2d18894a7def0d021fc7f229.etc2.ctex"
 metadata={
-"imported_formats": ["s3tc_bptc"],
+"imported_formats": ["s3tc_bptc", "etc2_astc"],
 "vram_texture": true
 }
 
 [deps]
 
 source_file="res://Assets/3D/Models/Humanz - Male/Male Teen_loose pants_normal.png"
-dest_files=["res://.godot/imported/Male Teen_loose pants_normal.png-9f86017f2d18894a7def0d021fc7f229.s3tc.ctex"]
+dest_files=["res://.godot/imported/Male Teen_loose pants_normal.png-9f86017f2d18894a7def0d021fc7f229.s3tc.ctex", "res://.godot/imported/Male Teen_loose pants_normal.png-9f86017f2d18894a7def0d021fc7f229.etc2.ctex"]
 
 [params]
 

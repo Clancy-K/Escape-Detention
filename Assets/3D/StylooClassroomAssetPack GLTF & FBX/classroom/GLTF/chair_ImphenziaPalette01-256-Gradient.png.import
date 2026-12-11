@@ -4,15 +4,16 @@ importer="texture"
 type="CompressedTexture2D"
 uid="uid://t8a178xp4ct7"
 path.s3tc="res://.godot/imported/chair_ImphenziaPalette01-256-Gradient.png-fa3e139cdf0f9799eb8b411cdb338c75.s3tc.ctex"
+path.etc2="res://.godot/imported/chair_ImphenziaPalette01-256-Gradient.png-fa3e139cdf0f9799eb8b411cdb338c75.etc2.ctex"
 metadata={
-"imported_formats": ["s3tc_bptc"],
+"imported_formats": ["s3tc_bptc", "etc2_astc"],
 "vram_texture": true
 }
 
 [deps]
 
 source_file="res://Assets/3D/StylooClassroomAssetPack GLTF & FBX/classroom/GLTF/chair_ImphenziaPalette01-256-Gradient.png"
-dest_files=["res://.godot/imported/chair_ImphenziaPalette01-256-Gradient.png-fa3e139cdf0f9799eb8b411cdb338c75.s3tc.ctex"]
+dest_files=["res://.godot/imported/chair_ImphenziaPalette01-256-Gradient.png-fa3e139cdf0f9799eb8b411cdb338c75.s3tc.ctex", "res://.godot/imported/chair_ImphenziaPalette01-256-Gradient.png-fa3e139cdf0f9799eb8b411cdb338c75.etc2.ctex"]
 
 [params]
 

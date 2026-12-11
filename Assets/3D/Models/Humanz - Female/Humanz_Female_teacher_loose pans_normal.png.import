@@ -4,15 +4,16 @@ importer="texture"
 type="CompressedTexture2D"
 uid="uid://ylex3v8jw5h8"
 path.s3tc="res://.godot/imported/Humanz_Female_teacher_loose pans_normal.png-07d50ff79fae019d70bf0c76001f9897.s3tc.ctex"
+path.etc2="res://.godot/imported/Humanz_Female_teacher_loose pans_normal.png-07d50ff79fae019d70bf0c76001f9897.etc2.ctex"
 metadata={
-"imported_formats": ["s3tc_bptc"],
+"imported_formats": ["s3tc_bptc", "etc2_astc"],
 "vram_texture": true
 }
 
 [deps]
 
 source_file="res://Assets/3D/Models/Humanz - Female/Humanz_Female_teacher_loose pans_normal.png"
-dest_files=["res://.godot/imported/Humanz_Female_teacher_loose pans_normal.png-07d50ff79fae019d70bf0c76001f9897.s3tc.ctex"]
+dest_files=["res://.godot/imported/Humanz_Female_teacher_loose pans_normal.png-07d50ff79fae019d70bf0c76001f9897.s3tc.ctex", "res://.godot/imported/Humanz_Female_teacher_loose pans_normal.png-07d50ff79fae019d70bf0c76001f9897.etc2.ctex"]
 
 [params]
 

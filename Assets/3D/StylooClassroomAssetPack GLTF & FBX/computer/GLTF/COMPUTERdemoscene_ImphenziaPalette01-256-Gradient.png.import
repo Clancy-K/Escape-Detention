@@ -4,15 +4,16 @@ importer="texture"
 type="CompressedTexture2D"
 uid="uid://bpavdkwt136jh"
 path.s3tc="res://.godot/imported/COMPUTERdemoscene_ImphenziaPalette01-256-Gradient.png-dac6f4435496579af32ea6d284b3c97b.s3tc.ctex"
+path.etc2="res://.godot/imported/COMPUTERdemoscene_ImphenziaPalette01-256-Gradient.png-dac6f4435496579af32ea6d284b3c97b.etc2.ctex"
 metadata={
-"imported_formats": ["s3tc_bptc"],
+"imported_formats": ["s3tc_bptc", "etc2_astc"],
 "vram_texture": true
 }
 
 [deps]
 
 source_file="res://Assets/3D/StylooClassroomAssetPack GLTF & FBX/computer/GLTF/COMPUTERdemoscene_ImphenziaPalette01-256-Gradient.png"
-dest_files=["res://.godot/imported/COMPUTERdemoscene_ImphenziaPalette01-256-Gradient.png-dac6f4435496579af32ea6d284b3c97b.s3tc.ctex"]
+dest_files=["res://.godot/imported/COMPUTERdemoscene_ImphenziaPalette01-256-Gradient.png-dac6f4435496579af32ea6d284b3c97b.s3tc.ctex", "res://.godot/imported/COMPUTERdemoscene_ImphenziaPalette01-256-Gradient.png-dac6f4435496579af32ea6d284b3c97b.etc2.ctex"]
 
 [params]
 

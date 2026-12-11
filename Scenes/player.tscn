@@ -81,7 +81,7 @@ mesh = SubResource("QuadMesh_6t5aa")
 
 [node name="SFXPlayer" type="AudioStreamPlayer3D" parent="." unique_id=1710908803]
 attenuation_model = 2
-volume_db = -15.0
+bus = &"Steps"
 
 [node name="SFXAnimations" type="AnimationPlayer" parent="." unique_id=1594037527]
 libraries/ = ExtResource("5_fkybt")

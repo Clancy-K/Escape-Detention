@@ -4,15 +4,16 @@ importer="texture"
 type="CompressedTexture2D"
 uid="uid://dskbrp10ct0g"
 path.s3tc="res://.godot/imported/floorpattern_Plane.png-4384e9b32f3fae87ca008a6f0723ad1b.s3tc.ctex"
+path.etc2="res://.godot/imported/floorpattern_Plane.png-4384e9b32f3fae87ca008a6f0723ad1b.etc2.ctex"
 metadata={
-"imported_formats": ["s3tc_bptc"],
+"imported_formats": ["s3tc_bptc", "etc2_astc"],
 "vram_texture": true
 }
 
 [deps]
 
 source_file="res://Assets/3D/StylooClassroomAssetPack GLTF & FBX/walls/GLB/floorpattern_Plane.png"
-dest_files=["res://.godot/imported/floorpattern_Plane.png-4384e9b32f3fae87ca008a6f0723ad1b.s3tc.ctex"]
+dest_files=["res://.godot/imported/floorpattern_Plane.png-4384e9b32f3fae87ca008a6f0723ad1b.s3tc.ctex", "res://.godot/imported/floorpattern_Plane.png-4384e9b32f3fae87ca008a6f0723ad1b.etc2.ctex"]
 
 [params]
 

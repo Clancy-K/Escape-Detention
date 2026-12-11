@@ -4,15 +4,16 @@ importer="texture"
 type="CompressedTexture2D"
 uid="uid://bqgoq8dg7na3r"
 path.s3tc="res://.godot/imported/PRINCIPALOFFICEdemoscene_0.png-c5801e371a067db997cfc65620eb0dce.s3tc.ctex"
+path.etc2="res://.godot/imported/PRINCIPALOFFICEdemoscene_0.png-c5801e371a067db997cfc65620eb0dce.etc2.ctex"
 metadata={
-"imported_formats": ["s3tc_bptc"],
+"imported_formats": ["s3tc_bptc", "etc2_astc"],
 "vram_texture": true
 }
 
 [deps]
 
 source_file="res://Assets/3D/StylooClassroomAssetPack GLTF & FBX/principal office/GLTF/PRINCIPALOFFICEdemoscene_0.png"
-dest_files=["res://.godot/imported/PRINCIPALOFFICEdemoscene_0.png-c5801e371a067db997cfc65620eb0dce.s3tc.ctex"]
+dest_files=["res://.godot/imported/PRINCIPALOFFICEdemoscene_0.png-c5801e371a067db997cfc65620eb0dce.s3tc.ctex", "res://.godot/imported/PRINCIPALOFFICEdemoscene_0.png-c5801e371a067db997cfc65620eb0dce.etc2.ctex"]
 
 [params]
 

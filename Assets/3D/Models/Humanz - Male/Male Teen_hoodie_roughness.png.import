@@ -4,15 +4,16 @@ importer="texture"
 type="CompressedTexture2D"
 uid="uid://y0qyjsp0btj7"
 path.s3tc="res://.godot/imported/Male Teen_hoodie_roughness.png-b0ed01cc28fdd6a349ed0f777fa29936.s3tc.ctex"
+path.etc2="res://.godot/imported/Male Teen_hoodie_roughness.png-b0ed01cc28fdd6a349ed0f777fa29936.etc2.ctex"
 metadata={
-"imported_formats": ["s3tc_bptc"],
+"imported_formats": ["s3tc_bptc", "etc2_astc"],
 "vram_texture": true
 }
 
 [deps]
 
 source_file="res://Assets/3D/Models/Humanz - Male/Male Teen_hoodie_roughness.png"
-dest_files=["res://.godot/imported/Male Teen_hoodie_roughness.png-b0ed01cc28fdd6a349ed0f777fa29936.s3tc.ctex"]
+dest_files=["res://.godot/imported/Male Teen_hoodie_roughness.png-b0ed01cc28fdd6a349ed0f777fa29936.s3tc.ctex", "res://.godot/imported/Male Teen_hoodie_roughness.png-b0ed01cc28fdd6a349ed0f777fa29936.etc2.ctex"]
 
 [params]
 

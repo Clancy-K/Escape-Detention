@@ -4,15 +4,16 @@ importer="texture"
 type="CompressedTexture2D"
 uid="uid://dkew6y43j5drn"
 path.s3tc="res://.godot/imported/CHEMISTRYsolarsystem_9_ImphenziaPalette01-256-Gradient.png-5562627002d4ae5bbde3fe110d1210de.s3tc.ctex"
+path.etc2="res://.godot/imported/CHEMISTRYsolarsystem_9_ImphenziaPalette01-256-Gradient.png-5562627002d4ae5bbde3fe110d1210de.etc2.ctex"
 metadata={
-"imported_formats": ["s3tc_bptc"],
+"imported_formats": ["s3tc_bptc", "etc2_astc"],
 "vram_texture": true
 }
 
 [deps]
 
 source_file="res://Assets/3D/StylooClassroomAssetPack GLTF & FBX/chemestry lab/GLTF/CHEMISTRYsolarsystem_9_ImphenziaPalette01-256-Gradient.png"
-dest_files=["res://.godot/imported/CHEMISTRYsolarsystem_9_ImphenziaPalette01-256-Gradient.png-5562627002d4ae5bbde3fe110d1210de.s3tc.ctex"]
+dest_files=["res://.godot/imported/CHEMISTRYsolarsystem_9_ImphenziaPalette01-256-Gradient.png-5562627002d4ae5bbde3fe110d1210de.s3tc.ctex", "res://.godot/imported/CHEMISTRYsolarsystem_9_ImphenziaPalette01-256-Gradient.png-5562627002d4ae5bbde3fe110d1210de.etc2.ctex"]
 
 [params]
 

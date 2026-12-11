@@ -4,15 +4,16 @@ importer="texture"
 type="CompressedTexture2D"
 uid="uid://dwndqk0p1lgi0"
 path.s3tc="res://.godot/imported/Male Teacher_TexturesCom_Fabric_Cotton_1K_normal.png-92d543c51bfe06d18f49c50c7aa9dbc9.s3tc.ctex"
+path.etc2="res://.godot/imported/Male Teacher_TexturesCom_Fabric_Cotton_1K_normal.png-92d543c51bfe06d18f49c50c7aa9dbc9.etc2.ctex"
 metadata={
-"imported_formats": ["s3tc_bptc"],
+"imported_formats": ["s3tc_bptc", "etc2_astc"],
 "vram_texture": true
 }
 
 [deps]
 
 source_file="res://Assets/3D/Models/Humanz - Male/Male Teacher_TexturesCom_Fabric_Cotton_1K_normal.png"
-dest_files=["res://.godot/imported/Male Teacher_TexturesCom_Fabric_Cotton_1K_normal.png-92d543c51bfe06d18f49c50c7aa9dbc9.s3tc.ctex"]
+dest_files=["res://.godot/imported/Male Teacher_TexturesCom_Fabric_Cotton_1K_normal.png-92d543c51bfe06d18f49c50c7aa9dbc9.s3tc.ctex", "res://.godot/imported/Male Teacher_TexturesCom_Fabric_Cotton_1K_normal.png-92d543c51bfe06d18f49c50c7aa9dbc9.etc2.ctex"]
 
 [params]
 

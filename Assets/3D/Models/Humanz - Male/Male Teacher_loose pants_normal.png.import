@@ -4,15 +4,16 @@ importer="texture"
 type="CompressedTexture2D"
 uid="uid://brb2l3e2a1urb"
 path.s3tc="res://.godot/imported/Male Teacher_loose pants_normal.png-508fa8fb0331c0c773d0fe70d4f5c279.s3tc.ctex"
+path.etc2="res://.godot/imported/Male Teacher_loose pants_normal.png-508fa8fb0331c0c773d0fe70d4f5c279.etc2.ctex"
 metadata={
-"imported_formats": ["s3tc_bptc"],
+"imported_formats": ["s3tc_bptc", "etc2_astc"],
 "vram_texture": true
 }
 
 [deps]
 
 source_file="res://Assets/3D/Models/Humanz - Male/Male Teacher_loose pants_normal.png"
-dest_files=["res://.godot/imported/Male Teacher_loose pants_normal.png-508fa8fb0331c0c773d0fe70d4f5c279.s3tc.ctex"]
+dest_files=["res://.godot/imported/Male Teacher_loose pants_normal.png-508fa8fb0331c0c773d0fe70d4f5c279.s3tc.ctex", "res://.godot/imported/Male Teacher_loose pants_normal.png-508fa8fb0331c0c773d0fe70d4f5c279.etc2.ctex"]
 
 [params]
 

@@ -4,15 +4,16 @@ importer="texture"
 type="CompressedTexture2D"
 uid="uid://bmu2otnxwswv"
 path.s3tc="res://.godot/imported/PRINCIPALOFFICEpenholder_ImphenziaPalette01-256-Gradient.png-bd0628b1ba35765901e8241145a0de62.s3tc.ctex"
+path.etc2="res://.godot/imported/PRINCIPALOFFICEpenholder_ImphenziaPalette01-256-Gradient.png-bd0628b1ba35765901e8241145a0de62.etc2.ctex"
 metadata={
-"imported_formats": ["s3tc_bptc"],
+"imported_formats": ["s3tc_bptc", "etc2_astc"],
 "vram_texture": true
 }
 
 [deps]
 
 source_file="res://Assets/3D/StylooClassroomAssetPack GLTF & FBX/principal office/GLTF/PRINCIPALOFFICEpenholder_ImphenziaPalette01-256-Gradient.png"
-dest_files=["res://.godot/imported/PRINCIPALOFFICEpenholder_ImphenziaPalette01-256-Gradient.png-bd0628b1ba35765901e8241145a0de62.s3tc.ctex"]
+dest_files=["res://.godot/imported/PRINCIPALOFFICEpenholder_ImphenziaPalette01-256-Gradient.png-bd0628b1ba35765901e8241145a0de62.s3tc.ctex", "res://.godot/imported/PRINCIPALOFFICEpenholder_ImphenziaPalette01-256-Gradient.png-bd0628b1ba35765901e8241145a0de62.etc2.ctex"]
 
 [params]
 

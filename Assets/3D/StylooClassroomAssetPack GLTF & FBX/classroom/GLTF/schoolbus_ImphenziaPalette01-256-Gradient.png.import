@@ -4,15 +4,16 @@ importer="texture"
 type="CompressedTexture2D"
 uid="uid://6hs0wp7m5px8"
 path.s3tc="res://.godot/imported/schoolbus_ImphenziaPalette01-256-Gradient.png-5167ddad068f2dedc909eacb7b4c4fba.s3tc.ctex"
+path.etc2="res://.godot/imported/schoolbus_ImphenziaPalette01-256-Gradient.png-5167ddad068f2dedc909eacb7b4c4fba.etc2.ctex"
 metadata={
-"imported_formats": ["s3tc_bptc"],
+"imported_formats": ["s3tc_bptc", "etc2_astc"],
 "vram_texture": true
 }
 
 [deps]
 
 source_file="res://Assets/3D/StylooClassroomAssetPack GLTF & FBX/classroom/GLTF/schoolbus_ImphenziaPalette01-256-Gradient.png"
-dest_files=["res://.godot/imported/schoolbus_ImphenziaPalette01-256-Gradient.png-5167ddad068f2dedc909eacb7b4c4fba.s3tc.ctex"]
+dest_files=["res://.godot/imported/schoolbus_ImphenziaPalette01-256-Gradient.png-5167ddad068f2dedc909eacb7b4c4fba.s3tc.ctex", "res://.godot/imported/schoolbus_ImphenziaPalette01-256-Gradient.png-5167ddad068f2dedc909eacb7b4c4fba.etc2.ctex"]
 
 [params]
 

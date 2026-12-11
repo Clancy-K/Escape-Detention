@@ -4,15 +4,16 @@ importer="texture"
 type="CompressedTexture2D"
 uid="uid://lqwita6d16a4"
 path.s3tc="res://.godot/imported/CAFETERIAcan_003_ImphenziaPalette01-256-Gradient.png-5a0e1a906b11f4efa94eb158010fa2c8.s3tc.ctex"
+path.etc2="res://.godot/imported/CAFETERIAcan_003_ImphenziaPalette01-256-Gradient.png-5a0e1a906b11f4efa94eb158010fa2c8.etc2.ctex"
 metadata={
-"imported_formats": ["s3tc_bptc"],
+"imported_formats": ["s3tc_bptc", "etc2_astc"],
 "vram_texture": true
 }
 
 [deps]
 
 source_file="res://Assets/3D/StylooClassroomAssetPack GLTF & FBX/catferia/GLTF/CAFETERIAcan_003_ImphenziaPalette01-256-Gradient.png"
-dest_files=["res://.godot/imported/CAFETERIAcan_003_ImphenziaPalette01-256-Gradient.png-5a0e1a906b11f4efa94eb158010fa2c8.s3tc.ctex"]
+dest_files=["res://.godot/imported/CAFETERIAcan_003_ImphenziaPalette01-256-Gradient.png-5a0e1a906b11f4efa94eb158010fa2c8.s3tc.ctex", "res://.godot/imported/CAFETERIAcan_003_ImphenziaPalette01-256-Gradient.png-5a0e1a906b11f4efa94eb158010fa2c8.etc2.ctex"]
 
 [params]
 

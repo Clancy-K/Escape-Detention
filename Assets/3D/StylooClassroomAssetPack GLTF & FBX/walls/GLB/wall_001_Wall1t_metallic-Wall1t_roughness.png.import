@@ -4,15 +4,16 @@ importer="texture"
 type="CompressedTexture2D"
 uid="uid://ov7q5voj75po"
 path.s3tc="res://.godot/imported/wall_001_Wall1t_metallic-Wall1t_roughness.png-7f90b5ed2672dce27321d3596ebbd9cc.s3tc.ctex"
+path.etc2="res://.godot/imported/wall_001_Wall1t_metallic-Wall1t_roughness.png-7f90b5ed2672dce27321d3596ebbd9cc.etc2.ctex"
 metadata={
-"imported_formats": ["s3tc_bptc"],
+"imported_formats": ["s3tc_bptc", "etc2_astc"],
 "vram_texture": true
 }
 
 [deps]
 
 source_file="res://Assets/3D/StylooClassroomAssetPack GLTF & FBX/walls/GLB/wall_001_Wall1t_metallic-Wall1t_roughness.png"
-dest_files=["res://.godot/imported/wall_001_Wall1t_metallic-Wall1t_roughness.png-7f90b5ed2672dce27321d3596ebbd9cc.s3tc.ctex"]
+dest_files=["res://.godot/imported/wall_001_Wall1t_metallic-Wall1t_roughness.png-7f90b5ed2672dce27321d3596ebbd9cc.s3tc.ctex", "res://.godot/imported/wall_001_Wall1t_metallic-Wall1t_roughness.png-7f90b5ed2672dce27321d3596ebbd9cc.etc2.ctex"]
 
 [params]
 

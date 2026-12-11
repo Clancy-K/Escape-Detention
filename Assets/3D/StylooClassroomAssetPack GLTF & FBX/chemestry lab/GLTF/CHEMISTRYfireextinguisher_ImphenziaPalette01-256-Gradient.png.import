@@ -4,15 +4,16 @@ importer="texture"
 type="CompressedTexture2D"
 uid="uid://chcnwe45qrom"
 path.s3tc="res://.godot/imported/CHEMISTRYfireextinguisher_ImphenziaPalette01-256-Gradient.png-05c422642c143c04fe48a72a4a09f8a6.s3tc.ctex"
+path.etc2="res://.godot/imported/CHEMISTRYfireextinguisher_ImphenziaPalette01-256-Gradient.png-05c422642c143c04fe48a72a4a09f8a6.etc2.ctex"
 metadata={
-"imported_formats": ["s3tc_bptc"],
+"imported_formats": ["s3tc_bptc", "etc2_astc"],
 "vram_texture": true
 }
 
 [deps]
 
 source_file="res://Assets/3D/StylooClassroomAssetPack GLTF & FBX/chemestry lab/GLTF/CHEMISTRYfireextinguisher_ImphenziaPalette01-256-Gradient.png"
-dest_files=["res://.godot/imported/CHEMISTRYfireextinguisher_ImphenziaPalette01-256-Gradient.png-05c422642c143c04fe48a72a4a09f8a6.s3tc.ctex"]
+dest_files=["res://.godot/imported/CHEMISTRYfireextinguisher_ImphenziaPalette01-256-Gradient.png-05c422642c143c04fe48a72a4a09f8a6.s3tc.ctex", "res://.godot/imported/CHEMISTRYfireextinguisher_ImphenziaPalette01-256-Gradient.png-05c422642c143c04fe48a72a4a09f8a6.etc2.ctex"]
 
 [params]
 

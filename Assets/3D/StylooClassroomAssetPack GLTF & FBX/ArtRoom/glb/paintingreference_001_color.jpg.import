@@ -4,15 +4,16 @@ importer="texture"
 type="CompressedTexture2D"
 uid="uid://bvx25ef4eshdq"
 path.s3tc="res://.godot/imported/paintingreference_001_color.jpg-30c18ee5aeedf913962137f0c6f4757c.s3tc.ctex"
+path.etc2="res://.godot/imported/paintingreference_001_color.jpg-30c18ee5aeedf913962137f0c6f4757c.etc2.ctex"
 metadata={
-"imported_formats": ["s3tc_bptc"],
+"imported_formats": ["s3tc_bptc", "etc2_astc"],
 "vram_texture": true
 }
 
 [deps]
 
 source_file="res://Assets/3D/StylooClassroomAssetPack GLTF & FBX/ArtRoom/glb/paintingreference_001_color.jpg"
-dest_files=["res://.godot/imported/paintingreference_001_color.jpg-30c18ee5aeedf913962137f0c6f4757c.s3tc.ctex"]
+dest_files=["res://.godot/imported/paintingreference_001_color.jpg-30c18ee5aeedf913962137f0c6f4757c.s3tc.ctex", "res://.godot/imported/paintingreference_001_color.jpg-30c18ee5aeedf913962137f0c6f4757c.etc2.ctex"]
 
 [params]
 
