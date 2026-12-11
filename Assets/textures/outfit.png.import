@@ -2,29 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-<<<<<<< Updated upstream
 uid="uid://cefjhubl5p48i"
 path="res://.godot/imported/outfit.png-5e74443fbf604408fc2e147d5fab45c7.ctex"
 metadata={
 "vram_texture": false
-=======
-uid="uid://dhhv15owhlgvd"
-path.s3tc="res://.godot/imported/outfit.png-5e74443fbf604408fc2e147d5fab45c7.s3tc.ctex"
-path.etc2="res://.godot/imported/outfit.png-5e74443fbf604408fc2e147d5fab45c7.etc2.ctex"
-metadata={
-"imported_formats": ["s3tc_bptc", "etc2_astc"],
-"vram_texture": true
->>>>>>> Stashed changes
 }
 
 [deps]
 
 source_file="res://Assets/textures/outfit.png"
-<<<<<<< Updated upstream
 dest_files=["res://.godot/imported/outfit.png-5e74443fbf604408fc2e147d5fab45c7.ctex"]
-=======
-dest_files=["res://.godot/imported/outfit.png-5e74443fbf604408fc2e147d5fab45c7.s3tc.ctex", "res://.godot/imported/outfit.png-5e74443fbf604408fc2e147d5fab45c7.etc2.ctex"]
->>>>>>> Stashed changes
 
 [params]
 

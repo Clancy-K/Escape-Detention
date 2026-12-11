@@ -2,29 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-<<<<<<< Updated upstream
 uid="uid://bwb0yod6idqtt"
 path="res://.godot/imported/body_female.png-9ddc8122126e10e2207d089117d379cd.ctex"
 metadata={
 "vram_texture": false
-=======
-uid="uid://cs4cwylkybahy"
-path.s3tc="res://.godot/imported/body_female.png-9ddc8122126e10e2207d089117d379cd.s3tc.ctex"
-path.etc2="res://.godot/imported/body_female.png-9ddc8122126e10e2207d089117d379cd.etc2.ctex"
-metadata={
-"imported_formats": ["s3tc_bptc", "etc2_astc"],
-"vram_texture": true
->>>>>>> Stashed changes
 }
 
 [deps]
 
 source_file="res://Assets/textures/body_female.png"
-<<<<<<< Updated upstream
 dest_files=["res://.godot/imported/body_female.png-9ddc8122126e10e2207d089117d379cd.ctex"]
-=======
-dest_files=["res://.godot/imported/body_female.png-9ddc8122126e10e2207d089117d379cd.s3tc.ctex", "res://.godot/imported/body_female.png-9ddc8122126e10e2207d089117d379cd.etc2.ctex"]
->>>>>>> Stashed changes
 
 [params]
 

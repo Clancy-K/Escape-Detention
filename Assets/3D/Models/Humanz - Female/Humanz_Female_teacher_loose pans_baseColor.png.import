@@ -2,32 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-<<<<<<< Updated upstream
 uid="uid://dplsut2ajqml8"
 path="res://.godot/imported/Humanz_Female_teacher_loose pans_baseColor.png-9d587cc05b1f876603c78a766fe47cc2.ctex"
 metadata={
 "vram_texture": false
-=======
-uid="uid://bwsorudov7w7l"
-path.s3tc="res://.godot/imported/Humanz_Female_teacher_loose pans_baseColor.png-9d587cc05b1f876603c78a766fe47cc2.s3tc.ctex"
-path.etc2="res://.godot/imported/Humanz_Female_teacher_loose pans_baseColor.png-9d587cc05b1f876603c78a766fe47cc2.etc2.ctex"
-metadata={
-"imported_formats": ["s3tc_bptc", "etc2_astc"],
-"vram_texture": true
-}
-generator_parameters={
-"md5": "2c6f722d9e9ba95404253913d04a7cc0"
->>>>>>> Stashed changes
 }
 
 [deps]
 
 source_file="res://Assets/3D/Models/Humanz - Female/Humanz_Female_teacher_loose pans_baseColor.png"
-<<<<<<< Updated upstream
 dest_files=["res://.godot/imported/Humanz_Female_teacher_loose pans_baseColor.png-9d587cc05b1f876603c78a766fe47cc2.ctex"]
-=======
-dest_files=["res://.godot/imported/Humanz_Female_teacher_loose pans_baseColor.png-9d587cc05b1f876603c78a766fe47cc2.s3tc.ctex", "res://.godot/imported/Humanz_Female_teacher_loose pans_baseColor.png-9d587cc05b1f876603c78a766fe47cc2.etc2.ctex"]
->>>>>>> Stashed changes
 
 [params]
 

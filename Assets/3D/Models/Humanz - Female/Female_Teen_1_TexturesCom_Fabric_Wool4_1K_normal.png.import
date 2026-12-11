@@ -3,34 +3,18 @@
 importer="texture"
 type="CompressedTexture2D"
 <<<<<<< Updated upstream:Assets/3D/Models/Humanz - Female/Female_Teen_1_TexturesCom_Fabric_Flannel4_1K_normal.png.import
-uid="uid://8uup756exibo"
-path.s3tc="res://.godot/imported/Female_Teen_1_TexturesCom_Fabric_Flannel4_1K_normal.png-906257103841beffea68ec55da9f9fb2.s3tc.ctex"
-path.etc2="res://.godot/imported/Female_Teen_1_TexturesCom_Fabric_Flannel4_1K_normal.png-906257103841beffea68ec55da9f9fb2.etc2.ctex"
-=======
-uid="uid://w53sdn0eo0i0"
+uid="uid://bv7umte31xosi"
 path.s3tc="res://.godot/imported/Female_Teen_1_TexturesCom_Fabric_Wool4_1K_normal.png-f71498ce11457715d5f4b9cbca010e97.s3tc.ctex"
 path.etc2="res://.godot/imported/Female_Teen_1_TexturesCom_Fabric_Wool4_1K_normal.png-f71498ce11457715d5f4b9cbca010e97.etc2.ctex"
->>>>>>> Stashed changes:Assets/3D/Models/Humanz - Female/Female_Teen_1_TexturesCom_Fabric_Wool4_1K_normal.png.import
 metadata={
 "imported_formats": ["s3tc_bptc", "etc2_astc"],
 "vram_texture": true
-}
-<<<<<<< Updated upstream:Assets/3D/Models/Humanz - Female/Female_Teen_1_TexturesCom_Fabric_Flannel4_1K_normal.png.import
-
-[deps]
-
-source_file="res://Assets/3D/Models/Humanz - Female/Female_Teen_1_TexturesCom_Fabric_Flannel4_1K_normal.png"
-dest_files=["res://.godot/imported/Female_Teen_1_TexturesCom_Fabric_Flannel4_1K_normal.png-906257103841beffea68ec55da9f9fb2.s3tc.ctex", "res://.godot/imported/Female_Teen_1_TexturesCom_Fabric_Flannel4_1K_normal.png-906257103841beffea68ec55da9f9fb2.etc2.ctex"]
-=======
-generator_parameters={
-"md5": "5922b7624038a778760d27a16f0698ad"
 }
 
 [deps]
 
 source_file="res://Assets/3D/Models/Humanz - Female/Female_Teen_1_TexturesCom_Fabric_Wool4_1K_normal.png"
 dest_files=["res://.godot/imported/Female_Teen_1_TexturesCom_Fabric_Wool4_1K_normal.png-f71498ce11457715d5f4b9cbca010e97.s3tc.ctex", "res://.godot/imported/Female_Teen_1_TexturesCom_Fabric_Wool4_1K_normal.png-f71498ce11457715d5f4b9cbca010e97.etc2.ctex"]
->>>>>>> Stashed changes:Assets/3D/Models/Humanz - Female/Female_Teen_1_TexturesCom_Fabric_Wool4_1K_normal.png.import
 
 [params]
 

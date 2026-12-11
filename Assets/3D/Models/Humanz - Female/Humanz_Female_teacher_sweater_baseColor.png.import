@@ -2,32 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-<<<<<<< Updated upstream
 uid="uid://c6psg7jurtmki"
 path="res://.godot/imported/Humanz_Female_teacher_sweater_baseColor.png-40db8baa04a3d57f609d2976b29b6da2.ctex"
 metadata={
 "vram_texture": false
-=======
-uid="uid://b0gys5qyqg8ln"
-path.s3tc="res://.godot/imported/Humanz_Female_teacher_sweater_baseColor.png-40db8baa04a3d57f609d2976b29b6da2.s3tc.ctex"
-path.etc2="res://.godot/imported/Humanz_Female_teacher_sweater_baseColor.png-40db8baa04a3d57f609d2976b29b6da2.etc2.ctex"
-metadata={
-"imported_formats": ["s3tc_bptc", "etc2_astc"],
-"vram_texture": true
-}
-generator_parameters={
-"md5": "3be9960cb96265b5304ca2231307061d"
->>>>>>> Stashed changes
 }
 
 [deps]
 
 source_file="res://Assets/3D/Models/Humanz - Female/Humanz_Female_teacher_sweater_baseColor.png"
-<<<<<<< Updated upstream
 dest_files=["res://.godot/imported/Humanz_Female_teacher_sweater_baseColor.png-40db8baa04a3d57f609d2976b29b6da2.ctex"]
-=======
-dest_files=["res://.godot/imported/Humanz_Female_teacher_sweater_baseColor.png-40db8baa04a3d57f609d2976b29b6da2.s3tc.ctex", "res://.godot/imported/Humanz_Female_teacher_sweater_baseColor.png-40db8baa04a3d57f609d2976b29b6da2.etc2.ctex"]
->>>>>>> Stashed changes
 
 [params]
 
