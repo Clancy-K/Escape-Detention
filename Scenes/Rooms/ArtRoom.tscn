@@ -100,10 +100,6 @@ size = Vector3(1.3067855, 1.5894892, 0.7727879)
 
 [node name="ArtRoom" unique_id=749035590 instance=ExtResource("1_cx3x8")]
 
-[node name="floorpattern" parent="Border/Floor" parent_id_path=PackedInt32Array(364388620) index="0" unique_id=277713747]
-transform = Transform3D(5, 0, 0, 0, 1, 0, 0, 0, 4, 0.01742725, -2.9563904e-05, -0.0053151846)
-surface_material_override/0 = null
-
 [node name="easel_brown" type="StaticBody3D" parent="Props" parent_id_path=PackedInt32Array(602823785) index="0" unique_id=1273006875]
 transform = Transform3D(-4.3711385e-08, 0, 0.99999994, 0, 1, 0, -0.99999994, 0, -4.3711385e-08, -2, 1.163, 0)
 
@@ -241,7 +237,11 @@ transform = Transform3D(1.5, 0, 0, 0, 1.5, 0, 0, 0, 1.5, 0, 1.14, -0.19999981)
 [node name="paintingbig" parent="Props" parent_id_path=PackedInt32Array(602823785) index="9" unique_id=427807983 instance=ExtResource("7_3qaiw")]
 transform = Transform3D(1.3113416e-07, 0, 1, 0, 1, 0, -1, 0, 1.3113416e-07, 4.85, 1, 0.5)
 
+<<<<<<< Updated upstream
 [node name="NavigationObstacle3D" type="NavigationObstacle3D" parent="." index="2" unique_id=2064058451]
 height = 2.4
 vertices = PackedVector3Array(0.051736835, 0, 2.0282726, 1.293787, 0, 1.2040558, 2.0425491, 0, -0.111953735, 1.3198223, 0, -1.392273, -0.008649826, 0, -2.175171, -1.3250942, 0, -1.3620911, -2.0685768, 0, -0.1113739, -1.2953968, 0, 1.214798)
 affect_navigation_mesh = true
+=======
+[editable path="Floor"]
+>>>>>>> Stashed changes

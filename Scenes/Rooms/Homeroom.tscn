@@ -52,7 +52,13 @@ size = Vector3(2.8196704, 2.8534575, 0.9809242)
 
 [node name="Homeroom" unique_id=749035590 instance=ExtResource("1_dg7oa")]
 
-[node name="Chairs" type="Node3D" parent="Props" parent_id_path=PackedInt32Array(602823785) index="2" unique_id=1229703988]
+[node name="PRINCIPALOFFICEdesk2" parent="Props" parent_id_path=PackedInt32Array(602823785) index="0" unique_id=1776231959 instance=ExtResource("4_o3b7g")]
+transform = Transform3D(-1.0927847e-08, 0, 0.25, 0, 0.25, 0, -0.25, 0, -1.0927847e-08, -3.5, 0.55, 0)
+
+[node name="PRINCIPALOFFICEprincipalchair2" parent="Props/PRINCIPALOFFICEdesk2" index="1" unique_id=1653402098 instance=ExtResource("5_210ar")]
+transform = Transform3D(-1.6, 0, -2.4159328e-07, 0, 1.6, 0, 2.4159328e-07, 0, -1.6, 0.7709179, 0.5184963, -2.3810196)
+
+[node name="Chairs" type="Node3D" parent="Props" parent_id_path=PackedInt32Array(602823785) index="1" unique_id=1229703988]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0.75)
 
 [node name="Chair_Row_1" type="Node3D" parent="Props/Chairs" index="0" unique_id=1241028084]
@@ -107,8 +113,8 @@ transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 1.5,
 [node name="desk_chair_out4" parent="Props/Chairs/Chair_Row_4" index="2" unique_id=1553173680 instance=ExtResource("13_slj2x")]
 transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, -1.5, 0, 0)
 
-[node name="shelf2" type="StaticBody3D" parent="Props" parent_id_path=PackedInt32Array(602823785) index="3" unique_id=1646549232]
-transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, -4.1, 0.9, -3.7)
+[node name="shelf2" type="StaticBody3D" parent="Props" parent_id_path=PackedInt32Array(602823785) index="2" unique_id=1646549232]
+transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, -4.7, 0.9, -2.7)
 
 [node name="shelf" type="MeshInstance3D" parent="Props/shelf2" index="0" unique_id=1987558682]
 transform = Transform3D(0.62168187, 0, 0, 0, 0.62168187, 0, 0, 0, 0.62168187, 0, 0, 0)
@@ -118,19 +124,15 @@ mesh = SubResource("ArrayMesh_m1uhm")
 transform = Transform3D(0.62168187, 0, 0, 0, 0.62168187, 0, 0, 0, 0.62168187, 0, 0, 0)
 shape = SubResource("BoxShape3D_0rltn")
 
-[node name="shelf3" type="StaticBody3D" parent="Props" parent_id_path=PackedInt32Array(602823785) index="4" unique_id=1017934242]
-transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 4.1, 0.9, -3.7)
+[node name="shelf3" type="StaticBody3D" parent="Props" parent_id_path=PackedInt32Array(602823785) index="3" unique_id=328788547]
+transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, -4.7, 0.9, 2.7)
 
-[node name="shelf" type="MeshInstance3D" parent="Props/shelf3" index="0" unique_id=1046061335]
+[node name="shelf" type="MeshInstance3D" parent="Props/shelf3" index="0" unique_id=1185876490]
 transform = Transform3D(0.62168187, 0, 0, 0, 0.62168187, 0, 0, 0, 0.62168187, 0, 0, 0)
 mesh = SubResource("ArrayMesh_m1uhm")
 
-[node name="CollisionShape3D" type="CollisionShape3D" parent="Props/shelf3" index="1" unique_id=234406752]
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Props/shelf3" index="1" unique_id=1018853999]
 transform = Transform3D(0.62168187, 0, 0, 0, 0.62168187, 0, 0, 0, 0.62168187, 0, 0, 0)
 shape = SubResource("BoxShape3D_0rltn")
 
-[node name="PRINCIPALOFFICEdesk2" parent="." index="2" unique_id=1776231959 instance=ExtResource("4_o3b7g")]
-transform = Transform3D(-1.0927847e-08, 0, 0.25, 0, 0.25, 0, -0.25, 0, -1.0927847e-08, -3.5, 0.55, 0)
-
-[node name="PRINCIPALOFFICEprincipalchair2" parent="PRINCIPALOFFICEdesk2" index="1" unique_id=1653402098 instance=ExtResource("5_210ar")]
-transform = Transform3D(-1.6, 0, -2.4159328e-07, 0, 1.6, 0, 2.4159328e-07, 0, -1.6, 0.7709179, 0.5184963, -2.3810196)
+[editable path="Floor"]

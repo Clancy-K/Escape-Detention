@@ -1,7 +1,6 @@
 extends Node3D
 
 ## Name of the idle clip inside the imported AnimationPlayer.
-## Open your character's AnimationPlayer to see the exact name, then paste it here.
 @export var idle_animation := "UAL1_Standard/Sitting_Idle"
 
 func _ready():

@@ -15,6 +15,11 @@ run/main_scene="uid://did5bw88jrnlc"
 config/features=PackedStringArray("4.7", "GL Compatibility")
 config/icon="res://icon.svg"
 
+[autoload]
+
+GameFlow="*uid://c7nocgtjko4nx"
+Fader="*uid://byl0jngu2fhdv"
+
 [blendkit]
 
 downloads/model_format="gltf_godot"
@@ -124,10 +129,6 @@ look_down={
 "deadzone": 0.2,
 "events": [Object(InputEventJoypadMotion,"resource_local_to_scene":false,"resource_name":"","device":-1,"axis":3,"axis_value":1.0,"script":null)
 ]
-}
-Sprint={
-"deadzone": 0.2,
-"events": []
 }
 
 [layer_names]

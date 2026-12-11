@@ -1,0 +1,6 @@
+[gd_scene format=3 uid="uid://b4mk8dkfh3ypi"]
+
+[ext_resource type="Script" uid="uid://byl0jngu2fhdv" path="res://fader.gd" id="1_i63tc"]
+
+[node name="Fader" type="Node" unique_id=1472370105]
+script = ExtResource("1_i63tc")

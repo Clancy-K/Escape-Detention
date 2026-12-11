@@ -2,16 +2,29 @@
 
 importer="texture"
 type="CompressedTexture2D"
+<<<<<<< Updated upstream
 uid="uid://b0eapq0mpxncf"
 path="res://.godot/imported/shoesh.png-f60af7ab85bb2911b5ff44c85decc206.ctex"
 metadata={
 "vram_texture": false
+=======
+uid="uid://egwfryfuq718"
+path.s3tc="res://.godot/imported/shoesh.png-f60af7ab85bb2911b5ff44c85decc206.s3tc.ctex"
+path.etc2="res://.godot/imported/shoesh.png-f60af7ab85bb2911b5ff44c85decc206.etc2.ctex"
+metadata={
+"imported_formats": ["s3tc_bptc", "etc2_astc"],
+"vram_texture": true
+>>>>>>> Stashed changes
 }
 
 [deps]
 
 source_file="res://Assets/textures/shoesh.png"
+<<<<<<< Updated upstream
 dest_files=["res://.godot/imported/shoesh.png-f60af7ab85bb2911b5ff44c85decc206.ctex"]
+=======
+dest_files=["res://.godot/imported/shoesh.png-f60af7ab85bb2911b5ff44c85decc206.s3tc.ctex", "res://.godot/imported/shoesh.png-f60af7ab85bb2911b5ff44c85decc206.etc2.ctex"]
+>>>>>>> Stashed changes
 
 [params]
 

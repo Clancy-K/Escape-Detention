@@ -311,6 +311,8 @@ func _process(delta: float) -> void:
 
 
 func _physics_process(delta: float) -> void:
+	if GameFlow.input_locked:
+		return                          # freeze input without disabling the node
 	if not is_local_player:
 		return
 
