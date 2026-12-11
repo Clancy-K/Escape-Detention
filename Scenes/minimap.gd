@@ -13,5 +13,5 @@ func _process(_delta: float) -> void:
 	#overhead_camera.global_position = node_to_follow.global_position
 		overhead_camera.global_position.x = local_player.global_position.x
 		overhead_camera.global_position.z = local_player.global_position.z
-	else:
-		print("none yet")
+	#else:
+		#print("none yet")

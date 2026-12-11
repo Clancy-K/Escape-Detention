@@ -4,9 +4,13 @@
 [ext_resource type="PackedScene" uid="uid://dxu7de4tgowrn" path="res://Scenes/player.tscn" id="1_ti8f2"]
 [ext_resource type="PackedScene" uid="uid://cckrxhlvv6nw1" path="res://Scenes/Rooms/hall_and_bathroom.tscn" id="2_c8duk"]
 [ext_resource type="PackedScene" uid="uid://v8pbnf74ncii" path="res://Scenes/Rooms/ChemestryLab.tscn" id="3_uppob"]
+[ext_resource type="PackedScene" uid="uid://d2ifc3j433vh1" path="res://Scenes/Characters_3D/female_teen_1.tscn" id="4_gsf5s"]
 [ext_resource type="PackedScene" uid="uid://cmv5ecl5sriqu" path="res://Scenes/Rooms/ArtRoom.tscn" id="4_u1uw6"]
+[ext_resource type="PackedScene" uid="uid://8vwgvyp1w6qb" path="res://Scenes/Characters_3D/male_teen_nerdy.tscn" id="5_6dgcv"]
 [ext_resource type="PackedScene" uid="uid://0a8knyc1ojap" path="res://Scenes/Rooms/ComputerRoom.tscn" id="5_teqqc"]
+[ext_resource type="PackedScene" uid="uid://pyuli6ctgi7q" path="res://Scenes/Characters_3D/female_teen_2.tscn" id="6_5f28e"]
 [ext_resource type="PackedScene" uid="uid://bp7rr05xp81ru" path="res://Scenes/Rooms/Homeroom.tscn" id="6_a250a"]
+[ext_resource type="PackedScene" uid="uid://b7bmnx7pqufa8" path="res://Scenes/Characters_3D/male_teen_white.tscn" id="7_7fydb"]
 [ext_resource type="PackedScene" uid="uid://bgp3s1sm3jsbo" path="res://Scenes/Rooms/Cafeteria.tscn" id="7_m4eou"]
 [ext_resource type="PackedScene" uid="uid://pkcnmj4rkip7" path="res://Scenes/Rooms/principals_and_detention.tscn" id="8_26ouj"]
 [ext_resource type="PackedScene" uid="uid://ca8hfx3pu81w7" path="res://Scenes/player_spawner.tscn" id="10_uppob"]
@@ -51,6 +55,7 @@ environment = SubResource("Environment_r4ihy")
 [node name="PlayerSpawner" parent="." unique_id=469067940 instance=ExtResource("10_uppob")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.048116684, 0, 15.410877)
 player_scene = ExtResource("1_ti8f2")
+character_scenes = Array[PackedScene]([ExtResource("4_gsf5s"), ExtResource("5_6dgcv"), ExtResource("6_5f28e"), ExtResource("7_7fydb")])
 
 [node name="Principal" parent="." unique_id=552444598 node_paths=PackedStringArray("home", "student_return_point") instance=ExtResource("11_teqqc")]
 transform = Transform3D(-0.99973357, 0, -0.023082025, 0, 1, 0, 0.023082025, 0, -0.99973357, -5.8614016, 0.0050001144, 14.12005)

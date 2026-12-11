@@ -6,11 +6,16 @@ extends Node3D
 
 @export var player_scene: PackedScene
 @export var character_scenes: Array[PackedScene] = []
+@export var assign_randomly := true
 @export var spawn_points: Array[NodePath] = []
 @export var spawner_path: NodePath
 
 var _spawner: MultiplayerSpawner = null
 var _selections: Dictionary = {}   # peer_id -> character index
+@onready var available_player_scenes: Array[PackedScene] = character_scenes.duplicate()
+#var available_player_scenes: Array[PackedScene]:
+	#get():
+		#
 
 
 func _ready() -> void:
@@ -43,6 +48,12 @@ func start_game() -> void:
 		_spawner.spawn({"id": id, "character": _selections.get(id, fallback)})
 
 
+func _pick_random_character_scene() -> PackedScene:
+	var scene: PackedScene = available_player_scenes.pick_random()
+	available_player_scenes.erase(scene)
+	return scene
+
+
 func _spawn_player(data: Dictionary) -> Node:
 	var player := player_scene.instantiate() as PlayerController
 	if player == null:
@@ -53,9 +64,12 @@ func _spawn_player(data: Dictionary) -> Node:
 	player.player_id = id
 	player.set_multiplayer_authority(id)   # recursive: also sets the synchronizer
 
-	var index: int = data.get("character", 0)
-	if index >= 0 and index < character_scenes.size():
-		player.character_scene = character_scenes[index]
+	if assign_randomly:
+		player.character_scene = _pick_random_character_scene()
+	else:
+		var index: int = data.get("character", 0)
+		if index >= 0 and index < character_scenes.size():
+			player.character_scene = character_scenes[index]
 
 	var spawn := _get_spawn_point(id)
 	if spawn != null:
