@@ -84,4 +84,3 @@ bus = &"Steps"
 
 [node name="SFXAnimations" type="AnimationPlayer" parent="." unique_id=1594037527]
 libraries/ = ExtResource("5_fkybt")
-current = true

@@ -252,6 +252,12 @@ transform = Transform3D(0.71428573, 0, 0, 0, 0.71428573, 0, 0, 0, 1.4285715, 1.1
 transform = Transform3D(-0.71428573, 0, 1.0785415e-07, 0, 0.71428573, 0, -1.0785415e-07, 0, -0.71428573, -0.5714286, 0.7345975, 2.7014287)
 script = ExtResource("9_onem3")
 
+[node name="NavigationObstacle3D" type="NavigationObstacle3D" parent="Props/basictoilet" unique_id=290557727]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.029360294, 0, 0.55863327)
+height = 2.66
+vertices = PackedVector3Array(0.48522186, 0, 1.6161809, -0.46295452, 0, 1.6548765, -0.5332494, 0, 0.32266295, 0.5857444, 0, 0.34821713)
+affect_navigation_mesh = true
+
 [node name="basictoilet2" parent="Props" unique_id=728838925 instance=ExtResource("3_k7m8c")]
 transform = Transform3D(0.7, 0, 0, 0, 0.7, 0, 0, 0, 0.7, -1.7, 0.426, -2.48)
 
@@ -274,6 +280,12 @@ transform = Transform3D(0.71428573, 0, 0, 0, 0.71428573, 0, 0, 0, 1.4285715, 1.1
 transform = Transform3D(-0.71428573, 0, 1.0785415e-07, 0, 0.71428573, 0, -1.0785415e-07, 0, -0.71428573, -0.5714286, 0.7345975, 2.7014287)
 script = ExtResource("9_onem3")
 
+[node name="NavigationObstacle3D" type="NavigationObstacle3D" parent="Props/basictoilet2" unique_id=1904156602]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.029360294, 0, 0.55863327)
+height = 2.66
+vertices = PackedVector3Array(0.48522186, 0, 1.6161809, -0.46295452, 0, 1.6548765, -0.5332494, 0, 0.32266295, 0.5857444, 0, 0.34821713)
+affect_navigation_mesh = true
+
 [node name="basictoilet3" parent="Props" unique_id=925256957 instance=ExtResource("3_k7m8c")]
 transform = Transform3D(0.7, 0, 0, 0, 0.7, 0, 0, 0, 0.7, -3.24, 0.426, -2.48)
 
@@ -295,6 +307,12 @@ transform = Transform3D(0.71428573, 0, 0, 0, 0.71428573, 0, 0, 0, 1.4285715, 1.1
 [node name="toiletdoor2" parent="Props/basictoilet3" unique_id=471123470 instance=ExtResource("8_6cmd1")]
 transform = Transform3D(-0.71428573, 0, 1.0785415e-07, 0, 0.71428573, 0, -1.0785415e-07, 0, -0.71428573, -0.5714286, 0.7345975, 2.7014287)
 script = ExtResource("9_onem3")
+
+[node name="NavigationObstacle3D" type="NavigationObstacle3D" parent="Props/basictoilet3" unique_id=64778274]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.029360294, 0, 0.55863327)
+height = 2.66
+vertices = PackedVector3Array(0.48522186, 0, 1.6161809, -0.46295452, 0, 1.6548765, -0.5332494, 0, 0.32266295, 0.5857444, 0, 0.34821713)
+affect_navigation_mesh = true
 
 [node name="toileturinal2" parent="Props" unique_id=27204120 instance=ExtResource("12_i3pvg")]
 transform = Transform3D(-0.7, 6.119594e-08, -2.6749595e-15, 0, -3.059797e-08, -0.7, -6.119594e-08, -0.7, 3.059797e-08, 1.5, 0.75, -2.83)
@@ -323,7 +341,7 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.5089282, 0.36191618, 0.0181
 [node name="Floor" parent="." unique_id=726887330 instance=ExtResource("13_k7m8c")]
 transform = Transform3D(-4, 0, 4.5298742e-07, 0, 1, 0, -6.039832e-07, 0, -3, 0, 0, 0)
 
-[node name="floorpattern" parent="Floor" index="0" unique_id=1230454856]
+[node name="floorpattern" parent="Floor" index="0" unique_id=1450903259]
 material_override = ExtResource("14_0snwn")
 
 [node name="Ceiling" type="MeshInstance3D" parent="." unique_id=235152596]
@@ -353,5 +371,17 @@ transform = Transform3D(1, 0, 0, 0, -4.371139e-08, 1, 0, -1, -4.371139e-08, -1.5
 light_color = Color(1.353256, 1.3354962, 1.2865107, 1)
 light_energy = 2.0
 area_range = 2.5
+
+[node name="NavigationObstacle3D_Corner1" type="NavigationObstacle3D" parent="." unique_id=481793462]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.5, 0, -2)
+height = 2.66
+vertices = PackedVector3Array(-3.8804765, 0, 5.883177, -1.4628032, 0, 5.8835373, -1.4608799, 0, 3.8691554, -3.8014112, 0, 2.7991612)
+affect_navigation_mesh = true
+
+[node name="NavigationObstacle3D_Corner2" type="NavigationObstacle3D" parent="." unique_id=2141861230]
+transform = Transform3D(-4.371138e-08, 0, 1, 0, 1, 0, -1, 0, -4.371138e-08, -1.5, 0, -0.5)
+height = 2.66
+vertices = PackedVector3Array(-3.8804765, 0, 5.883177, -2.7873845, 0, 5.883177, -3.9117074, 0, 4.84474)
+affect_navigation_mesh = true
 
 [editable path="Floor"]

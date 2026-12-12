@@ -1,10 +1,8 @@
 # res://Scripts/player_controller.gd
 extends CharacterBody3D
-<<<<<<< Updated upstream
+
 class_name PlayerControllerBad
-=======
-class_name PlayerControllerNotUsed
->>>>>>> Stashed changes
+
 
 ## One player character. Each peer owns exactly one player (its multiplayer
 ## authority); remote players are driven by their MultiplayerSynchronizer.

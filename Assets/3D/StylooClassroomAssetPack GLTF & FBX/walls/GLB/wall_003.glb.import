@@ -3,7 +3,7 @@
 importer="scene"
 importer_version=1
 type="PackedScene"
-uid="uid://bppt84va33oed"
+uid="uid://ci43trdkhteoq"
 path="res://.godot/imported/wall_003.glb-c6252957974cdca3b1245dd316d872b9.scn"
 
 [deps]
@@ -39,9 +39,7 @@ import_script/path=""
 materials/extract=0
 materials/extract_format=0
 materials/extract_path=""
-_subresources={
 _subresources={}
 gltf/naming_version=2
 gltf/embedded_image_handling=1
-gltf/texture_map_mode=1
 gltf/texture_map_mode=0

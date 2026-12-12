@@ -42,7 +42,6 @@ materials/extract_path=""
 _subresources={
 "nodes": {
 "PATH:R_ShapeKeys/Skeleton3D": {
-"retarget/bone_map": Resource("uid://dkjmtddj5h4yq", "res://Assets/Animations/rigify_humanoid_bonemap.tres"),
 "retarget/bone_map": Resource("uid://dkjmtddj5h4yq", "res://rigify_humanoid_bonemap.tres"),
 "retarget/rest_fixer/fix_silhouette/enable": true,
 "retarget/rest_fixer/fix_silhouette/filter": [&"LeftFoot", &"RightFoot"]

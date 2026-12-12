@@ -1,3 +1,4 @@
+# res://Scripts/Props/camera_rig.gd
 extends Node3D
 ## Third-person rig. top_level, so it ignores the player's transform and follows
 ## the player's *interpolated* transform instead.
@@ -33,18 +34,6 @@ func _ready() -> void:
 		spring_arm.add_excluded_object(target.get_rid())
 
 	Input.mouse_mode = Input.MOUSE_MODE_CAPTURED
-
-func _unhandled_input(event: InputEvent) -> void:
-	if event.is_action_pressed("ui_cancel"):
-		Input.mouse_mode = (Input.MOUSE_MODE_VISIBLE
-				if Input.mouse_mode == Input.MOUSE_MODE_CAPTURED
-				else Input.MOUSE_MODE_CAPTURED)
-		get_viewport().set_input_as_handled()
-		return
-
-	if event is InputEventMouseMotion and Input.mouse_mode == Input.MOUSE_MODE_CAPTURED:
-		_rotate_camera(-event.screen_relative.x * mouse_sensitivity,
-					   -event.screen_relative.y * mouse_sensitivity)
 
 func _process(delta: float) -> void:
 	if target:

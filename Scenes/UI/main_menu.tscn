@@ -1,21 +1,18 @@
 [gd_scene format=3 uid="uid://did5bw88jrnlc"]
 
 [ext_resource type="Script" uid="uid://bysvqfy6denjn" path="res://Scripts/UI/menu_camera.gd" id="1_2mudq"]
-[ext_resource type="PackedScene" uid="uid://pkcnmj4rkip7" path="res://Scenes/Rooms/principals_and_detention.tscn" id="2_cafmx"]
+[ext_resource type="PackedScene" uid="uid://buaxxm7s864m6" path="res://Scenes/Rooms/detention_room.tscn" id="1_k33u3"]
 [ext_resource type="Script" uid="uid://cjuot26shckd7" path="res://Scripts/UI/menu_layer.gd" id="2_k0a0m"]
 [ext_resource type="PackedScene" uid="uid://dwdd3mixt1wpd" path="res://Scenes/UI/settings_menu.tscn" id="3_2mudq"]
 [ext_resource type="Script" uid="uid://cu8iw8l40674k" path="res://Scripts/UI/host_menu.gd" id="3_cafmx"]
 [ext_resource type="PackedScene" uid="uid://d2ifc3j433vh1" path="res://Scenes/Characters_3D/female_teen_1.tscn" id="3_tcix6"]
-[ext_resource type="Script" uid="uid://jkffk3qv3sba" path="res://Scripts/character_idle.gd" id="4_mmlvu"]
-[ext_resource type="PackedScene" uid="uid://buaxxm7s864m6" path="res://Scenes/Rooms/detention_room.tscn" id="1_k33u3"]
 [ext_resource type="Script" uid="uid://balw62j7eemk" path="res://Scripts/UI/selectable_character.gd" id="4_jewm6"]
-[ext_resource type="Script" uid="uid://dj5rmxr0yos08" path="res://Scripts/UI/character_select.gd" id="9_lrjdf"]
-[ext_resource type="Script" uid="uid://dlecj64ngy6s" path="res://Scripts/UI/selection_camera.gd" id="10_wqme5"]
-[ext_resource type="Script" uid="uid://jvjxft4qbu24" path="res://Scripts/UI/confirm_window.gd" id="11_jewm6"]
+[ext_resource type="Script" uid="uid://jkffk3qv3sba" path="res://Scripts/character_idle.gd" id="4_mmlvu"]
 [ext_resource type="PackedScene" uid="uid://pyuli6ctgi7q" path="res://Scenes/Characters_3D/female_teen_2.tscn" id="6_bpm4f"]
 [ext_resource type="PackedScene" uid="uid://8vwgvyp1w6qb" path="res://Scenes/Characters_3D/male_teen_nerdy.tscn" id="7_7137b"]
-[ext_resource type="AnimationLibrary" uid="uid://bqlifcxbwdbd1" path="res://Assets/Animations/Twist Dance.fbx" id="7_ypsd1"]
 [ext_resource type="PackedScene" uid="uid://b7bmnx7pqufa8" path="res://Scenes/Characters_3D/male_teen_white.tscn" id="8_voib7"]
+[ext_resource type="Script" uid="uid://dj5rmxr0yos08" path="res://Scripts/UI/character_select.gd" id="9_lrjdf"]
+[ext_resource type="Script" uid="uid://dlecj64ngy6s" path="res://Scripts/UI/selection_camera.gd" id="10_wqme5"]
 
 [sub_resource type="ProceduralSkyMaterial" id="ProceduralSkyMaterial_6wh5v"]
 sky_top_color = Color(0.6313726, 0.74509805, 1, 1)
@@ -252,15 +249,11 @@ custom_minimum_size = Vector2(160, 280)
 custom_maximum_size = Vector2(-1, 280)
 layout_mode = 2
 
-[node name="Principals_and_detention" parent="." unique_id=1521594237 instance=ExtResource("2_cafmx")]
+[node name="Female_Teen_1" parent="." unique_id=2003905528 instance=ExtResource("3_tcix6")]
+transform = Transform3D(-0.7, 0, -6.119594e-08, 0, 0.7, 0, 6.119594e-08, 0, -0.7, 1, 0, 0.35)
 
-[node name="HBoxContainer" type="HBoxContainer" parent="MenuLayer/Menu/VBoxContainer" unique_id=1430049958]
-layout_mode = 2
-alignment = 1
-
-[node name="GeneralSkeleton" parent="Female_Teen_1/R_ShapeKeys" parent_id_path=PackedInt32Array(2003905528, 525577855) index="0" unique_id=1944212941]
+[node name="GeneralSkeleton" parent="Female_Teen_1/R_ShapeKeys" parent_id_path=PackedInt32Array(2003905528, 404587652) index="0" unique_id=633350676]
 bones/2/position = Vector3(0.0025670761, 0.49756137, -0.30457795)
-bones/18/rotation = Quaternion(-1.071021e-08, 8.380437e-17, -1.29754605e-14, 1)
 bones/19/rotation = Quaternion(0.093180835, 0.000119570046, 0.00023891364, 0.99564916)
 bones/20/rotation = Quaternion(0.093181096, 0.00034228075, 0.0002318154, 0.99564916)
 bones/23/rotation = Quaternion(0.48748106, 0.52661544, 0.52638143, -0.4560275)
@@ -311,10 +304,10 @@ bones/224/rotation = Quaternion(0.062766604, 0.74271846, -0.6635231, -0.06455036
 bones/225/rotation = Quaternion(3.791776e-09, 1, 5.9604645e-08, 2.0224519e-08)
 
 [node name="Female_Teen_2" parent="." unique_id=706364612 instance=ExtResource("6_bpm4f")]
-transform = Transform3D(-0.77, 0, -6.731554e-08, 0, 0.77, 0, 6.731554e-08, 0, -0.77, 7, -0.03, 3.13)
+transform = Transform3D(-0.77, 0, -6.731554e-08, 0, 0.77, 0, 6.731554e-08, 0, -0.77, 1, 0, 3.35)
 script = ExtResource("4_mmlvu")
 
-[node name="GeneralSkeleton" parent="Female_Teen_2/R_ShapeKeys" parent_id_path=PackedInt32Array(706364612, 1712579569) index="0" unique_id=425371054]
+[node name="GeneralSkeleton" parent="Female_Teen_2/R_ShapeKeys" parent_id_path=PackedInt32Array(706364612, 698523965) index="0" unique_id=1249645033]
 bones/2/position = Vector3(0.0025670761, 0.49756137, -0.30457795)
 bones/19/rotation = Quaternion(0.093180835, 0.000119570046, 0.00023891364, 0.99564916)
 bones/20/rotation = Quaternion(0.093181096, 0.00034228075, 0.0002318154, 0.99564916)
@@ -365,11 +358,11 @@ bones/214/rotation = Quaternion(0.03222787, 0.76883984, -0.6374222, 0.03923926)
 bones/224/rotation = Quaternion(0.062766604, 0.74271846, -0.6635231, -0.06455036)
 bones/225/rotation = Quaternion(3.791776e-09, 1, 5.9604645e-08, 2.0224519e-08)
 
-[node name="Male Teen Nerdy" parent="." unique_id=415321715 groups=["selectable_characters"] instance=ExtResource("7_7137b")]
+[node name="Male Teen Nerdy" parent="." unique_id=415321715 instance=ExtResource("7_7137b")]
 transform = Transform3D(-0.74, 0, -6.4692856e-08, 0, 0.74, 0, 6.4692856e-08, 0, -0.74, -1, -0.08, 0.35)
 script = ExtResource("4_jewm6")
 
-[node name="GeneralSkeleton" parent="Male Teen Nerdy/R_ShapeKeys" parent_id_path=PackedInt32Array(415321715, 2090346216) index="0" unique_id=1362939462]
+[node name="GeneralSkeleton" parent="Male Teen Nerdy/R_ShapeKeys" parent_id_path=PackedInt32Array(415321715, 1114864457) index="0" unique_id=1786607856]
 bones/2/position = Vector3(0.0027945386, 0.5416491, -0.3315659)
 bones/17/rotation = Quaternion(0.093180835, 0.000119570046, 0.00023891364, 0.99564916)
 bones/18/rotation = Quaternion(0.093181096, 0.00034228075, 0.0002318154, 0.99564916)
@@ -420,11 +413,11 @@ bones/198/rotation = Quaternion(0.03222787, 0.76883984, -0.6374222, 0.03923926)
 bones/204/rotation = Quaternion(0.062766604, 0.74271846, -0.6635231, -0.06455036)
 bones/205/rotation = Quaternion(3.791776e-09, 1, 5.9604645e-08, 2.0224519e-08)
 
-[node name="Male Teen White" parent="." unique_id=2057843144 groups=["selectable_characters"] instance=ExtResource("8_voib7")]
+[node name="Male Teen White" parent="." unique_id=2057843144 instance=ExtResource("8_voib7")]
 transform = Transform3D(-0.7600001, 0, 6.644132e-08, 0, 0.7600001, 0, -6.644132e-08, 0, -0.7600001, -1, -0.08, 3.35)
 script = ExtResource("4_jewm6")
 
-[node name="GeneralSkeleton" parent="Male Teen White/R_ShapeKeys" parent_id_path=PackedInt32Array(2057843144, 1245642173) index="0" unique_id=1808946482]
+[node name="GeneralSkeleton" parent="Male Teen White/R_ShapeKeys" parent_id_path=PackedInt32Array(2057843144, 1077831119) index="0" unique_id=612994509]
 bones/2/position = Vector3(0.0027945386, 0.5416491, -0.3315659)
 bones/2/rotation = Quaternion(2.682209e-07, 0, 0, 1)
 bones/16/rotation = Quaternion(-0.026573833, 0.025120975, 0.0009116011, 0.9993308)
@@ -477,20 +470,10 @@ bones/198/rotation = Quaternion(0.03222787, 0.76883984, -0.6374222, 0.03923926)
 bones/204/rotation = Quaternion(0.062766604, 0.74271846, -0.6635231, -0.06455036)
 bones/205/rotation = Quaternion(3.791776e-09, 1, 5.9604645e-08, 2.0224519e-08)
 
-[connection signal="pressed" from="MenuLayer/MainMenu/VBoxContainer/StartSinglePlayer" to="MenuLayer" method="_on_start_single_player_pressed"]
-[connection signal="pressed" from="MenuLayer/MainMenu/VBoxContainer/HostGame" to="MenuLayer" method="_on_host_game_pressed"]
-[connection signal="pressed" from="MenuLayer/MainMenu/VBoxContainer/JoinGame" to="MenuLayer" method="_on_join_game_pressed"]
-[connection signal="pressed" from="MenuLayer/MainMenu/VBoxContainer/Settings" to="MenuLayer" method="_on_settings_pressed"]
-[connection signal="pressed" from="MenuLayer/MainMenu/VBoxContainer/Exit" to="MenuLayer" method="_on_exit_pressed"]
-[connection signal="pressed" from="MenuLayer/HostMenu/VBoxContainer/StartHosting" to="MenuLayer" method="_on_start_hosting_pressed"]
-[connection signal="pressed" from="MenuLayer/HostMenu/VBoxContainer/Back_FromHost" to="MenuLayer" method="_on_back_from_host_pressed"]
-[connection signal="pressed" from="MenuLayer/JoinMenu/VBoxContainer/Join" to="MenuLayer" method="_on_join_pressed"]
-[connection signal="pressed" from="MenuLayer/JoinMenu/VBoxContainer/Back_FromJoin" to="MenuLayer" method="_on_back_from_join_pressed"]
-
 [node name="CharacterSelect" type="Node" parent="." unique_id=1236550120 node_paths=PackedStringArray("selection_camera", "confirm_window", "highlight_light")]
 script = ExtResource("9_lrjdf")
 selection_camera = NodePath("../CharacterSelectCamera")
-confirm_window = NodePath("../CharacterSelectUI/ConfirmWindow")
+confirm_window = NodePath("")
 highlight_light = NodePath("../HighlightLight")
 player_colors = Array[Color]([Color(0.7434606, 0.33110276, 0.2210826, 1), Color(0.3, 0.7, 1, 1), Color(0.4, 1, 0.5, 1), Color(1, 0.4, 0.8, 1)])
 
@@ -504,41 +487,15 @@ visible = false
 spot_range = 6.0
 spot_angle = 30.0
 
-[node name="CharacterSelectUI" type="CanvasLayer" parent="." unique_id=159084876]
-
-[node name="ConfirmWindow" type="Control" parent="CharacterSelectUI" unique_id=422715099]
-visible = false
-layout_mode = 3
-anchors_preset = 15
-anchor_right = 1.0
-anchor_bottom = 1.0
-grow_horizontal = 2
-grow_vertical = 2
-script = ExtResource("11_jewm6")
-
-[node name="Backdrop" type="ColorRect" parent="CharacterSelectUI/ConfirmWindow" unique_id=1461220814]
-layout_mode = 0
-anchor_right = 1.0
-anchor_bottom = 1.0
-mouse_filter = 2
-color = Color(0, 0, 0, 0.55)
-
-[node name="Panel" type="PanelContainer" parent="CharacterSelectUI/ConfirmWindow" unique_id=932588296]
-custom_minimum_size = Vector2(340, 170)
-layout_mode = 0
-anchor_left = 0.5
-anchor_top = 0.5
-anchor_right = 0.5
-anchor_bottom = 0.5
-grow_horizontal = 2
-grow_vertical = 2
-
-[node name="MarginContainer" type="MarginContainer" parent="CharacterSelectUI/ConfirmWindow/Panel" unique_id=1697685994]
-layout_mode = 2
-
-[node name="VBoxContainer" type="VBoxContainer" parent="CharacterSelectUI/ConfirmWindow/Panel/MarginContainer" unique_id=1749599448]
-layout_mode = 2
-alignment = 1
+[connection signal="pressed" from="MenuLayer/MainMenu/VBoxContainer/StartSinglePlayer" to="MenuLayer" method="_on_start_single_player_pressed"]
+[connection signal="pressed" from="MenuLayer/MainMenu/VBoxContainer/HostGame" to="MenuLayer" method="_on_host_game_pressed"]
+[connection signal="pressed" from="MenuLayer/MainMenu/VBoxContainer/JoinGame" to="MenuLayer" method="_on_join_game_pressed"]
+[connection signal="pressed" from="MenuLayer/MainMenu/VBoxContainer/Settings" to="MenuLayer" method="_on_settings_pressed"]
+[connection signal="pressed" from="MenuLayer/MainMenu/VBoxContainer/Exit" to="MenuLayer" method="_on_exit_pressed"]
+[connection signal="pressed" from="MenuLayer/HostMenu/VBoxContainer/StartHosting" to="MenuLayer" method="_on_start_hosting_pressed"]
+[connection signal="pressed" from="MenuLayer/HostMenu/VBoxContainer/Back_FromHost" to="MenuLayer" method="_on_back_from_host_pressed"]
+[connection signal="pressed" from="MenuLayer/JoinMenu/VBoxContainer/Join" to="MenuLayer" method="_on_join_pressed"]
+[connection signal="pressed" from="MenuLayer/JoinMenu/VBoxContainer/Back_FromJoin" to="MenuLayer" method="_on_back_from_join_pressed"]
 
 [editable path="Female_Teen_1"]
 [editable path="Female_Teen_2"]

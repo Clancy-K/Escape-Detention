@@ -1,7 +1,6 @@
 [gd_scene format=3 uid="uid://madxcic0puuq"]
 
 [ext_resource type="Script" uid="uid://khbw0o74cyvk" path="res://Scripts/school.gd" id="1_c8duk"]
-[ext_resource type="PackedScene" uid="uid://dxu7de4tgowrn" path="res://Scenes/player.tscn" id="1_ti8f2"]
 [ext_resource type="PackedScene" uid="uid://cckrxhlvv6nw1" path="res://Scenes/Rooms/hall_and_bathroom.tscn" id="2_c8duk"]
 [ext_resource type="PackedScene" uid="uid://v8pbnf74ncii" path="res://Scenes/Rooms/ChemestryLab.tscn" id="3_uppob"]
 [ext_resource type="PackedScene" uid="uid://d2ifc3j433vh1" path="res://Scenes/Characters_3D/female_teen_1.tscn" id="4_gsf5s"]
@@ -44,8 +43,9 @@ agent_max_climb = 0.0
 filter_low_hanging_obstacles = true
 filter_ledge_spans = true
 
-[node name="School" type="Node3D" unique_id=1116406952]
+[node name="School" type="Node3D" unique_id=1116406952 node_paths=PackedStringArray("goal_door")]
 script = ExtResource("1_c8duk")
+goal_door = NodePath("NavigationRegion3D/Cafeteria/NorthWall/walldoor_0032/GoalDoor")
 
 [node name="DirectionalLight3D" type="DirectionalLight3D" parent="." unique_id=1939804590]
 transform = Transform3D(1, 0, 0, 0, 0.49999997, 0.8660254, 0, -0.8660254, 0.49999997, -1, 10, 0)
@@ -55,7 +55,6 @@ environment = SubResource("Environment_r4ihy")
 
 [node name="PlayerSpawner" parent="." unique_id=469067940 instance=ExtResource("10_uppob")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.048116684, 0, 15.410877)
-player_scene = ExtResource("1_ti8f2")
 character_scenes = Array[PackedScene]([ExtResource("4_gsf5s"), ExtResource("5_6dgcv"), ExtResource("6_5f28e"), ExtResource("7_7fydb")])
 
 [node name="Principal" parent="." unique_id=552444598 node_paths=PackedStringArray("home", "student_return_point") instance=ExtResource("11_teqqc")]

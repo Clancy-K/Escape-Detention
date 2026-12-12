@@ -3,7 +3,6 @@
 importer="scene"
 importer_version=1
 type="PackedScene"
-uid="uid://cehx41rxrunc1"
 uid="uid://c5fxsbl0511at"
 path="res://.godot/imported/toiletdoor.glb-c3ddd20beb44d297723c024f628dfa82.scn"
 
@@ -43,5 +42,4 @@ materials/extract_path=""
 _subresources={}
 gltf/naming_version=2
 gltf/embedded_image_handling=1
-gltf/texture_map_mode=1
 gltf/texture_map_mode=0

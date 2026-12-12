@@ -1,3 +1,4 @@
+# res://Scripts/player.gd
 # res://Scripts/player_controller.gd
 extends CharacterBody3D
 class_name PlayerController
@@ -390,12 +391,6 @@ func _unhandled_input(event: InputEvent) -> void:
 	if not is_local_player:
 		return
 		
-	if event.is_action_pressed(_action("Pause")):
-		if not is_paused:
-			set_paused(true)
-			get_viewport().set_input_as_handled()
-		return
-
 	if event.is_action_pressed(_action("Pause")):
 		set_paused(not is_paused)
 		get_viewport().set_input_as_handled()
