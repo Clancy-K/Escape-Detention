@@ -341,7 +341,7 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.5089282, 0.36191618, 0.0181
 [node name="Floor" parent="." unique_id=726887330 instance=ExtResource("13_k7m8c")]
 transform = Transform3D(-4, 0, 4.5298742e-07, 0, 1, 0, -6.039832e-07, 0, -3, 0, 0, 0)
 
-[node name="floorpattern" parent="Floor" index="0" unique_id=1450903259]
+[node name="floorpattern" parent="Floor" index="0" unique_id=356584629]
 material_override = ExtResource("14_0snwn")
 
 [node name="Ceiling" type="MeshInstance3D" parent="." unique_id=235152596]

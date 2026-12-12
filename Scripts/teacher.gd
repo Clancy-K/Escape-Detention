@@ -50,6 +50,7 @@ var target_update_timer: Timer
 #var players: Array[Node]
 @onready var raycast: RayCast3D = $RayCast3D
 @onready var capture_area: Area3D = $CaptureArea
+@onready var detection_area: Area3D = $DetectionArea
 
 
 var _anim_player: AnimationPlayer = null
@@ -138,10 +139,13 @@ func _physics_process(delta: float) -> void:
 	
 	var pointing_at = raycast.get_collider()
 	#if chasing and immunity_timer.is_stopped():
+	var chaseable_players = get_tree().get_nodes_in_group("chaseable_players")
+	var detectable_players = detection_area.get_overlapping_bodies()
+	var capturable_players = capture_area.get_overlapping_bodies()
+	
 	if chasing and not in_immunity:
-		var nearby_players = capture_area.get_overlapping_bodies()
-		if len(nearby_players) > 0:
-			if pointing_at is CharacterBody3D and pointing_at in nearby_players:
+		if len(capturable_players) > 0:
+			if pointing_at is CharacterBody3D and pointing_at in capturable_players:
 				give_up_timer.stop()
 				print("I found you: %s" % pointing_at)
 				catch_student(pointing_at)
@@ -155,8 +159,7 @@ func _physics_process(delta: float) -> void:
 				print("Student left my detection area, resetting my give up timer.")
 				
 	else:
-		var players = get_tree().get_nodes_in_group("chaseable_players")
-		if pointing_at in players and not chasing:
+		if pointing_at in chaseable_players and pointing_at in detectable_players and not chasing:
 			print("spotted player")
 			start_chasing()
 		

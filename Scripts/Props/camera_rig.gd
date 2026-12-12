@@ -56,8 +56,8 @@ func _update_fade() -> void:
 	# The arm is compressed only when geometry sits between camera and player,
 	# which is precisely when the wall shader needs to do anything.
 	_occluded = spring_arm.get_hit_length() < arm_length - 0.05
-	RenderingServer.global_shader_parameter_set("player_on_screen",
-			1.0 if _occluded else 0.0)
+	#RenderingServer.global_shader_parameter_set("player_on_screen",
+			#1.0 if _occluded else 0.0)
 	if not _occluded:
 		return
 
@@ -66,8 +66,8 @@ func _update_fade() -> void:
 		return
 
 	var vp := Vector2(get_viewport().get_visible_rect().size)
-	RenderingServer.global_shader_parameter_set("player_uv",
-			camera.unproject_position(global_position) / vp)
+	#RenderingServer.global_shader_parameter_set("player_uv",
+			#camera.unproject_position(global_position) / vp)
 
 	var local := camera.global_transform.affine_inverse() * global_position
-	RenderingServer.global_shader_parameter_set("player_view_z", -local.z)
+	#RenderingServer.global_shader_parameter_set("player_view_z", -local.z)

@@ -3,14 +3,15 @@
 [ext_resource type="PackedScene" uid="uid://c5mi1gb0pr3e4" path="res://Scenes/Props/walldoor.tscn" id="1_nxi5u"]
 [ext_resource type="PackedScene" uid="uid://85df5uqh1acr" path="res://Scenes/Props/desk_chair_out.tscn" id="2_eg1d5"]
 [ext_resource type="Material" uid="uid://k6ipt4fi3w4h" path="res://Shaders/tiled_floor.tres" id="3_5ov8j"]
-[ext_resource type="Texture2D" uid="uid://bhljowmy8w0fx" path="res://Assets/3D/StylooClassroomAssetPack GLTF & FBX/walls/GLB/floorpattern_Plane_1.png" id="3_rjq2u"]
-[ext_resource type="Texture2D" uid="uid://d21vkqoa1ow3s" path="res://Assets/3D/StylooClassroomAssetPack GLTF & FBX/walls/GLB/floorpattern_Plane.png" id="4_5ov8j"]
+[ext_resource type="Texture2D" uid="uid://cohw4u506b1c6" path="res://Assets/3D/StylooClassroomAssetPack GLTF & FBX/walls/GLB/floorpattern_Plane_1.png" id="3_rjq2u"]
+[ext_resource type="Texture2D" uid="uid://dskbrp10ct0g" path="res://Assets/3D/StylooClassroomAssetPack GLTF & FBX/walls/GLB/floorpattern_Plane.png" id="4_5ov8j"]
 [ext_resource type="PackedScene" uid="uid://ci43trdkhteoq" path="res://Assets/3D/StylooClassroomAssetPack GLTF & FBX/walls/GLB/wall_003.glb" id="5_gbfty"]
-[ext_resource type="PackedScene" uid="uid://dm7rshxyprses" path="res://Assets/3D/StylooClassroomAssetPack GLTF & FBX/walls/GLB/wallwindow_003.glb" id="6_0dvht"]
-[ext_resource type="PackedScene" uid="uid://cwik4o56h6p3" path="res://Assets/3D/StylooClassroomAssetPack GLTF & FBX/walls/GLB/window.glb" id="7_7jvxc"]
-[ext_resource type="PackedScene" uid="uid://bfy2dxpa32u52" path="res://Assets/3D/StylooClassroomAssetPack GLTF & FBX/principal office/GLTF/PRINCIPALOFFICEdesk.glb" id="8_0bnt7"]
-[ext_resource type="PackedScene" uid="uid://cvgxg88qcbnqv" path="res://Assets/3D/StylooClassroomAssetPack GLTF & FBX/principal office/GLTF/PRINCIPALOFFICEprincipalchair.glb" id="9_48t11"]
+[ext_resource type="PackedScene" uid="uid://br2fcao3jctw3" path="res://Assets/3D/StylooClassroomAssetPack GLTF & FBX/walls/GLB/wallwindow_003.glb" id="6_0dvht"]
+[ext_resource type="PackedScene" uid="uid://d51jpc0y6uyi" path="res://Assets/3D/StylooClassroomAssetPack GLTF & FBX/walls/GLB/window.glb" id="7_7jvxc"]
+[ext_resource type="PackedScene" uid="uid://brr0hn2611lje" path="res://Assets/3D/StylooClassroomAssetPack GLTF & FBX/principal office/GLTF/PRINCIPALOFFICEdesk.glb" id="8_0bnt7"]
+[ext_resource type="PackedScene" uid="uid://nmsg5cx38w0q" path="res://Assets/3D/StylooClassroomAssetPack GLTF & FBX/principal office/GLTF/PRINCIPALOFFICEprincipalchair.glb" id="9_48t11"]
 [ext_resource type="Shader" uid="uid://bx3xmi5i1ianm" path="res://Shaders/tiled_ceiling.gdshader" id="11_rjq2u"]
+[ext_resource type="Script" uid="uid://clvr34p6vihlh" path="res://Scenes/Rooms/actual_detention_room.gd" id="12_5ov8j"]
 
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_lh4tc"]
 resource_name = "Plane.002"
@@ -85,6 +86,9 @@ lightmap_size_hint = Vector2i(32, 52)
 material = SubResource("ShaderMaterial_rjq2u")
 flip_faces = true
 size = Vector2(6, 10)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_gbfty"]
+size = Vector3(5.5, 2, 9.5)
 
 [node name="Detention_room" type="Node3D" unique_id=116928572]
 
@@ -242,3 +246,17 @@ transform = Transform3D(1, 0, 0, 0, -4.371139e-08, 1, 0, -1, -4.371139e-08, -1.5
 light_color = Color(1.353256, 1.3354962, 1.2865107, 1)
 light_energy = 2.0
 area_range = 2.5
+
+[node name="ActualDetentionRoom" type="Area3D" parent="." unique_id=993128165]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1, 0)
+collision_layer = 0
+collision_mask = 2
+script = ExtResource("12_5ov8j")
+
+[node name="CollisionShape3D3" type="CollisionShape3D" parent="ActualDetentionRoom" unique_id=979902080]
+shape = SubResource("BoxShape3D_gbfty")
+debug_color = Color(0.64893514, 0.8553165, 1.0541391e-06, 0.65882355)
+debug_fill = false
+
+[connection signal="body_entered" from="ActualDetentionRoom" to="ActualDetentionRoom" method="_on_body_entered"]
+[connection signal="body_exited" from="ActualDetentionRoom" to="ActualDetentionRoom" method="_on_body_exited"]

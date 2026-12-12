@@ -101,9 +101,11 @@ var is_frozen := false:
 			_walk_through_meshes(self, _attach_material_overlay)
 			#_pulsing_shader.set_shader_parameter("pulse_strength", 1.0)
 			_set_animation.rpc(idle_animation)
+			#remove_from_group("chaseable_players")
 		else:
 			#_pulsing_shader.set_shader_parameter("pulse_strength", 0.0)
 			_walk_through_meshes(self, _detach_material_overlay)
+			#add_to_group("chaseable_players")
 
 
 func _ready() -> void:

@@ -6,11 +6,7 @@
 [ext_resource type="PackedScene" uid="uid://d4kya0rkc5mlf" path="res://Scenes/Rooms/wide_hall_center_light.tscn" id="5_x5vxe"]
 [ext_resource type="PackedScene" uid="uid://br2fcao3jctw3" path="res://Assets/3D/StylooClassroomAssetPack GLTF & FBX/walls/GLB/wallwindow_003.glb" id="6_x5vxe"]
 [ext_resource type="PackedScene" uid="uid://d51jpc0y6uyi" path="res://Assets/3D/StylooClassroomAssetPack GLTF & FBX/walls/GLB/window.glb" id="7_vyt5m"]
-[ext_resource type="Script" uid="uid://clvr34p6vihlh" path="res://Scenes/Rooms/actual_detention_room.gd" id="10_vy0xe"]
 [ext_resource type="PackedScene" uid="uid://buaxxm7s864m6" path="res://Scenes/Rooms/detention_room.tscn" id="19_cgjq6"]
-
-[sub_resource type="BoxShape3D" id="BoxShape3D_x4oa5"]
-size = Vector3(6, 2, 10)
 
 [node name="Principals_and_detention" type="Node3D" unique_id=1521594237]
 
@@ -62,19 +58,6 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.26, 0.35, 0)
 
 [node name="window3" parent="Hall/wallwindow_0034" unique_id=1431297963 instance=ExtResource("7_vyt5m")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.26, 0.35, 0)
-
-[node name="Detention#ActualDetentionRoom" type="Area3D" parent="." unique_id=1286141367]
-unique_name_in_owner = true
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2, 0, 3)
-collision_layer = 0
-collision_mask = 2
-script = ExtResource("10_vy0xe")
-
-[node name="Detention_ActualDetentionRoom#CollisionShape3D3" type="CollisionShape3D" parent="Detention#ActualDetentionRoom" unique_id=2023343020]
-transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 2, 0, -3)
-shape = SubResource("BoxShape3D_x4oa5")
-debug_color = Color(0.64893514, 0.8553165, 1.0541391e-06, 0.65882355)
-debug_fill = false
 
 [node name="SpotLight3D2" type="SpotLight3D" parent="." unique_id=1271658399]
 transform = Transform3D(-4.371139e-08, 1, 4.371139e-08, 0, -4.371139e-08, 1, 1, 4.371139e-08, 1.9106855e-15, 0, 4, 0)
