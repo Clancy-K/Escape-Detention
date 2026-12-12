@@ -39,6 +39,8 @@ offset_left = 40.0
 offset_top = 40.0
 offset_right = -40.0
 offset_bottom = -40.0
+grow_horizontal = 2
+grow_vertical = 2
 
 [node name="Content" type="VBoxContainer" parent="Clip" unique_id=395792693]
 layout_mode = 1
@@ -84,6 +86,7 @@ Clancy Kingsley
 
 Sound FXs
 pixabay.com
-myinstants.com"
+myinstants.com
+Heist Loop.wav by SilverIllusionist (freesound.org)"
 label_settings = SubResource("LabelSettings_h87vg")
 horizontal_alignment = 1

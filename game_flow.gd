@@ -16,9 +16,10 @@ func start_credits() -> void:
 
 	input_locked = true
 	Input.mouse_mode = Input.MOUSE_MODE_VISIBLE
-	_play_celebration()
+	
+#	_play_celebration()
 
-	await get_tree().create_timer(celebrate_time).timeout
+#	await get_tree().create_timer(celebrate_time).timeout
 	await Fader.fade_to_black(fade_time)
 
 	get_tree().change_scene_to_packed(CREDITS_SCENE)
@@ -27,7 +28,7 @@ func start_credits() -> void:
 
 	await Fader.fade_from_black(fade_time)
 
-func _play_celebration() -> void:
-	for p in get_tree().get_nodes_in_group("player"):
-		if p.has_method("play_celebration"):
-			p.play_celebration()
+#func _play_celebration() -> void:
+#	for p in get_tree().get_nodes_in_group("player"):
+#		if p.has_method("play_celebration"):
+#			p.play_celebration()

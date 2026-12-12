@@ -1,3 +1,4 @@
+# res://Scripts/player.gd
 # res://Scripts/player_controller.gd
 extends CharacterBody3D
 class_name PlayerController
@@ -100,9 +101,11 @@ var is_frozen := false:
 			_walk_through_meshes(self, _attach_material_overlay)
 			#_pulsing_shader.set_shader_parameter("pulse_strength", 1.0)
 			_set_animation.rpc(idle_animation)
+			#remove_from_group("chaseable_players")
 		else:
 			#_pulsing_shader.set_shader_parameter("pulse_strength", 0.0)
 			_walk_through_meshes(self, _detach_material_overlay)
+			#add_to_group("chaseable_players")
 
 
 func _ready() -> void:
@@ -390,12 +393,6 @@ func _unhandled_input(event: InputEvent) -> void:
 	if not is_local_player:
 		return
 		
-	if event.is_action_pressed(_action("Pause")):
-		if not is_paused:
-			set_paused(true)
-			get_viewport().set_input_as_handled()
-		return
-
 	if event.is_action_pressed(_action("Pause")):
 		set_paused(not is_paused)
 		get_viewport().set_input_as_handled()

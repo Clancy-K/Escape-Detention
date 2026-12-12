@@ -1,3 +1,4 @@
+# res://Scripts/Props/camera_rig.gd
 extends Node3D
 ## Third-person rig. top_level, so it ignores the player's transform and follows
 ## the player's *interpolated* transform instead.
@@ -34,18 +35,6 @@ func _ready() -> void:
 
 	Input.mouse_mode = Input.MOUSE_MODE_CAPTURED
 
-func _unhandled_input(event: InputEvent) -> void:
-	if event.is_action_pressed("ui_cancel"):
-		Input.mouse_mode = (Input.MOUSE_MODE_VISIBLE
-				if Input.mouse_mode == Input.MOUSE_MODE_CAPTURED
-				else Input.MOUSE_MODE_CAPTURED)
-		get_viewport().set_input_as_handled()
-		return
-
-	if event is InputEventMouseMotion and Input.mouse_mode == Input.MOUSE_MODE_CAPTURED:
-		_rotate_camera(-event.screen_relative.x * mouse_sensitivity,
-					   -event.screen_relative.y * mouse_sensitivity)
-
 func _process(delta: float) -> void:
 	if target:
 		global_position = (target.get_global_transform_interpolated().origin
@@ -67,8 +56,8 @@ func _update_fade() -> void:
 	# The arm is compressed only when geometry sits between camera and player,
 	# which is precisely when the wall shader needs to do anything.
 	_occluded = spring_arm.get_hit_length() < arm_length - 0.05
-	RenderingServer.global_shader_parameter_set("player_on_screen",
-			1.0 if _occluded else 0.0)
+	#RenderingServer.global_shader_parameter_set("player_on_screen",
+			#1.0 if _occluded else 0.0)
 	if not _occluded:
 		return
 
@@ -77,8 +66,8 @@ func _update_fade() -> void:
 		return
 
 	var vp := Vector2(get_viewport().get_visible_rect().size)
-	RenderingServer.global_shader_parameter_set("player_uv",
-			camera.unproject_position(global_position) / vp)
+	#RenderingServer.global_shader_parameter_set("player_uv",
+			#camera.unproject_position(global_position) / vp)
 
 	var local := camera.global_transform.affine_inverse() * global_position
-	RenderingServer.global_shader_parameter_set("player_view_z", -local.z)
+	#RenderingServer.global_shader_parameter_set("player_view_z", -local.z)

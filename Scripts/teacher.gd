@@ -25,15 +25,27 @@ var movement_speed: float = WALKING_SPEED
 
 
 @onready var minimap_dot: MeshInstance3D = $MinimapDot
+@onready var heist_music_player: AudioStreamPlayer = $HeistMusicPlayer
+var heist_music_tween: Tween
+
 var chasing := false:
 	set(val):
 		chasing = val
 		if val:
 			minimap_dot.mesh.surface_set_material(0, chasing_dot_material)
 			movement_speed = CHASING_SPEED
+			if heist_music_tween:
+				heist_music_tween.kill()
+			heist_music_player.volume_db = 0.0
+			heist_music_player.play(0.0)
+			#heist_music_player.volume_
 		else:
 			minimap_dot.mesh.surface_set_material(0, idle_dot_material)
 			movement_speed = WALKING_SPEED
+			
+			heist_music_tween = get_tree().create_tween()
+			heist_music_tween.tween_property(heist_music_player, "volume_db", -40.0, 3.0)
+			heist_music_tween.tween_callback(heist_music_player.stop)
 
 var in_immunity := false:
 	set(val):
@@ -50,6 +62,7 @@ var target_update_timer: Timer
 #var players: Array[Node]
 @onready var raycast: RayCast3D = $RayCast3D
 @onready var capture_area: Area3D = $CaptureArea
+@onready var detection_area: Area3D = $DetectionArea
 
 
 var _anim_player: AnimationPlayer = null
@@ -138,10 +151,13 @@ func _physics_process(delta: float) -> void:
 	
 	var pointing_at = raycast.get_collider()
 	#if chasing and immunity_timer.is_stopped():
+	var chaseable_players = get_tree().get_nodes_in_group("chaseable_players")
+	var detectable_players = detection_area.get_overlapping_bodies()
+	var capturable_players = capture_area.get_overlapping_bodies()
+	
 	if chasing and not in_immunity:
-		var nearby_players = capture_area.get_overlapping_bodies()
-		if len(nearby_players) > 0:
-			if pointing_at is CharacterBody3D and pointing_at in nearby_players:
+		if len(capturable_players) > 0:
+			if pointing_at is CharacterBody3D and pointing_at in capturable_players:
 				give_up_timer.stop()
 				print("I found you: %s" % pointing_at)
 				catch_student(pointing_at)
@@ -155,8 +171,7 @@ func _physics_process(delta: float) -> void:
 				print("Student left my detection area, resetting my give up timer.")
 				
 	else:
-		var players = get_tree().get_nodes_in_group("chaseable_players")
-		if pointing_at in players and not chasing:
+		if pointing_at in chaseable_players and pointing_at in detectable_players and not chasing:
 			print("spotted player")
 			start_chasing()
 		
