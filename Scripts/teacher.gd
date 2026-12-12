@@ -25,15 +25,27 @@ var movement_speed: float = WALKING_SPEED
 
 
 @onready var minimap_dot: MeshInstance3D = $MinimapDot
+@onready var heist_music_player: AudioStreamPlayer = $HeistMusicPlayer
+var heist_music_tween: Tween
+
 var chasing := false:
 	set(val):
 		chasing = val
 		if val:
 			minimap_dot.mesh.surface_set_material(0, chasing_dot_material)
 			movement_speed = CHASING_SPEED
+			if heist_music_tween:
+				heist_music_tween.kill()
+			heist_music_player.volume_db = 0.0
+			heist_music_player.play(0.0)
+			#heist_music_player.volume_
 		else:
 			minimap_dot.mesh.surface_set_material(0, idle_dot_material)
 			movement_speed = WALKING_SPEED
+			
+			heist_music_tween = get_tree().create_tween()
+			heist_music_tween.tween_property(heist_music_player, "volume_db", -40.0, 3.0)
+			heist_music_tween.tween_callback(heist_music_player.stop)
 
 var in_immunity := false:
 	set(val):

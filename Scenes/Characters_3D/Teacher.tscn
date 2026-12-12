@@ -3,6 +3,7 @@
 [ext_resource type="Script" uid="uid://bmmlgwpr284ef" path="res://Scripts/teacher.gd" id="1_pnpsl"]
 [ext_resource type="AnimationLibrary" uid="uid://b2r53l0tmkbm8" path="res://Assets/SFX/CharacterSFX.res" id="2_5c3i4"]
 [ext_resource type="AudioStream" uid="uid://c5v2rgknp14lk" path="res://Assets/SFX/metal-gear-solid-alert-sfx.wav" id="3_jqvsc"]
+[ext_resource type="AudioStream" uid="uid://cticm1tlynkc3" path="res://Assets/SFX/472684__silverillusionist__heist-loop.wav" id="4_dyub5"]
 
 [sub_resource type="SceneReplicationConfig" id="SceneReplicationConfig_6fqrr"]
 
@@ -89,5 +90,9 @@ collision_mask = 2
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.7330931, 0)
 shape = SubResource("SphereShape3D_jqvsc")
 debug_color = Color(0, 0.566225, 0.86512506, 0.41960785)
+
+[node name="HeistMusicPlayer" type="AudioStreamPlayer" parent="." unique_id=499057432]
+stream = ExtResource("4_dyub5")
+bus = &"Music"
 
 [connection signal="timeout" from="GiveUpTimer" to="." method="_on_give_up_timer_timeout"]
